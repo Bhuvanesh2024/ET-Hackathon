@@ -1,0 +1,99 @@
+
+> @aisoc/web@7.6.0 build D:\Project\ET-Hackathon\AiSOC\apps\web
+> next build
+
+▲ Next.js 16.2.10 (Turbopack)
+
+  Creating an optimized production build ...
+(node:34480) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///D:/Project/ET-Hackathon/AiSOC/apps/web/tailwind.config.ts?id=1784175019506 is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to D:\Project\ET-Hackathon\AiSOC\apps\web\package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✓ Compiled successfully in 17.0s
+  Skipping validation of types
+  Finished TypeScript config validation in 55ms ...
+  Collecting page data using 15 workers ...
+  Generating static pages using 15 workers (0/59) ...
+  Generating static pages using 15 workers (14/59) 
+  Generating static pages using 15 workers (29/59) 
+  Generating static pages using 15 workers (44/59) 
+✓ Generating static pages using 15 workers (59/59) in 2.1s
+  Finalizing page optimization ...
+
+Route (app)                      Revalidate  Expire
+┌ ○ /
+├ ○ /_not-found
+├ ○ /about
+├ ○ /admin/tenants
+├ ○ /admin/waitlist
+├ ○ /alerts
+├ ƒ /alerts/[id]
+├ ○ /analytics/team
+├ ƒ /api/health
+├ ○ /audit
+├ ○ /benchmark                           5m      1y
+├ ○ /blog
+├ ● /blog/[slug]
+│ ├ /blog/automation-maturity
+│ ├ /blog/graph-at-ingest
+│ └ /blog/latency-budget
+├ ƒ /cases
+├ ƒ /cases/[id]
+├ ○ /connectors
+├ ○ /contact
+├ ○ /copilot
+├ ○ /costs
+├ ○ /coverage-advisor
+├ ○ /customers
+├ ● /customers/[slug]
+│ └ /customers/example
+├ ƒ /dashboard
+├ ○ /dashboards/soc-insights
+├ ○ /detection
+├ ƒ /detection/[id]
+├ ○ /detection/catalog
+├ ○ /detection/coverage
+├ ○ /detection/new
+├ ○ /detection/proposals
+├ ○ /detection/tuning
+├ ○ /explore
+├ ○ /graph
+├ ○ /hunt
+├ ○ /identity/permissions
+├ ○ /investigate
+├ ○ /login
+├ ○ /marketplace
+├ ○ /noise-tuning
+├ ƒ /onboarding
+├ ○ /playbooks
+├ ƒ /playbooks/[id]
+├ ○ /press
+├ ○ /pricing
+├ ○ /privacy
+├ ○ /queue
+├ ○ /reports/digest
+├ ○ /responder
+├ ○ /responder/approvals
+├ ○ /responder/case
+├ ƒ /responder/case/[caseId]
+├ ○ /responder/login
+├ ○ /responder/oncall
+├ ○ /responder/settings
+├ ○ /responder/triage
+├ ƒ /responder/triage/[alertId]
+├ ○ /robots.txt
+├ ○ /settings
+├ ○ /settings/business-context
+├ ○ /settings/rbac
+├ ○ /sitemap.xml
+├ ○ /sovereign
+├ ○ /terms
+├ ○ /threat-intel
+├ ○ /waitlist
+└ ○ /why-open-source
+
+
+○  (Static)   prerendered as static content
+●  (SSG)      prerendered as static HTML (uses generateStaticParams)
+ƒ  (Dynamic)  server-rendered on demand
+

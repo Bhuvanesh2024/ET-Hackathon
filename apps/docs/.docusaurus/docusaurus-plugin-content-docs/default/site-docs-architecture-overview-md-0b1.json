@@ -1,0 +1,29 @@
+{
+  "id": "architecture/overview",
+  "title": "Repository overview",
+  "description": "Where every service, package, and config lives in the AiSOC monorepo.",
+  "source": "@site/docs/architecture/overview.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/overview",
+  "permalink": "/AiSOC/docs/architecture/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/architecture/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 0,
+  "frontMatter": {
+    "sidebar_position": 0,
+    "title": "Repository overview",
+    "description": "Where every service, package, and config lives in the AiSOC monorepo."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Investigation Rail on /alerts",
+    "permalink": "/AiSOC/docs/console/investigation-rail"
+  },
+  "next": {
+    "title": "Four agents",
+    "permalink": "/AiSOC/docs/architecture/agents"
+  }
+}

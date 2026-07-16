@@ -1,0 +1,360 @@
+{
+  "digital_twin_report": [
+    {
+      "scenario": "WannaCry-style Ransomware Attack on AIIMS",
+      "description": "Simulates the 2022 AIIMS ransomware incident. Attacker exploits an EOL Windows server, gains access to patient records, and encrypts the Hospital Information System.",
+      "entry_point": "aiims-web",
+      "target": "aiims-his",
+      "attack_chain": [
+        {
+          "step": 1,
+          "technique": "T1190",
+          "tactic": "Initial Access",
+          "node": "aiims-web",
+          "node_name": "AIIMS Patient Portal",
+          "action": "Exploit SQL injection in patient portal (Django app)",
+          "status": "BLOCKED",
+          "blocking_controls": [
+            "waf"
+          ],
+          "missing_controls": [],
+          "eol_warning": ""
+        },
+        {
+          "step": 2,
+          "technique": "T1059",
+          "tactic": "Execution",
+          "node": "aiims-web",
+          "node_name": "AIIMS Patient Portal",
+          "action": "Upload web shell via file upload vulnerability",
+          "status": "NOT_REACHED",
+          "blocking_controls": [],
+          "missing_controls": [
+            "edr"
+          ],
+          "eol_warning": ""
+        },
+        {
+          "step": 3,
+          "technique": "T1021.001",
+          "tactic": "Lateral Movement",
+          "node": "aiims-his",
+          "node_name": "Hospital Information System",
+          "action": "RDP to HIS server using harvested credentials (EOL: no patches)",
+          "status": "NOT_REACHED",
+          "blocking_controls": [],
+          "missing_controls": [
+            "network_segmentation"
+          ],
+          "eol_warning": "\u26a0\ufe0f EOL \u2014 no vendor patches available"
+        },
+        {
+          "step": 4,
+          "technique": "T1003",
+          "tactic": "Credential Access",
+          "node": "aiims-ad",
+          "node_name": "AIIMS Active Directory",
+          "action": "Dump AD credentials via Mimikatz",
+          "status": "NOT_REACHED",
+          "blocking_controls": [
+            "mfa"
+          ],
+          "missing_controls": [
+            "credential_guard"
+          ],
+          "eol_warning": ""
+        },
+        {
+          "step": 5,
+          "technique": "T1486",
+          "tactic": "Impact",
+          "node": "aiims-his",
+          "node_name": "Hospital Information System",
+          "action": "Deploy ransomware across patient records (SMB worm)",
+          "status": "NOT_REACHED",
+          "blocking_controls": [],
+          "missing_controls": [
+            "backup_isolation",
+            "edr"
+          ],
+          "eol_warning": "\u26a0\ufe0f EOL \u2014 no vendor patches available"
+        }
+      ],
+      "blocked_at_step": 1,
+      "resilience_score": 100.0,
+      "total_steps": 5
+    },
+    {
+      "scenario": "APT Lateral Movement \u2014 CBSE Exam Data Breach",
+      "description": "Simulates the 2026 CBSE cyberattack. APT group compromises the exam portal and laterally moves to the student database to exfiltrate examination records.",
+      "entry_point": "cbse-exam",
+      "target": "cbse-db",
+      "attack_chain": [
+        {
+          "step": 1,
+          "technique": "T1190",
+          "tactic": "Initial Access",
+          "node": "cbse-exam",
+          "node_name": "CBSE Exam Portal",
+          "action": "Exploit PHP deserialization vulnerability in exam portal",
+          "status": "BLOCKED",
+          "blocking_controls": [
+            "waf"
+          ],
+          "missing_controls": [],
+          "eol_warning": ""
+        },
+        {
+          "step": 2,
+          "technique": "T1505.003",
+          "tactic": "Persistence",
+          "node": "cbse-exam",
+          "node_name": "CBSE Exam Portal",
+          "action": "Install PHP web shell for persistent access",
+          "status": "NOT_REACHED",
+          "blocking_controls": [],
+          "missing_controls": [
+            "fim",
+            "edr"
+          ],
+          "eol_warning": ""
+        },
+        {
+          "step": 3,
+          "technique": "T1078",
+          "tactic": "Defense Evasion",
+          "node": "cbse-admin",
+          "node_name": "CBSE Admin Workstation",
+          "action": "Use stolen admin credentials to access management workstation",
+          "status": "NOT_REACHED",
+          "blocking_controls": [],
+          "missing_controls": [
+            "mfa"
+          ],
+          "eol_warning": ""
+        },
+        {
+          "step": 4,
+          "technique": "T1005",
+          "tactic": "Collection",
+          "node": "cbse-db",
+          "node_name": "CBSE Student Database",
+          "action": "Query student records database (EOL SQL Server \u2014 no audit logging)",
+          "status": "NOT_REACHED",
+          "blocking_controls": [],
+          "missing_controls": [
+            "db_activity_monitoring"
+          ],
+          "eol_warning": "\u26a0\ufe0f EOL \u2014 no vendor patches available"
+        },
+        {
+          "step": 5,
+          "technique": "T1041",
+          "tactic": "Exfiltration",
+          "node": "cbse-exam",
+          "node_name": "CBSE Exam Portal",
+          "action": "Exfiltrate 5M student records via HTTPS to external C2",
+          "status": "NOT_REACHED",
+          "blocking_controls": [],
+          "missing_controls": [
+            "dlp",
+            "egress_filter"
+          ],
+          "eol_warning": ""
+        }
+      ],
+      "blocked_at_step": 1,
+      "resilience_score": 100.0,
+      "total_steps": 5
+    },
+    {
+      "scenario": "OT/SCADA Attack \u2014 NTPC Power Grid Disruption",
+      "description": "Simulates an attack on India's power grid infrastructure. Attacker crosses the IT/OT boundary to send malicious Modbus commands to turbine controllers.",
+      "entry_point": "ntpc-fw",
+      "target": "ntpc-scada",
+      "attack_chain": [
+        {
+          "step": 1,
+          "technique": "T1190",
+          "tactic": "Initial Access",
+          "node": "ntpc-fw",
+          "node_name": "NTPC IT/OT Firewall",
+          "action": "Exploit vulnerability in firewall management interface",
+          "status": "SUCCESS (attacker)",
+          "blocking_controls": [],
+          "missing_controls": [
+            "patch_management"
+          ],
+          "eol_warning": ""
+        },
+        {
+          "step": 2,
+          "technique": "T1021.001",
+          "tactic": "Lateral Movement",
+          "node": "ntpc-historian",
+          "node_name": "NTPC Data Historian",
+          "action": "Pivot to data historian via compromised firewall rules",
+          "status": "SUCCESS (attacker)",
+          "blocking_controls": [],
+          "missing_controls": [
+            "network_segmentation"
+          ],
+          "eol_warning": ""
+        },
+        {
+          "step": 3,
+          "technique": "T1059",
+          "tactic": "Execution",
+          "node": "ntpc-historian",
+          "node_name": "NTPC Data Historian",
+          "action": "Execute PowerShell script to enumerate OT network",
+          "status": "SUCCESS (attacker)",
+          "blocking_controls": [],
+          "missing_controls": [
+            "edr",
+            "powershell_logging"
+          ],
+          "eol_warning": ""
+        },
+        {
+          "step": 4,
+          "technique": "T1078",
+          "tactic": "Defense Evasion",
+          "node": "ntpc-scada",
+          "node_name": "NTPC SCADA Server",
+          "action": "Use default SCADA credentials (EOL: never changed)",
+          "status": "SUCCESS (attacker)",
+          "blocking_controls": [],
+          "missing_controls": [
+            "credential_rotation"
+          ],
+          "eol_warning": "\u26a0\ufe0f EOL \u2014 no vendor patches available"
+        },
+        {
+          "step": 5,
+          "technique": "T1485",
+          "tactic": "Impact",
+          "node": "ntpc-scada",
+          "node_name": "NTPC SCADA Server",
+          "action": "Send malicious Modbus write commands to turbine PLC",
+          "status": "SUCCESS (attacker)",
+          "blocking_controls": [],
+          "missing_controls": [
+            "ot_protocol_validation",
+            "safety_plc"
+          ],
+          "eol_warning": "\u26a0\ufe0f EOL \u2014 no vendor patches available"
+        }
+      ],
+      "blocked_at_step": null,
+      "resilience_score": 0.0,
+      "total_steps": 5
+    }
+  ],
+  "recommendations": [
+    {
+      "control": "edr",
+      "description": "Endpoint Detection & Response",
+      "estimated_cost": "\u20b925L",
+      "priority": "critical",
+      "attack_scenarios_blocked": 4
+    },
+    {
+      "control": "network_segmentation",
+      "description": "Network Micro-Segmentation",
+      "estimated_cost": "\u20b940L",
+      "priority": "critical",
+      "attack_scenarios_blocked": 2
+    },
+    {
+      "control": "credential_guard",
+      "description": "Windows Credential Guard",
+      "estimated_cost": "\u20b93L",
+      "priority": "high",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "backup_isolation",
+      "description": "Air-Gapped Backup Solution",
+      "estimated_cost": "\u20b920L",
+      "priority": "critical",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "fim",
+      "description": "File Integrity Monitoring",
+      "estimated_cost": "\u20b98L",
+      "priority": "medium",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "mfa",
+      "description": "Multi-Factor Authentication",
+      "estimated_cost": "\u20b95L",
+      "priority": "critical",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "db_activity_monitoring",
+      "description": "Database Activity Monitoring",
+      "estimated_cost": "\u20b912L",
+      "priority": "high",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "dlp",
+      "description": "Data Loss Prevention",
+      "estimated_cost": "\u20b930L",
+      "priority": "high",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "egress_filter",
+      "description": "Egress Traffic Filtering",
+      "estimated_cost": "\u20b910L",
+      "priority": "high",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "patch_management",
+      "description": "Automated Patch Management",
+      "estimated_cost": "\u20b98L",
+      "priority": "critical",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "powershell_logging",
+      "description": "PowerShell Script Block Logging",
+      "estimated_cost": "\u20b91L",
+      "priority": "medium",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "credential_rotation",
+      "description": "Automated Credential Rotation",
+      "estimated_cost": "\u20b95L",
+      "priority": "critical",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "ot_protocol_validation",
+      "description": "OT Protocol Deep Inspection",
+      "estimated_cost": "\u20b935L",
+      "priority": "critical",
+      "attack_scenarios_blocked": 1
+    },
+    {
+      "control": "safety_plc",
+      "description": "Safety Instrumented System (SIS)",
+      "estimated_cost": "\u20b950L",
+      "priority": "critical",
+      "attack_scenarios_blocked": 1
+    }
+  ],
+  "topology": {
+    "nodes": 15,
+    "edges": 15,
+    "eol_nodes": 5
+  },
+  "generated": "2026-07-16T04:22:14.313858+00:00"
+}

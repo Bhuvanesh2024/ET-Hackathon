@@ -1,0 +1,347 @@
+
+> @aisoc/web@7.6.0 test D:\Project\ET-Hackathon\AiSOC\apps\web
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.10 [39m[90mD:/Project/ET-Hackathon/AiSOC/apps/web[39m
+
+ [32m✓[39m src/components/playbooks/SchemaForm.test.tsx [2m([22m[2m21 tests[22m[2m)[22m[33m 415[2mms[22m[39m
+[90mstderr[2m | src/components/audit/AuditLogView.test.tsx[2m > [22m[2mAuditLogView export buttons[2m > [22m[2mrenders the CSV and HTML export buttons next to the title
+[22m[39mEach child in a list should have a unique "key" prop.
+
+Check the render method of `AuditLogView`. See https://react.dev/link/warning-keys for more information.
+
+ [32m✓[39m src/components/admin/CostDashboardView.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[33m 762[2mms[22m[39m
+Error: Not implemented: navigation (except hash changes)
+    at module.exports (D:\Project\ET-Hackathon\AiSOC\node_modules\.pnpm\jsdom@24.1.3\node_modules\jsdom\lib\jsdom\browser\not-implemented.js:9:17)
+    at navigateFetch (D:\Project\ET-Hackathon\AiSOC\node_modules\.pnpm\jsdom@24.1.3\node_modules\jsdom\lib\jsdom\living\window\navigation.js:77:3)
+    at exports.navigate (D:\Project\ET-Hackathon\AiSOC\node_modules\.pnpm\jsdom@24.1.3\node_modules\jsdom\lib\jsdom\living\window\navigation.js:55:3)
+    at Timeout._onTimeout (D:\Project\ET-Hackathon\AiSOC\node_modules\.pnpm\jsdom@24.1.3\node_modules\jsdom\lib\jsdom\living\nodes\HTMLHyperlinkElementUtils-impl.js:81:7)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7) undefined
+ [32m✓[39m src/components/layout/TenantSwitcher.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[33m 559[2mms[22m[39m
+Error: Not implemented: navigation (except hash changes)
+    at module.exports (D:\Project\ET-Hackathon\AiSOC\node_modules\.pnpm\jsdom@24.1.3\node_modules\jsdom\lib\jsdom\browser\not-implemented.js:9:17)
+    at navigateFetch (D:\Project\ET-Hackathon\AiSOC\node_modules\.pnpm\jsdom@24.1.3\node_modules\jsdom\lib\jsdom\living\window\navigation.js:77:3)
+    at exports.navigate (D:\Project\ET-Hackathon\AiSOC\node_modules\.pnpm\jsdom@24.1.3\node_modules\jsdom\lib\jsdom\living\window\navigation.js:55:3)
+    at Timeout._onTimeout (D:\Project\ET-Hackathon\AiSOC\node_modules\.pnpm\jsdom@24.1.3\node_modules\jsdom\lib\jsdom\living\nodes\HTMLHyperlinkElementUtils-impl.js:81:7)
+    at listOnTimeout (node:internal/timers:605:17)
+    at processTimers (node:internal/timers:541:7) undefined
+ [32m✓[39m src/components/saved-views/SavedViewsBar.test.tsx [2m([22m[2m8 tests[22m[2m)[22m[33m 1128[2mms[22m[39m
+     [33m[2m✓[22m[39m saves the current filters with the typed name [33m 651[2mms[22m[39m
+ [32m✓[39m src/components/explore/ExploreView.test.tsx [2m([22m[2m5 tests[22m[2m)[22m[33m 1184[2mms[22m[39m
+     [33m[2m✓[22m[39m renders the source tabs and the events explorer by default [33m 421[2mms[22m[39m
+     [33m[2m✓[22m[39m translates an NL question to SQL, runs it, and renders rows [33m 483[2mms[22m[39m
+ [32m✓[39m src/components/audit/AuditLogView.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[33m 1173[2mms[22m[39m
+     [33m[2m✓[22m[39m renders the CSV and HTML export buttons next to the title [33m 468[2mms[22m[39m
+     [33m[2m✓[22m[39m forwards search + action + resource filters into the export payload [33m 364[2mms[22m[39m
+ [32m✓[39m src/components/cases/replay/ReplayControls.test.tsx [2m([22m[2m12 tests[22m[2m)[22m[33m 857[2mms[22m[39m
+[90mstderr[2m | src/components/queue/QueueView.test.tsx[2m > [22m[2mQueueView[2m > [22m[2missues POST /claim and revalidates SWR on successful claim
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | src/components/queue/QueueView.test.tsx[2m > [22m[2mQueueView[2m > [22m[2msurfaces a 409 conflict as a "teammate beat you to it" toast
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | src/components/queue/QueueView.test.tsx[2m > [22m[2mQueueView[2m > [22m[2mfalls back to a generic error toast when claim fails for unknown reasons
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | src/components/queue/QueueView.test.tsx[2m > [22m[2mQueueView[2m > [22m[2mreleases an assigned alert with a null assignee
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2mrenders header + sections as frames arrive and closes on done
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/detections/RuleTuningView.test.tsx[2m > [22m[2mRuleTuningView[2m > [22m[2mapplies the suggestion's primary action and revalidates
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | src/components/queue/QueueView.test.tsx[2m > [22m[2mQueueView[2m > [22m[2msnoozes an alert for the selected duration
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | src/components/detections/RuleTuningView.test.tsx[2m > [22m[2mRuleTuningView[2m > [22m[2macknowledges a healthy rule via the secondary 'acknowledge' action
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | src/components/detections/RuleTuningView.test.tsx[2m > [22m[2mRuleTuningView[2m > [22m[2msurfaces apply failures as a toast.error
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2maborts the in-flight stream when the drawer closes
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+ [32m✓[39m src/components/queue/QueueView.test.tsx [2m([22m[2m14 tests[22m[2m)[22m[33m 1092[2mms[22m[39m
+ [32m✓[39m src/components/layout/TenantProvider.test.tsx [2m([22m[2m10 tests[22m[2m)[22m[33m 587[2mms[22m[39m
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2maborts the in-flight stream on unmount
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/detections/RuleTuningView.test.tsx[2m > [22m[2mRuleTuningView[2m > [22m[2mdismisses a rule from the workbench
+[22m[39mThe current testing environment is not configured to support act(...)
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2mshows an error banner + Retry button on HTTP non-2xx
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/detections/RuleTuningView.test.tsx[2m > [22m[2mRuleTuningView[2m > [22m[2mtoggles the auto-tune flag via the per-row switch
+[22m[39mThe current testing environment is not configured to support act(...)
+
+ [32m✓[39m src/components/layout/Sidebar.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[33m 739[2mms[22m[39m
+     [33m[2m✓[22m[39m exposes the five resilience pillars and operational entry points [33m 499[2mms[22m[39m
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2msurfaces a backend NDJSON error frame on a 200 stream
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2msurvives malformed NDJSON lines without breaking the stream
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+ [32m✓[39m src/components/layout/TimeWindowSelector.test.tsx [2m([22m[2m5 tests[22m[2m)[22m[33m 453[2mms[22m[39m
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+ [32m✓[39m src/components/marketplace/MarketplaceView.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[33m 541[2mms[22m[39m
+ [32m✓[39m src/components/detections/RuleTuningView.test.tsx [2m([22m[2m13 tests[22m[2m)[22m[33m 1293[2mms[22m[39m
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2mhandles NDJSON frames split mid-line across chunks
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2mfires onRunPlaybook with the playbook_id when "Run playbook" is clicked
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2mcloses when ESC is pressed
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2mcloses when the overlay is clicked
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2mclicking Retry restarts the stream from a fresh idle state
+ [32m✓[39m src/components/layout/TimeWindowProvider.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[32m 157[2mms[22m[39m
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2mclicking Retry restarts the stream from a fresh idle state
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:150:7
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at wrapper (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:722:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2621:52
+    at run (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1150:20)
+    at limiterFn (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1162:59)
+    at runHook (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2620:10) {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2mstructured endpoint (POST /alerts/{id}/explain)[2m > [22m[2mfalls back to the stream on 404 (older backend without the route)
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Not Found
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:770:9
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1903:26
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2323:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2955:64 {
+  status: [33m404[39m,
+  body: [32m'route not registered'[39m
+}
+
+[90mstderr[2m | src/components/alerts/ExplainDrawer.test.tsx[2m > [22m[2mExplainDrawer[2m > [22m[2mstructured endpoint (POST /alerts/{id}/explain)[2m > [22m[2mfalls back to the stream on 500 (backend error)
+[22m[39m[ExplainDrawer] Structured endpoint unavailable, falling back to stream: ApiError: Internal Server Error
+    at D:/Project/ET-Hackathon/AiSOC/apps/web/src/components/alerts/ExplainDrawer.test.tsx:814:9
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:302:11
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:1903:26
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2323:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+    at runWithTimeout (file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2272:10)
+    at file:///D:/Project/ET-Hackathon/AiSOC/node_modules/[4m.pnpm[24m/@vitest+runner@4.1.10/node_modules/[4m@vitest/runner[24m/dist/chunk-artifact.js:2955:64 {
+  status: [33m500[39m,
+  body: [32m'rule lineage resolver crashed'[39m
+}
+
+ [32m✓[39m src/components/alerts/ExplainDrawer.test.tsx [2m([22m[2m18 tests[22m[2m)[22m[33m 1253[2mms[22m[39m
+ [32m✓[39m src/components/playbooks/DraftFromPromptDialog.test.tsx [2m([22m[2m8 tests[22m[2m)[22m[33m 1871[2mms[22m[39m
+     [33m[2m✓[22m[39m posts to the drafter endpoint and routes to /playbooks/new on success [33m 787[2mms[22m[39m
+ [32m✓[39m src/components/cases/CaseWorkspace.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[33m 455[2mms[22m[39m
+ [32m✓[39m src/components/onboarding/StartHero.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[32m 196[2mms[22m[39m
+ [32m✓[39m src/components/cases/replay/useReplayController.test.ts [2m([22m[2m16 tests[22m[2m)[22m[32m 59[2mms[22m[39m
+ [32m✓[39m src/hooks/useGraphWebSocket.test.ts [2m([22m[2m13 tests[22m[2m)[22m[32m 46[2mms[22m[39m
+ [32m✓[39m src/test/storybook-snapshots.test.tsx [2m([22m[2m33 tests[22m[2m)[22m[32m 287[2mms[22m[39m
+ [32m✓[39m src/components/ui/EmptyState.test.tsx [2m([22m[2m8 tests[22m[2m)[22m[32m 126[2mms[22m[39m
+ [32m✓[39m src/components/soc-insights/SOCInsightsView.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[33m 336[2mms[22m[39m
+ [32m✓[39m src/components/alerts/InvestigationRail.test.tsx [2m([22m[2m33 tests[22m[2m)[22m[33m 1278[2mms[22m[39m
+ [32m✓[39m src/test/a11y.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[33m 990[2mms[22m[39m
+     [33m[2m✓[22m[39m Landing Hero has no accessibility violations [33m 378[2mms[22m[39m
+ [32m✓[39m src/components/theme/ThemeProvider.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[32m 55[2mms[22m[39m
+ [32m✓[39m src/components/landing/Hero.test.tsx [2m([22m[2m2 tests[22m[2m)[22m[32m 184[2mms[22m[39m
+ [32m✓[39m src/components/layout/TopBar.test.tsx [2m([22m[2m4 tests[22m[2m)[22m[33m 334[2mms[22m[39m
+ [32m✓[39m src/components/dashboard/FunnelKpiBar.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[32m 135[2mms[22m[39m
+ [32m✓[39m src/components/playbooks/connectionValidation.test.ts [2m([22m[2m25 tests[22m[2m)[22m[32m 15[2mms[22m[39m
+ [32m✓[39m src/components/layout/LiveQueueBadge.test.tsx [2m([22m[2m5 tests[22m[2m)[22m[32m 50[2mms[22m[39m
+ [32m✓[39m src/hooks/useHistoryState.test.ts [2m([22m[2m10 tests[22m[2m)[22m[32m 47[2mms[22m[39m
+ [32m✓[39m src/components/settings/AutonomyScorecard.test.tsx [2m([22m[2m6 tests[22m[2m)[22m[32m 51[2mms[22m[39m
+ [32m✓[39m src/components/benchmark/ComparisonTable.test.tsx [2m([22m[2m3 tests[22m[2m)[22m[32m 58[2mms[22m[39m
+ [32m✓[39m src/components/layout/RoleBadge.test.tsx [2m([22m[2m7 tests[22m[2m)[22m[32m 40[2mms[22m[39m
+ [32m✓[39m src/app/(app)/identity/permissions/EffectivePermissionsView.smoke.test.tsx [2m([22m[2m5 tests[22m[2m)[22m[32m 7[2mms[22m[39m
+ [32m✓[39m src/components/playbooks/packHelpers.test.ts [2m([22m[2m17 tests[22m[2m)[22m[32m 8[2mms[22m[39m
+ [32m✓[39m src/lib/responder/format.test.ts [2m([22m[2m11 tests[22m[2m)[22m[32m 5[2mms[22m[39m
+ [32m✓[39m src/components/settings/SettingsView.byok.test.tsx [2m([22m[2m17 tests[22m[2m)[22m[33m 8115[2mms[22m[39m
+     [33m[2m✓[22m[39m shows the BYOK section heading and "Configure BYOK" button when no credential exists [33m 532[2mms[22m[39m
+     [33m[2m✓[22m[39m opens the edit form when "Configure BYOK" is clicked [33m 497[2mms[22m[39m
+     [33m[2m✓[22m[39m renders credential details in read-only mode [33m 362[2mms[22m[39m
+     [33m[2m✓[22m[39m shows "Disabled" status pill when credential.enabled is false [33m 340[2mms[22m[39m
+     [33m[2m✓[22m[39m shows "Edit" and "Remove" buttons [33m 386[2mms[22m[39m
+     [33m[2m✓[22m[39m switches to edit form when "Edit" is clicked [33m 471[2mms[22m[39m
+     [33m[2m✓[22m[39m calls upsertLlmCredential with correct payload on save [33m 969[2mms[22m[39m
+     [33m[2m✓[22m[39m shows inline validation error when openai API key is missing [33m 533[2mms[22m[39m
+     [33m[2m✓[22m[39m requires base URL when provider is local-ollama [33m 589[2mms[22m[39m
+     [33m[2m✓[22m[39m shows API error message when upsert fails [33m 702[2mms[22m[39m
+     [33m[2m✓[22m[39m closes form on Cancel [33m 547[2mms[22m[39m
+     [33m[2m✓[22m[39m requires double-click confirmation before deleting [33m 452[2mms[22m[39m
+     [33m[2m✓[22m[39m calls deleteLlmCredential on second click and shows toast [33m 511[2mms[22m[39m
+     [33m[2m✓[22m[39m cancels delete when Cancel link is clicked [33m 500[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m39 passed[39m[22m[90m (39)[39m
+[2m      Tests [22m [1m[32m401 passed[39m[22m[90m (401)[39m
+[2m   Start at [22m 09:40:45
+[2m   Duration [22m 20.99s[2m (transform 20.76s, setup 31.44s, import 41.49s, tests 26.94s, environment 38.65s)[22m
+

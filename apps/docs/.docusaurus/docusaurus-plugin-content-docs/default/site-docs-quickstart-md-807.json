@@ -1,0 +1,27 @@
+{
+  "id": "quickstart",
+  "title": "Quick Start",
+  "description": "Four paths to a running AiSOC instance, in increasing order of how much you",
+  "source": "@site/docs/quickstart.md",
+  "sourceDirName": ".",
+  "slug": "/quickstart",
+  "permalink": "/AiSOC/docs/quickstart",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/quickstart.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "One-click install",
+    "permalink": "/AiSOC/docs/installation"
+  },
+  "next": {
+    "title": "Architecture",
+    "permalink": "/AiSOC/docs/architecture"
+  }
+}

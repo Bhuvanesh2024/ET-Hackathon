@@ -1,0 +1,29 @@
+{
+  "id": "connectors/aws-guardduty",
+  "title": "AWS GuardDuty",
+  "description": "Native AWS GuardDuty findings — VPC flow, DNS, CloudTrail, EKS, S3, RDS, and Lambda threat detection without going through Security Hub.",
+  "source": "@site/docs/connectors/aws-guardduty.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/aws-guardduty",
+  "permalink": "/AiSOC/docs/connectors/aws-guardduty",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/aws-guardduty.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 21,
+  "frontMatter": {
+    "sidebar_position": 21,
+    "title": "AWS GuardDuty",
+    "description": "Native AWS GuardDuty findings — VPC flow, DNS, CloudTrail, EKS, S3, RDS, and Lambda threat detection without going through Security Hub."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Orca Security",
+    "permalink": "/AiSOC/docs/connectors/orca"
+  },
+  "next": {
+    "title": "AWS CloudTrail",
+    "permalink": "/AiSOC/docs/connectors/aws-cloudtrail"
+  }
+}

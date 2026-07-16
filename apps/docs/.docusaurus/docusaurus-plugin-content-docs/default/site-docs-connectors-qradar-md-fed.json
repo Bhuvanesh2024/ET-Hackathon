@@ -1,0 +1,27 @@
+{
+  "id": "connectors/qradar",
+  "title": "IBM QRadar",
+  "description": "Ingest offenses (magnitude→severity) into AiSOC (qradar connector).",
+  "source": "@site/docs/connectors/qradar.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/qradar",
+  "permalink": "/AiSOC/docs/connectors/qradar",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/qradar.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "IBM QRadar",
+    "description": "Ingest offenses (magnitude→severity) into AiSOC (qradar connector)."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Kubernetes Audit Logs",
+    "permalink": "/AiSOC/docs/connectors/kubernetes-audit"
+  },
+  "next": {
+    "title": "Exabeam",
+    "permalink": "/AiSOC/docs/connectors/exabeam"
+  }
+}

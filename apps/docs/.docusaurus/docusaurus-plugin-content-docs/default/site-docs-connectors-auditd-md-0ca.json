@@ -1,0 +1,29 @@
+{
+  "id": "connectors/auditd",
+  "title": "Linux Auditd",
+  "description": "File-tail connector for the Linux Audit subsystem (auditd). Reassembles multi-record audit events into flat documents that detections/endpoint/linux-*.yaml rules pivot on, with no host-agent dependency.",
+  "source": "@site/docs/connectors/auditd.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/auditd",
+  "permalink": "/AiSOC/docs/connectors/auditd",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/auditd.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 17,
+  "frontMatter": {
+    "sidebar_position": 17,
+    "title": "Linux Auditd",
+    "description": "File-tail connector for the Linux Audit subsystem (auditd). Reassembles multi-record audit events into flat documents that detections/endpoint/linux-*.yaml rules pivot on, with no host-agent dependency."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "osquery Extensions",
+    "permalink": "/AiSOC/docs/connectors/osquery-extensions"
+  },
+  "next": {
+    "title": "Wiz",
+    "permalink": "/AiSOC/docs/connectors/wiz"
+  }
+}

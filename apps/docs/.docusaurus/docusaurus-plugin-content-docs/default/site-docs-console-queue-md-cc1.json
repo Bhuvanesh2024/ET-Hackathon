@@ -1,0 +1,29 @@
+{
+  "id": "console/queue",
+  "title": "Investigation Queue workbench",
+  "description": "The /queue workbench — an opinionated, single-page feed answering \"what should I work on next?\" with atomic claim semantics, server-anchored SLA countdowns, and one-click triage actions.",
+  "source": "@site/docs/console/queue.md",
+  "sourceDirName": "console",
+  "slug": "/console/queue",
+  "permalink": "/AiSOC/docs/console/queue",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/console/queue.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Investigation Queue workbench",
+    "description": "The /queue workbench — an opinionated, single-page feed answering \"what should I work on next?\" with atomic claim semantics, server-anchored SLA countdowns, and one-click triage actions."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Funnel KPIs and pipeline health",
+    "permalink": "/AiSOC/docs/console/funnel-kpis"
+  },
+  "next": {
+    "title": "Detection Tuning workbench",
+    "permalink": "/AiSOC/docs/console/rule-tuning"
+  }
+}

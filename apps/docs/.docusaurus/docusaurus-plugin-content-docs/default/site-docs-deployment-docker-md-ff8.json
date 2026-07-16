@@ -1,0 +1,27 @@
+{
+  "id": "deployment/docker",
+  "title": "Docker Deployment",
+  "description": "AiSOC ships three Compose flavors. Pick the one that matches what you are doing.",
+  "source": "@site/docs/deployment/docker.md",
+  "sourceDirName": "deployment",
+  "slug": "/deployment/docker",
+  "permalink": "/AiSOC/docs/deployment/docker",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/deployment/docker.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "WebSocket API Reference",
+    "permalink": "/AiSOC/docs/api/websocket"
+  },
+  "next": {
+    "title": "Kubernetes Deployment",
+    "permalink": "/AiSOC/docs/deployment/kubernetes"
+  }
+}

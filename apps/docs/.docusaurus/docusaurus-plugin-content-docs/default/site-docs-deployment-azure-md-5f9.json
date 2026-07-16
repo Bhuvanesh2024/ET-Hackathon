@@ -1,0 +1,27 @@
+{
+  "id": "deployment/azure",
+  "title": "Azure (Container Apps + Postgres Flexible Server)",
+  "description": "A serverless-first Terraform skeleton lives at",
+  "source": "@site/docs/deployment/azure.md",
+  "sourceDirName": "deployment",
+  "slug": "/deployment/azure",
+  "permalink": "/AiSOC/docs/deployment/azure",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/deployment/azure.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "GCP (Cloud Run + Cloud SQL)",
+    "permalink": "/AiSOC/docs/deployment/gcp"
+  },
+  "next": {
+    "title": "Environment Variables",
+    "permalink": "/AiSOC/docs/deployment/env-vars"
+  }
+}

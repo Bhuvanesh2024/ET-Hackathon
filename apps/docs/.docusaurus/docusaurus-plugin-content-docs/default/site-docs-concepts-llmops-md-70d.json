@@ -1,0 +1,24 @@
+{
+  "id": "concepts/llmops",
+  "title": "LLMOps",
+  "description": "AiSOC treats the LLM as a governed dependency, not a black box. Four small,",
+  "source": "@site/docs/concepts/llmops.md",
+  "sourceDirName": "concepts",
+  "slug": "/concepts/llmops",
+  "permalink": "/AiSOC/docs/concepts/llmops",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/concepts/llmops.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Multi-model router",
+    "permalink": "/AiSOC/docs/concepts/model-router"
+  },
+  "next": {
+    "title": "Connector health & schema-drift sentinel",
+    "permalink": "/AiSOC/docs/features/connector-health"
+  }
+}

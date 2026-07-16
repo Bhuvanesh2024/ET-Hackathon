@@ -1,0 +1,218 @@
+{
+  "apt_attribution_report": [
+    {
+      "apt_id": "APT28",
+      "apt_name": "APT28 (Fancy Bear)",
+      "origin": "Russia",
+      "confidence": 100,
+      "technique_overlap": [
+        "T1059 (Command & Scripting Interpreter)",
+        "T1005 (Data from Local System)",
+        "T1078 (Valid Accounts)",
+        "T1068 (Exploitation for Privilege Escalation)",
+        "T1190 (Exploit Public-Facing Application)"
+      ],
+      "vendor_overlap": [
+        "Cisco",
+        "Apache",
+        "Microsoft",
+        "Ivanti"
+      ],
+      "target_sectors": [
+        "Government IT",
+        "Defence",
+        "Energy/OT"
+      ],
+      "description": "Russian state-sponsored group targeting government and military organisations. Known for exploiting VPN and email gateway vulnerabilities.",
+      "next_stage_prediction": [
+        "Credential harvesting via T1078",
+        "Lateral movement via RDP T1021.001",
+        "Data exfiltration via T1041"
+      ],
+      "defensive_actions": [
+        "Enforce MFA on all remote access",
+        "Monitor for anomalous VPN logins",
+        "Segment OT networks from IT",
+        "Block known C2 domains"
+      ]
+    },
+    {
+      "apt_id": "APT29",
+      "apt_name": "APT29 (Cozy Bear)",
+      "origin": "Russia",
+      "confidence": 100,
+      "technique_overlap": [
+        "T1059 (Command & Scripting Interpreter)",
+        "T1190 (Exploit Public-Facing Application)",
+        "T1078 (Valid Accounts)",
+        "T1203 (Exploitation for Client Execution)",
+        "T1505.003 (Web Shell)"
+      ],
+      "vendor_overlap": [
+        "Cisco",
+        "Oracle",
+        "Microsoft",
+        "SonicWall"
+      ],
+      "target_sectors": [
+        "Government IT",
+        "Healthcare",
+        "Defence"
+      ],
+      "description": "Russian SVR-linked group. Long-dwell APT specialising in supply-chain attacks and cloud compromise. Targeted SolarWinds, Microsoft 365.",
+      "next_stage_prediction": [
+        "Supply-chain implant via T1195",
+        "Cloud token theft via T1528",
+        "Long-term persistence via scheduled tasks T1053"
+      ],
+      "defensive_actions": [
+        "Audit OAuth app permissions",
+        "Monitor for cloud token anomalies",
+        "Review software supply chain integrity",
+        "Enable cloud audit logging"
+      ]
+    },
+    {
+      "apt_id": "LAZARUS",
+      "apt_name": "Lazarus Group",
+      "origin": "North Korea",
+      "confidence": 100,
+      "technique_overlap": [
+        "T1059 (Command & Scripting Interpreter)",
+        "T1189 (Drive-by Compromise)",
+        "T1068 (Exploitation for Privilege Escalation)",
+        "T1190 (Exploit Public-Facing Application)",
+        "T1203 (Exploitation for Client Execution)"
+      ],
+      "vendor_overlap": [
+        "Adobe",
+        "Apache",
+        "Microsoft",
+        "Oracle"
+      ],
+      "target_sectors": [
+        "Finance",
+        "Healthcare",
+        "Government IT"
+      ],
+      "description": "North Korean state-sponsored group. Known for WannaCry ransomware, SWIFT banking attacks, and cryptocurrency theft. Targets financial infrastructure.",
+      "next_stage_prediction": [
+        "Ransomware deployment via T1486",
+        "Financial data theft via T1005",
+        "Wiper malware deployment via T1485"
+      ],
+      "defensive_actions": [
+        "Air-gap financial transaction systems",
+        "Implement SWIFT CSP controls",
+        "Offline backup critical databases",
+        "Monitor for cryptocurrency mining"
+      ]
+    },
+    {
+      "apt_id": "SIDEWINDER",
+      "apt_name": "SideWinder (Rattlesnake)",
+      "origin": "India-region",
+      "confidence": 100,
+      "technique_overlap": [
+        "T1189 (Drive-by Compromise)",
+        "T1059 (Command & Scripting Interpreter)",
+        "T1203 (Exploitation for Client Execution)",
+        "T1190 (Exploit Public-Facing Application)"
+      ],
+      "vendor_overlap": [
+        "Adobe",
+        "Microsoft",
+        "Google"
+      ],
+      "target_sectors": [
+        "Defence",
+        "Government IT",
+        "Telecom"
+      ],
+      "description": "South Asian threat group targeting military and government entities. Uses spear-phishing with weaponized documents and watering hole attacks.",
+      "next_stage_prediction": [
+        "Document exploitation via T1203",
+        "Spear-phishing escalation via T1566",
+        "Credential dumping via T1003"
+      ],
+      "defensive_actions": [
+        "Block macro execution in Office",
+        "Train staff on phishing indicators",
+        "Implement email gateway sandboxing",
+        "Monitor for RTF/DOC exploit payloads"
+      ]
+    },
+    {
+      "apt_id": "MUSTANG_PANDA",
+      "apt_name": "Mustang Panda (Bronze President)",
+      "origin": "China",
+      "confidence": 100,
+      "technique_overlap": [
+        "T1059 (Command & Scripting Interpreter)",
+        "T1190 (Exploit Public-Facing Application)",
+        "T1078 (Valid Accounts)",
+        "T1203 (Exploitation for Client Execution)",
+        "T1505.003 (Web Shell)"
+      ],
+      "vendor_overlap": [
+        "Ivanti",
+        "Cisco",
+        "D-Link",
+        "Microsoft"
+      ],
+      "target_sectors": [
+        "Government IT",
+        "Telecom",
+        "Defence",
+        "Education"
+      ],
+      "description": "Chinese state-sponsored group targeting Southeast Asian governments and telecom. Uses PlugX malware and USB-based propagation.",
+      "next_stage_prediction": [
+        "USB propagation via T1091",
+        "DLL side-loading via T1574.002",
+        "DNS tunnelling for exfil via T1071.004"
+      ],
+      "defensive_actions": [
+        "Disable USB autorun on all endpoints",
+        "Monitor for DLL side-loading patterns",
+        "Inspect DNS TXT record anomalies",
+        "Block known PlugX C2 infrastructure"
+      ]
+    },
+    {
+      "apt_id": "BITTER",
+      "apt_name": "Bitter APT (T-APT-17)",
+      "origin": "South Asia",
+      "confidence": 100,
+      "technique_overlap": [
+        "T1189 (Drive-by Compromise)",
+        "T1059 (Command & Scripting Interpreter)",
+        "T1203 (Exploitation for Client Execution)",
+        "T1190 (Exploit Public-Facing Application)"
+      ],
+      "vendor_overlap": [
+        "Adobe",
+        "Cisco",
+        "Microsoft"
+      ],
+      "target_sectors": [
+        "Government IT",
+        "Energy/OT",
+        "Defence"
+      ],
+      "description": "South Asian APT targeting Pakistani and Chinese government entities, but has been observed targeting Indian CNI in false-flag operations.",
+      "next_stage_prediction": [
+        "Watering hole via T1189",
+        "Browser exploitation via T1203",
+        "Keylogger deployment via T1056.001"
+      ],
+      "defensive_actions": [
+        "Patch browsers immediately on KEV listing",
+        "Enable browser sandboxing",
+        "Monitor for suspicious browser process spawns",
+        "Block known watering-hole domains"
+      ]
+    }
+  ],
+  "generated": "2026-07-16T04:22:12.409073+00:00"
+}

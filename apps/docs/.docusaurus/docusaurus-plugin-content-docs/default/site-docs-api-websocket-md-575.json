@@ -1,0 +1,27 @@
+{
+  "id": "api/websocket",
+  "title": "WebSocket API Reference",
+  "description": "AiSOC streams real-time events over an authenticated WebSocket connection served by the realtime service (port 8086).",
+  "source": "@site/docs/api/websocket.md",
+  "sourceDirName": "api",
+  "slug": "/api/websocket",
+  "permalink": "/AiSOC/docs/api/websocket",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/api/websocket.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "GraphQL API Reference",
+    "permalink": "/AiSOC/docs/api/graphql"
+  },
+  "next": {
+    "title": "Docker Deployment",
+    "permalink": "/AiSOC/docs/deployment/docker"
+  }
+}

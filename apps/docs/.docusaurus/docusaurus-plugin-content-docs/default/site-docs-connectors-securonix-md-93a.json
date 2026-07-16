@@ -1,0 +1,27 @@
+{
+  "id": "connectors/securonix",
+  "title": "Securonix",
+  "description": "Ingest incidents (priority→severity) into AiSOC (securonix connector).",
+  "source": "@site/docs/connectors/securonix.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/securonix",
+  "permalink": "/AiSOC/docs/connectors/securonix",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/securonix.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Securonix",
+    "description": "Ingest incidents (priority→severity) into AiSOC (securonix connector)."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Exabeam",
+    "permalink": "/AiSOC/docs/connectors/exabeam"
+  },
+  "next": {
+    "title": "Devo",
+    "permalink": "/AiSOC/docs/connectors/devo"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "connectors/windows_event",
+  "title": "Windows Event / Sysmon",
+  "description": "Ingest Security + Sysmon events via a WEF collector into AiSOC (windows_event connector).",
+  "source": "@site/docs/connectors/windows_event.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/windows_event",
+  "permalink": "/AiSOC/docs/connectors/windows_event",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/windows_event.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Windows Event / Sysmon",
+    "description": "Ingest Security + Sysmon events via a WEF collector into AiSOC (windows_event connector)."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Netskope",
+    "permalink": "/AiSOC/docs/connectors/netskope"
+  },
+  "next": {
+    "title": "Zeek / Suricata NDR",
+    "permalink": "/AiSOC/docs/connectors/zeek_suricata"
+  }
+}

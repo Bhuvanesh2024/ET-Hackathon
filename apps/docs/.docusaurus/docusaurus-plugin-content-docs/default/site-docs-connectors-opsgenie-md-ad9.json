@@ -1,0 +1,20 @@
+{
+  "id": "connectors/opsgenie",
+  "title": "Opsgenie",
+  "description": "Pull Opsgenie alerts and tenant audit log events into AiSOC via the REST API.",
+  "source": "@site/docs/connectors/opsgenie.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/opsgenie",
+  "permalink": "/AiSOC/docs/connectors/opsgenie",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/opsgenie.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 74,
+  "frontMatter": {
+    "sidebar_position": 74,
+    "title": "Opsgenie",
+    "description": "Pull Opsgenie alerts and tenant audit log events into AiSOC via the REST API."
+  }
+}

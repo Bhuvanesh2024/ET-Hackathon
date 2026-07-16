@@ -1,0 +1,24 @@
+{
+  "id": "concepts/model-router",
+  "title": "Multi-model router",
+  "description": "AiSOC's reasoning uses three tiers, cheapest first:",
+  "source": "@site/docs/concepts/model-router.md",
+  "sourceDirName": "concepts",
+  "slug": "/concepts/model-router",
+  "permalink": "/AiSOC/docs/concepts/model-router",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/concepts/model-router.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "L0–L4 Automation Maturity",
+    "permalink": "/AiSOC/docs/concepts/automation-maturity"
+  },
+  "next": {
+    "title": "LLMOps",
+    "permalink": "/AiSOC/docs/concepts/llmops"
+  }
+}

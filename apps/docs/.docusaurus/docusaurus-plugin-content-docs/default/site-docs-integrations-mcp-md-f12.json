@@ -1,0 +1,29 @@
+{
+  "id": "integrations/mcp",
+  "title": "MCP server (Claude / Cursor / Cody)",
+  "description": "Connect AiSOC to Claude Desktop, Cursor, Cody, and Continue.dev via the Model Context Protocol.",
+  "source": "@site/docs/integrations/mcp.md",
+  "sourceDirName": "integrations",
+  "slug": "/integrations/mcp",
+  "permalink": "/AiSOC/docs/integrations/mcp",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/integrations/mcp.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "MCP server (Claude / Cursor / Cody)",
+    "description": "Connect AiSOC to Claude Desktop, Cursor, Cody, and Continue.dev via the Model Context Protocol."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Plugin lifecycle",
+    "permalink": "/AiSOC/docs/plugins/lifecycle"
+  },
+  "next": {
+    "title": "MISP push (mirror STIX → MISP)",
+    "permalink": "/AiSOC/docs/integrations/misp-push"
+  }
+}

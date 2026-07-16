@@ -1,0 +1,20 @@
+{
+  "id": "connectors/tines",
+  "title": "Tines",
+  "description": "Pull Tines story audit log + case lifecycle events into AiSOC via the REST API.",
+  "source": "@site/docs/connectors/tines.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/tines",
+  "permalink": "/AiSOC/docs/connectors/tines",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/tines.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 70,
+  "frontMatter": {
+    "sidebar_position": 70,
+    "title": "Tines",
+    "description": "Pull Tines story audit log + case lifecycle events into AiSOC via the REST API."
+  }
+}

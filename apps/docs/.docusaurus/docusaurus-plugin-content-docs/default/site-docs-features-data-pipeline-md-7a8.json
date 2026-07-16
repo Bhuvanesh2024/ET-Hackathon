@@ -1,0 +1,29 @@
+{
+  "id": "features/data-pipeline",
+  "title": "Security data pipeline & tiered retention",
+  "description": "Declarative, per-connector pre-ingest filter rules that drop or keep events before they hit hot storage, plus the tiered retention model that backs them.",
+  "source": "@site/docs/features/data-pipeline.md",
+  "sourceDirName": "features",
+  "slug": "/features/data-pipeline",
+  "permalink": "/AiSOC/docs/features/data-pipeline",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/features/data-pipeline.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Security data pipeline & tiered retention",
+    "description": "Declarative, per-connector pre-ingest filter rules that drop or keep events before they hit hot storage, plus the tiered retention model that backs them."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Connector health & schema-drift sentinel",
+    "permalink": "/AiSOC/docs/features/connector-health"
+  },
+  "next": {
+    "title": "Attack-path investigation agent",
+    "permalink": "/AiSOC/docs/features/attack-path-agent"
+  }
+}

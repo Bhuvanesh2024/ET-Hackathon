@@ -1,0 +1,29 @@
+{
+  "id": "console/rule-tuning",
+  "title": "Detection Tuning workbench",
+  "description": "The /detection/tuning workbench — an opinionated, single-page console for triaging noisy detection rules with API-driven suggestions, scored mechanical actions, and per-rule auto-tune opt-in.",
+  "source": "@site/docs/console/rule-tuning.md",
+  "sourceDirName": "console",
+  "slug": "/console/rule-tuning",
+  "permalink": "/AiSOC/docs/console/rule-tuning",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/console/rule-tuning.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Detection Tuning workbench",
+    "description": "The /detection/tuning workbench — an opinionated, single-page console for triaging noisy detection rules with API-driven suggestions, scored mechanical actions, and per-rule auto-tune opt-in."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Investigation Queue workbench",
+    "permalink": "/AiSOC/docs/console/queue"
+  },
+  "next": {
+    "title": "Investigation Rail on /alerts",
+    "permalink": "/AiSOC/docs/console/investigation-rail"
+  }
+}

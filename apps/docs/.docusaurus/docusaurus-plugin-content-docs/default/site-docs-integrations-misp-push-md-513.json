@@ -1,0 +1,29 @@
+{
+  "id": "integrations/misp-push",
+  "title": "MISP push (mirror STIX → MISP)",
+  "description": "Mirror every STIX 2.1 indicator and bundle published by AiSOC into a downstream MISP instance, on demand or automatically.",
+  "source": "@site/docs/integrations/misp-push.md",
+  "sourceDirName": "integrations",
+  "slug": "/integrations/misp-push",
+  "permalink": "/AiSOC/docs/integrations/misp-push",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/integrations/misp-push.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "MISP push (mirror STIX → MISP)",
+    "description": "Mirror every STIX 2.1 indicator and bundle published by AiSOC into a downstream MISP instance, on demand or automatically."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "MCP server (Claude / Cursor / Cody)",
+    "permalink": "/AiSOC/docs/integrations/mcp"
+  },
+  "next": {
+    "title": "REST API Reference",
+    "permalink": "/AiSOC/docs/api/rest"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "connectors/endpoint-decision-matrix",
+  "title": "Endpoint connector decision matrix",
+  "description": "Pick the right endpoint data source for AiSOC — EDR/XDR alerts, osquery fleet managers, the AiSOC osquery extension, or universal capture.",
+  "source": "@site/docs/connectors/endpoint-decision-matrix.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/endpoint-decision-matrix",
+  "permalink": "/AiSOC/docs/connectors/endpoint-decision-matrix",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/endpoint-decision-matrix.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 25,
+  "frontMatter": {
+    "sidebar_position": 25,
+    "title": "Endpoint connector decision matrix",
+    "description": "Pick the right endpoint data source for AiSOC — EDR/XDR alerts, osquery fleet managers, the AiSOC osquery extension, or universal capture."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Hello, connector — write your first AiSOC integration",
+    "permalink": "/AiSOC/docs/connectors/hello-connector"
+  },
+  "next": {
+    "title": "Capability matrix",
+    "permalink": "/AiSOC/docs/connectors/api-coverage"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "connectors/lacework",
+  "title": "Lacework",
+  "description": "Lacework cloud security platform alerts and compliance findings into AiSOC via the Lacework v2 API.",
+  "source": "@site/docs/connectors/lacework.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/lacework",
+  "permalink": "/AiSOC/docs/connectors/lacework",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/lacework.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 18,
+  "frontMatter": {
+    "sidebar_position": 18,
+    "title": "Lacework",
+    "description": "Lacework cloud security platform alerts and compliance findings into AiSOC via the Lacework v2 API."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "AWS Security Hub",
+    "permalink": "/AiSOC/docs/connectors/aws-security-hub"
+  },
+  "next": {
+    "title": "Prisma Cloud",
+    "permalink": "/AiSOC/docs/connectors/prisma-cloud"
+  }
+}

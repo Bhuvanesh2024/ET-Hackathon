@@ -1,0 +1,27 @@
+{
+  "id": "contributing/dev-setup",
+  "title": "Development Setup",
+  "description": "This guide walks through getting a full AiSOC dev environment on your",
+  "source": "@site/docs/contributing/dev-setup.md",
+  "sourceDirName": "contributing",
+  "slug": "/contributing/dev-setup",
+  "permalink": "/AiSOC/docs/contributing/dev-setup",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/contributing/dev-setup.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Environment Variables",
+    "permalink": "/AiSOC/docs/deployment/env-vars"
+  },
+  "next": {
+    "title": "Contribution Guidelines",
+    "permalink": "/AiSOC/docs/contributing/guidelines"
+  }
+}

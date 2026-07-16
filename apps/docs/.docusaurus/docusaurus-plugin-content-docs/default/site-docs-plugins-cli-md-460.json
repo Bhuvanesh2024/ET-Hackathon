@@ -1,0 +1,27 @@
+{
+  "id": "plugins/cli",
+  "title": "Plugin CLI (aisoc-cli)",
+  "description": "The aisoc-cli ships scaffolding, validation, packaging, signing, and trust",
+  "source": "@site/docs/plugins/cli.md",
+  "sourceDirName": "plugins",
+  "slug": "/plugins/cli",
+  "permalink": "/AiSOC/docs/plugins/cli",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/plugins/cli.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Publishing Plugins",
+    "permalink": "/AiSOC/docs/plugins/publishing"
+  },
+  "next": {
+    "title": "Plugin lifecycle",
+    "permalink": "/AiSOC/docs/plugins/lifecycle"
+  }
+}

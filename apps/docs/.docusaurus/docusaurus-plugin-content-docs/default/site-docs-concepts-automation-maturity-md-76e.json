@@ -1,0 +1,29 @@
+{
+  "id": "concepts/automation-maturity",
+  "title": "L0–L4 Automation Maturity",
+  "description": "The five-tier model AiSOC uses to gate autonomous response, from analyst-only (L0) through closed-loop autonomous (L4).",
+  "source": "@site/docs/concepts/automation-maturity.md",
+  "sourceDirName": "concepts",
+  "slug": "/concepts/automation-maturity",
+  "permalink": "/AiSOC/docs/concepts/automation-maturity",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/concepts/automation-maturity.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6,
+    "title": "L0–L4 Automation Maturity",
+    "description": "The five-tier model AiSOC uses to gate autonomous response, from analyst-only (L0) through closed-loop autonomous (L4)."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Live Actions",
+    "permalink": "/AiSOC/docs/concepts/live-actions"
+  },
+  "next": {
+    "title": "Multi-model router",
+    "permalink": "/AiSOC/docs/concepts/model-router"
+  }
+}

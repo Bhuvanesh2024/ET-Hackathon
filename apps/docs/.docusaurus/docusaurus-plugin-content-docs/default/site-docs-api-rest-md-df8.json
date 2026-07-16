@@ -1,0 +1,27 @@
+{
+  "id": "api/rest",
+  "title": "REST API Reference",
+  "description": "AiSOC exposes a fully documented OpenAPI 3.1 REST API.",
+  "source": "@site/docs/api/rest.md",
+  "sourceDirName": "api",
+  "slug": "/api/rest",
+  "permalink": "/AiSOC/docs/api/rest",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/api/rest.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "MISP push (mirror STIX → MISP)",
+    "permalink": "/AiSOC/docs/integrations/misp-push"
+  },
+  "next": {
+    "title": "GraphQL API Reference",
+    "permalink": "/AiSOC/docs/api/graphql"
+  }
+}

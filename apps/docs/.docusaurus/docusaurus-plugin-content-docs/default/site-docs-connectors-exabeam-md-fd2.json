@@ -1,0 +1,27 @@
+{
+  "id": "connectors/exabeam",
+  "title": "Exabeam",
+  "description": "Ingest notable risk-scored sessions into AiSOC (exabeam connector).",
+  "source": "@site/docs/connectors/exabeam.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/exabeam",
+  "permalink": "/AiSOC/docs/connectors/exabeam",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/exabeam.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Exabeam",
+    "description": "Ingest notable risk-scored sessions into AiSOC (exabeam connector)."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "IBM QRadar",
+    "permalink": "/AiSOC/docs/connectors/qradar"
+  },
+  "next": {
+    "title": "Securonix",
+    "permalink": "/AiSOC/docs/connectors/securonix"
+  }
+}

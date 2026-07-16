@@ -1,0 +1,29 @@
+{
+  "id": "operations/adoption-questions",
+  "title": "Adoption consultation questions",
+  "description": "A structured question set to run with a security leader before deploying AiSOC — coverage, agent autonomy, compliance, ITSM, SLOs, and success metrics.",
+  "source": "@site/docs/operations/adoption-questions.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/adoption-questions",
+  "permalink": "/AiSOC/docs/operations/adoption-questions",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/adoption-questions.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Adoption consultation questions",
+    "description": "A structured question set to run with a security leader before deploying AiSOC — coverage, agent autonomy, compliance, ITSM, SLOs, and success metrics."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "FAQ",
+    "permalink": "/AiSOC/docs/operations/faq"
+  },
+  "next": {
+    "title": "Managed instance (tryaisoc.com)",
+    "permalink": "/AiSOC/docs/operations/managed-instance"
+  }
+}

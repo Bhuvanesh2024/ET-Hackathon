@@ -1,0 +1,18 @@
+
+> @aisoc/mcp@0.1.0 test D:\Project\ET-Hackathon\AiSOC\services\mcp
+> vitest run
+
+
+[1m[30m[46m RUN [49m[39m[22m [36mv4.1.10 [39m[90mD:/Project/ET-Hackathon/AiSOC/services/mcp[39m
+
+ [32m✓[39m tests/config.test.ts [2m([22m[2m25 tests[22m[2m)[22m[32m 76[2mms[22m[39m
+ [32m✓[39m cursor-extension/tests/mcpClient.test.ts [2m([22m[2m19 tests[22m[2m)[22m[32m 74[2mms[22m[39m
+ [32m✓[39m tests/installers.test.ts [2m([22m[2m13 tests[22m[2m)[22m[33m 454[2mms[22m[39m
+ [32m✓[39m tests/lake.test.ts [2m([22m[2m33 tests[22m[2m)[22m[32m 16[2mms[22m[39m
+ [32m✓[39m tests/tools.test.ts [2m([22m[2m12 tests[22m[2m)[22m[32m 9[2mms[22m[39m
+
+[2m Test Files [22m [1m[32m5 passed[39m[22m[90m (5)[39m
+[2m      Tests [22m [1m[32m102 passed[39m[22m[90m (102)[39m
+[2m   Start at [22m 09:33:25
+[2m   Duration [22m 2.16s[2m (transform 2.07s, setup 0ms, import 4.06s, tests 629ms, environment 1ms)[22m
+

@@ -1,0 +1,29 @@
+{
+  "id": "connectors/cloudflare",
+  "title": "Cloudflare Audit Logs",
+  "description": "Account-scope audit log entries from Cloudflare — admin actions, API token usage, edge config changes — into AiSOC.",
+  "source": "@site/docs/connectors/cloudflare.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/cloudflare",
+  "permalink": "/AiSOC/docs/connectors/cloudflare",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/cloudflare.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 9,
+  "frontMatter": {
+    "sidebar_position": 9,
+    "title": "Cloudflare Audit Logs",
+    "description": "Account-scope audit log entries from Cloudflare — admin actions, API token usage, edge config changes — into AiSOC."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Google Workspace",
+    "permalink": "/AiSOC/docs/connectors/google-workspace"
+  },
+  "next": {
+    "title": "GitHub Audit + Code Scanning",
+    "permalink": "/AiSOC/docs/connectors/github"
+  }
+}

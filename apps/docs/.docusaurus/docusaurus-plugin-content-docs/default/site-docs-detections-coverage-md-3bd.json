@@ -1,0 +1,29 @@
+{
+  "id": "detections/coverage",
+  "title": "Detection Coverage",
+  "description": "AiSOC v1.0 ships a curated set of MITRE ATT&CK-mapped\ndetections covering the eight buyer-prioritised threat\nfamilies. This page is generated from the on-disk corpus\nvia ``scripts/curate_detections.py`` — it is the source\nof truth for what we promise in v1.0.\n",
+  "source": "@site/docs/detections/coverage.md",
+  "sourceDirName": "detections",
+  "slug": "/detections/coverage",
+  "permalink": "/AiSOC/docs/detections/coverage",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/detections/coverage.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "Detection Coverage",
+    "description": "AiSOC v1.0 ships a curated set of MITRE ATT&CK-mapped\ndetections covering the eight buyer-prioritised threat\nfamilies. This page is generated from the on-disk corpus\nvia ``scripts/curate_detections.py`` — it is the source\nof truth for what we promise in v1.0.\n",
+    "sidebar_position": 2
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "AI / LLM Usage Audit",
+    "permalink": "/AiSOC/docs/connectors/llm_usage"
+  },
+  "next": {
+    "title": "Hello, hunt — write your first AiSOC detection",
+    "permalink": "/AiSOC/docs/detections/hello-hunt"
+  }
+}

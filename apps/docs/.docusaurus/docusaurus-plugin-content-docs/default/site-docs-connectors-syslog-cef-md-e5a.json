@@ -1,0 +1,27 @@
+{
+  "id": "connectors/syslog_cef",
+  "title": "Syslog / CEF",
+  "description": "Ingest generic syslog + ArcSight CEF into AiSOC (syslog_cef connector).",
+  "source": "@site/docs/connectors/syslog_cef.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/syslog_cef",
+  "permalink": "/AiSOC/docs/connectors/syslog_cef",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/syslog_cef.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Syslog / CEF",
+    "description": "Ingest generic syslog + ArcSight CEF into AiSOC (syslog_cef connector)."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Zeek / Suricata NDR",
+    "permalink": "/AiSOC/docs/connectors/zeek_suricata"
+  },
+  "next": {
+    "title": "AI / LLM Usage Audit",
+    "permalink": "/AiSOC/docs/connectors/llm_usage"
+  }
+}

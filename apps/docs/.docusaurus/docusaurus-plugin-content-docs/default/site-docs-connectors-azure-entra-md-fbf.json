@@ -1,0 +1,29 @@
+{
+  "id": "connectors/azure-entra",
+  "title": "Microsoft Entra ID",
+  "description": "Pull directory audit logs and risky sign-ins from Microsoft Entra ID (formerly Azure AD) into AiSOC.",
+  "source": "@site/docs/connectors/azure-entra.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/azure-entra",
+  "permalink": "/AiSOC/docs/connectors/azure-entra",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/azure-entra.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Microsoft Entra ID",
+    "description": "Pull directory audit logs and risky sign-ins from Microsoft Entra ID (formerly Azure AD) into AiSOC."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Universal capture (push & email)",
+    "permalink": "/AiSOC/docs/connectors/universal-capture"
+  },
+  "next": {
+    "title": "Azure Activity Logs",
+    "permalink": "/AiSOC/docs/connectors/azure-activity"
+  }
+}

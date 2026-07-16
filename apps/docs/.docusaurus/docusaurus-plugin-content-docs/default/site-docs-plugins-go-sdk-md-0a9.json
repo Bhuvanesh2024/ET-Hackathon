@@ -1,0 +1,27 @@
+{
+  "id": "plugins/go-sdk",
+  "title": "Go Plugin SDK",
+  "description": "Installation",
+  "source": "@site/docs/plugins/go-sdk.md",
+  "sourceDirName": "plugins",
+  "slug": "/plugins/go-sdk",
+  "permalink": "/AiSOC/docs/plugins/go-sdk",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/plugins/go-sdk.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Hello, plugin — write your first AiSOC enricher",
+    "permalink": "/AiSOC/docs/plugins/hello-plugin"
+  },
+  "next": {
+    "title": "Publishing Plugins",
+    "permalink": "/AiSOC/docs/plugins/publishing"
+  }
+}

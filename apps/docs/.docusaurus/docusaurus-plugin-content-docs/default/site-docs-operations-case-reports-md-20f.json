@@ -1,0 +1,24 @@
+{
+  "id": "operations/case-reports",
+  "title": "Case Reports: Auto-Summary & Blameless Post-mortem",
+  "description": "Every case in AiSOC ships with two deterministic, on-demand reports:",
+  "source": "@site/docs/operations/case-reports.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/case-reports",
+  "permalink": "/AiSOC/docs/operations/case-reports",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/case-reports.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Notifications & alerting",
+    "permalink": "/AiSOC/docs/operations/notifications"
+  },
+  "next": {
+    "title": "Troubleshooting",
+    "permalink": "/AiSOC/docs/operations/troubleshooting"
+  }
+}

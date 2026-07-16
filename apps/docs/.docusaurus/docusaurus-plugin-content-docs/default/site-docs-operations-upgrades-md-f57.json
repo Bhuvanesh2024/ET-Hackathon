@@ -1,0 +1,29 @@
+{
+  "id": "operations/upgrades",
+  "title": "Upgrades & versioning",
+  "description": "How AiSOC versions releases, what each digit means, the deprecation policy, and the procedure to upgrade in place.",
+  "source": "@site/docs/operations/upgrades.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/upgrades",
+  "permalink": "/AiSOC/docs/operations/upgrades",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/upgrades.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6,
+    "title": "Upgrades & versioning",
+    "description": "How AiSOC versions releases, what each digit means, the deprecation policy, and the procedure to upgrade in place."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Theming (light & dark)",
+    "permalink": "/AiSOC/docs/operations/theming"
+  },
+  "next": {
+    "title": "Notifications & alerting",
+    "permalink": "/AiSOC/docs/operations/notifications"
+  }
+}

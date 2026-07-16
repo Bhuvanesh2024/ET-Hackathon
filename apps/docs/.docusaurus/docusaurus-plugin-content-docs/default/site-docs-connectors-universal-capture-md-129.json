@@ -1,0 +1,29 @@
+{
+  "id": "connectors/universal-capture",
+  "title": "Universal capture (push & email)",
+  "description": "Webhook URLs, email relay, CEF syslog, and Splunk HEC — accept any alert source with five-minute setup.",
+  "source": "@site/docs/connectors/universal-capture.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/universal-capture",
+  "permalink": "/AiSOC/docs/connectors/universal-capture",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/universal-capture.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Universal capture (push & email)",
+    "description": "Webhook URLs, email relay, CEF syslog, and Splunk HEC — accept any alert source with five-minute setup."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Capability matrix",
+    "permalink": "/AiSOC/docs/connectors/api-coverage"
+  },
+  "next": {
+    "title": "Microsoft Entra ID",
+    "permalink": "/AiSOC/docs/connectors/azure-entra"
+  }
+}

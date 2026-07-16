@@ -1,0 +1,20 @@
+{
+  "id": "connectors/abnormal_security",
+  "title": "Abnormal Security",
+  "description": "Abnormal Security behavioural-AI email threat events into AiSOC via the public REST API.",
+  "source": "@site/docs/connectors/abnormal_security.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/abnormal_security",
+  "permalink": "/AiSOC/docs/connectors/abnormal_security",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/abnormal_security.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 76,
+  "frontMatter": {
+    "sidebar_position": 76,
+    "title": "Abnormal Security",
+    "description": "Abnormal Security behavioural-AI email threat events into AiSOC via the public REST API."
+  }
+}

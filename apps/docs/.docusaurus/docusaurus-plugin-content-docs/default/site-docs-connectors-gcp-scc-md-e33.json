@@ -1,0 +1,29 @@
+{
+  "id": "connectors/gcp-scc",
+  "title": "GCP Security Command Center",
+  "description": "Posture and threat findings from Google Cloud Security Command Center (SCC) into AiSOC.",
+  "source": "@site/docs/connectors/gcp-scc.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/gcp-scc",
+  "permalink": "/AiSOC/docs/connectors/gcp-scc",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/gcp-scc.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6,
+    "title": "GCP Security Command Center",
+    "description": "Posture and threat findings from Google Cloud Security Command Center (SCC) into AiSOC."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "GCP Cloud Audit Logs",
+    "permalink": "/AiSOC/docs/connectors/gcp-cloud-audit"
+  },
+  "next": {
+    "title": "Microsoft 365 Audit",
+    "permalink": "/AiSOC/docs/connectors/m365-audit"
+  }
+}

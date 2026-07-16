@@ -1,0 +1,29 @@
+{
+  "id": "operations/managed-instance",
+  "title": "Managed instance (tryaisoc.com)",
+  "description": "How the AiSOC managed beta works — what's deployed, how a customer is onboarded, SLAs, and billing.",
+  "source": "@site/docs/operations/managed-instance.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/managed-instance",
+  "permalink": "/AiSOC/docs/operations/managed-instance",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/managed-instance.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 13,
+  "frontMatter": {
+    "sidebar_position": 13,
+    "title": "Managed instance (tryaisoc.com)",
+    "description": "How the AiSOC managed beta works — what's deployed, how a customer is onboarded, SLAs, and billing."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Adoption consultation questions",
+    "permalink": "/AiSOC/docs/operations/adoption-questions"
+  },
+  "next": {
+    "title": "Plugin Overview",
+    "permalink": "/AiSOC/docs/plugins/overview"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "architecture/graph-schema",
+  "title": "Security knowledge graph schema",
+  "description": "The v1.0 graph schema materialised by services/ingest — node labels, relationships, event-edge properties, and the drift gate that keeps the YAML, the Go enums, and the live database in lockstep.",
+  "source": "@site/docs/architecture/graph-schema.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/graph-schema",
+  "permalink": "/AiSOC/docs/architecture/graph-schema",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/architecture/graph-schema.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Security knowledge graph schema",
+    "description": "The v1.0 graph schema materialised by services/ingest — node labels, relationships, event-edge properties, and the drift gate that keeps the YAML, the Go enums, and the live database in lockstep."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Four agents",
+    "permalink": "/AiSOC/docs/architecture/agents"
+  },
+  "next": {
+    "title": "ITSM as a projection of AiSOC",
+    "permalink": "/AiSOC/docs/architecture/itsm-as-source-of-truth"
+  }
+}

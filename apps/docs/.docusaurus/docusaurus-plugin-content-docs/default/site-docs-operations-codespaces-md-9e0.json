@@ -1,0 +1,24 @@
+{
+  "id": "operations/codespaces",
+  "title": "Codespaces & devcontainers",
+  "description": "AiSOC ships a prebuilt devcontainer image so a fresh Codespace boots from",
+  "source": "@site/docs/operations/codespaces.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/codespaces",
+  "permalink": "/AiSOC/docs/operations/codespaces",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/codespaces.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Air-gapped mode",
+    "permalink": "/AiSOC/docs/operations/air-gapped"
+  },
+  "next": {
+    "title": "Theming (light & dark)",
+    "permalink": "/AiSOC/docs/operations/theming"
+  }
+}

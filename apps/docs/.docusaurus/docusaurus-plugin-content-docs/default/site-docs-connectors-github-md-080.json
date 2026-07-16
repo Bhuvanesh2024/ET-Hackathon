@@ -1,0 +1,29 @@
+{
+  "id": "connectors/github",
+  "title": "GitHub Audit + Code Scanning",
+  "description": "Organization audit log and Code Scanning alerts from GitHub Enterprise / Cloud into AiSOC.",
+  "source": "@site/docs/connectors/github.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/github",
+  "permalink": "/AiSOC/docs/connectors/github",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/github.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 10,
+  "frontMatter": {
+    "sidebar_position": 10,
+    "title": "GitHub Audit + Code Scanning",
+    "description": "Organization audit log and Code Scanning alerts from GitHub Enterprise / Cloud into AiSOC."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Cloudflare Audit Logs",
+    "permalink": "/AiSOC/docs/connectors/cloudflare"
+  },
+  "next": {
+    "title": "Tailscale",
+    "permalink": "/AiSOC/docs/connectors/tailscale"
+  }
+}

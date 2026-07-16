@@ -1,0 +1,29 @@
+{
+  "id": "operations/troubleshooting",
+  "title": "Troubleshooting",
+  "description": "Common AiSOC errors, where to look, and how to recover — from a stuck connector poll to a wedged Kafka consumer to a silent agent.",
+  "source": "@site/docs/operations/troubleshooting.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/troubleshooting",
+  "permalink": "/AiSOC/docs/operations/troubleshooting",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/troubleshooting.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Troubleshooting",
+    "description": "Common AiSOC errors, where to look, and how to recover — from a stuck connector poll to a wedged Kafka consumer to a silent agent."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Case Reports: Auto-Summary & Blameless Post-mortem",
+    "permalink": "/AiSOC/docs/operations/case-reports"
+  },
+  "next": {
+    "title": "FAQ",
+    "permalink": "/AiSOC/docs/operations/faq"
+  }
+}

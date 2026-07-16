@@ -1,0 +1,27 @@
+{
+  "id": "connectors/devo",
+  "title": "Devo",
+  "description": "Ingest triggered alerts into AiSOC (devo connector).",
+  "source": "@site/docs/connectors/devo.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/devo",
+  "permalink": "/AiSOC/docs/connectors/devo",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/devo.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Devo",
+    "description": "Ingest triggered alerts into AiSOC (devo connector)."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Securonix",
+    "permalink": "/AiSOC/docs/connectors/securonix"
+  },
+  "next": {
+    "title": "Netskope",
+    "permalink": "/AiSOC/docs/connectors/netskope"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "benchmark-methodology",
+  "title": "Benchmark Methodology",
+  "description": "How AiSOC's public eval is built — dataset, substrate vs wet eval, rate card, exact reproduction commands, and the threats to validity we are honest about. The reference document for anyone reproducing the numbers on the benchmark page or comparing AiSOC against their own SOC.",
+  "source": "@site/docs/benchmark-methodology.md",
+  "sourceDirName": ".",
+  "slug": "/benchmark-methodology",
+  "permalink": "/AiSOC/docs/benchmark-methodology",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/benchmark-methodology.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Benchmark Methodology",
+    "description": "How AiSOC's public eval is built — dataset, substrate vs wet eval, rate card, exact reproduction commands, and the threats to validity we are honest about. The reference document for anyone reproducing the numbers on the benchmark page or comparing AiSOC against their own SOC."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Public Eval Harness",
+    "permalink": "/AiSOC/docs/benchmark"
+  },
+  "next": {
+    "title": "Public Scoreboard",
+    "permalink": "/AiSOC/docs/benchmark-scoreboard"
+  }
+}

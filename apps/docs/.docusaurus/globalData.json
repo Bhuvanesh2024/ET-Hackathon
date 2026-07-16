@@ -1,0 +1,601 @@
+{
+  "docusaurus-plugin-content-docs": {
+    "default": {
+      "path": "/AiSOC/docs",
+      "versions": [
+        {
+          "name": "current",
+          "label": "Next",
+          "isLast": true,
+          "path": "/AiSOC/docs",
+          "mainDocId": "intro",
+          "docs": [
+            {
+              "id": "api/graphql",
+              "path": "/AiSOC/docs/api/graphql",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "api/rest",
+              "path": "/AiSOC/docs/api/rest",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "api/websocket",
+              "path": "/AiSOC/docs/api/websocket",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "architecture",
+              "path": "/AiSOC/docs/architecture",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "architecture/agents",
+              "path": "/AiSOC/docs/architecture/agents",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "architecture/graph-schema",
+              "path": "/AiSOC/docs/architecture/graph-schema",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "architecture/itsm-as-source-of-truth",
+              "path": "/AiSOC/docs/architecture/itsm-as-source-of-truth",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "architecture/overview",
+              "path": "/AiSOC/docs/architecture/overview",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "benchmark",
+              "path": "/AiSOC/docs/benchmark",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "benchmark-methodology",
+              "path": "/AiSOC/docs/benchmark-methodology",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "benchmark-scoreboard",
+              "path": "/AiSOC/docs/benchmark-scoreboard",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "benchmarks/alert-reduction",
+              "path": "/AiSOC/docs/benchmarks/alert-reduction",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "concepts/automation-maturity",
+              "path": "/AiSOC/docs/concepts/automation-maturity",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "concepts/capabilities",
+              "path": "/AiSOC/docs/concepts/capabilities",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "concepts/cases",
+              "path": "/AiSOC/docs/concepts/cases",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "concepts/detections",
+              "path": "/AiSOC/docs/concepts/detections",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "concepts/live-actions",
+              "path": "/AiSOC/docs/concepts/live-actions",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "concepts/llmops",
+              "path": "/AiSOC/docs/concepts/llmops",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "concepts/model-router",
+              "path": "/AiSOC/docs/concepts/model-router",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "concepts/playbooks",
+              "path": "/AiSOC/docs/concepts/playbooks",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/abnormal_security",
+              "path": "/AiSOC/docs/connectors/abnormal_security"
+            },
+            {
+              "id": "connectors/api-coverage",
+              "path": "/AiSOC/docs/connectors/api-coverage",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/auditd",
+              "path": "/AiSOC/docs/connectors/auditd",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/aws-cloudtrail",
+              "path": "/AiSOC/docs/connectors/aws-cloudtrail",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/aws-guardduty",
+              "path": "/AiSOC/docs/connectors/aws-guardduty",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/aws-security-hub",
+              "path": "/AiSOC/docs/connectors/aws-security-hub",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/aws-vpc-flow",
+              "path": "/AiSOC/docs/connectors/aws-vpc-flow",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/azure-activity",
+              "path": "/AiSOC/docs/connectors/azure-activity",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/azure-defender",
+              "path": "/AiSOC/docs/connectors/azure-defender",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/azure-entra",
+              "path": "/AiSOC/docs/connectors/azure-entra",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/box",
+              "path": "/AiSOC/docs/connectors/box"
+            },
+            {
+              "id": "connectors/cloudflare",
+              "path": "/AiSOC/docs/connectors/cloudflare",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/cloudflare-zt",
+              "path": "/AiSOC/docs/connectors/cloudflare-zt"
+            },
+            {
+              "id": "connectors/confluence-audit",
+              "path": "/AiSOC/docs/connectors/confluence-audit"
+            },
+            {
+              "id": "connectors/datadog",
+              "path": "/AiSOC/docs/connectors/datadog"
+            },
+            {
+              "id": "connectors/devo",
+              "path": "/AiSOC/docs/connectors/devo",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/dropbox",
+              "path": "/AiSOC/docs/connectors/dropbox"
+            },
+            {
+              "id": "connectors/endpoint-decision-matrix",
+              "path": "/AiSOC/docs/connectors/endpoint-decision-matrix",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/exabeam",
+              "path": "/AiSOC/docs/connectors/exabeam",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/falco",
+              "path": "/AiSOC/docs/connectors/falco"
+            },
+            {
+              "id": "connectors/fleetdm",
+              "path": "/AiSOC/docs/connectors/fleetdm",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/gcp-cloud-audit",
+              "path": "/AiSOC/docs/connectors/gcp-cloud-audit",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/gcp-scc",
+              "path": "/AiSOC/docs/connectors/gcp-scc",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/github",
+              "path": "/AiSOC/docs/connectors/github",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/gitlab",
+              "path": "/AiSOC/docs/connectors/gitlab"
+            },
+            {
+              "id": "connectors/google-workspace",
+              "path": "/AiSOC/docs/connectors/google-workspace",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/hello-connector",
+              "path": "/AiSOC/docs/connectors/hello-connector",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/index",
+              "path": "/AiSOC/docs/connectors/",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/kubernetes-audit",
+              "path": "/AiSOC/docs/connectors/kubernetes-audit",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/lacework",
+              "path": "/AiSOC/docs/connectors/lacework",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/llm_usage",
+              "path": "/AiSOC/docs/connectors/llm_usage",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/m365-audit",
+              "path": "/AiSOC/docs/connectors/m365-audit",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/netskope",
+              "path": "/AiSOC/docs/connectors/netskope",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/oci",
+              "path": "/AiSOC/docs/connectors/oci"
+            },
+            {
+              "id": "connectors/opsgenie",
+              "path": "/AiSOC/docs/connectors/opsgenie"
+            },
+            {
+              "id": "connectors/orca",
+              "path": "/AiSOC/docs/connectors/orca",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/osctrl",
+              "path": "/AiSOC/docs/connectors/osctrl",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/osquery-extensions",
+              "path": "/AiSOC/docs/connectors/osquery-extensions",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/pagerduty",
+              "path": "/AiSOC/docs/connectors/pagerduty"
+            },
+            {
+              "id": "connectors/prisma-cloud",
+              "path": "/AiSOC/docs/connectors/prisma-cloud",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/qradar",
+              "path": "/AiSOC/docs/connectors/qradar",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/securonix",
+              "path": "/AiSOC/docs/connectors/securonix",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/snowflake",
+              "path": "/AiSOC/docs/connectors/snowflake"
+            },
+            {
+              "id": "connectors/sublime_security",
+              "path": "/AiSOC/docs/connectors/sublime_security"
+            },
+            {
+              "id": "connectors/sysdig",
+              "path": "/AiSOC/docs/connectors/sysdig"
+            },
+            {
+              "id": "connectors/syslog_cef",
+              "path": "/AiSOC/docs/connectors/syslog_cef",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/tailscale",
+              "path": "/AiSOC/docs/connectors/tailscale",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/tines",
+              "path": "/AiSOC/docs/connectors/tines"
+            },
+            {
+              "id": "connectors/torq",
+              "path": "/AiSOC/docs/connectors/torq"
+            },
+            {
+              "id": "connectors/universal-capture",
+              "path": "/AiSOC/docs/connectors/universal-capture",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/vault",
+              "path": "/AiSOC/docs/connectors/vault"
+            },
+            {
+              "id": "connectors/wazuh",
+              "path": "/AiSOC/docs/connectors/wazuh",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/windows_event",
+              "path": "/AiSOC/docs/connectors/windows_event",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/wiz",
+              "path": "/AiSOC/docs/connectors/wiz",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "connectors/zeek_suricata",
+              "path": "/AiSOC/docs/connectors/zeek_suricata",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "console/funnel-kpis",
+              "path": "/AiSOC/docs/console/funnel-kpis",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "console/investigation-rail",
+              "path": "/AiSOC/docs/console/investigation-rail",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "console/queue",
+              "path": "/AiSOC/docs/console/queue",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "console/rule-tuning",
+              "path": "/AiSOC/docs/console/rule-tuning",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "contributing/dev-setup",
+              "path": "/AiSOC/docs/contributing/dev-setup",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "contributing/guidelines",
+              "path": "/AiSOC/docs/contributing/guidelines",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "deployment/azure",
+              "path": "/AiSOC/docs/deployment/azure",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "deployment/docker",
+              "path": "/AiSOC/docs/deployment/docker",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "deployment/env-vars",
+              "path": "/AiSOC/docs/deployment/env-vars",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "deployment/gcp",
+              "path": "/AiSOC/docs/deployment/gcp",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "deployment/kubernetes",
+              "path": "/AiSOC/docs/deployment/kubernetes",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "detections/coverage",
+              "path": "/AiSOC/docs/detections/coverage",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "detections/hello-hunt",
+              "path": "/AiSOC/docs/detections/hello-hunt",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "features/attack-path-agent",
+              "path": "/AiSOC/docs/features/attack-path-agent",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "features/connector-health",
+              "path": "/AiSOC/docs/features/connector-health",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "features/data-pipeline",
+              "path": "/AiSOC/docs/features/data-pipeline",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "glossary",
+              "path": "/AiSOC/docs/glossary",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "installation",
+              "path": "/AiSOC/docs/installation",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "integrations/mcp",
+              "path": "/AiSOC/docs/integrations/mcp",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "integrations/misp-push",
+              "path": "/AiSOC/docs/integrations/misp-push",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "intro",
+              "path": "/AiSOC/docs/intro",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/adoption-questions",
+              "path": "/AiSOC/docs/operations/adoption-questions",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/air-gapped",
+              "path": "/AiSOC/docs/operations/air-gapped",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/airgap",
+              "path": "/AiSOC/docs/operations/airgap",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/case-reports",
+              "path": "/AiSOC/docs/operations/case-reports",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/codespaces",
+              "path": "/AiSOC/docs/operations/codespaces",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/credentials",
+              "path": "/AiSOC/docs/operations/credentials",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/faq",
+              "path": "/AiSOC/docs/operations/faq",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/managed-instance",
+              "path": "/AiSOC/docs/operations/managed-instance",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/notifications",
+              "path": "/AiSOC/docs/operations/notifications",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/secrets",
+              "path": "/AiSOC/docs/operations/secrets",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/security",
+              "path": "/AiSOC/docs/operations/security",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/theming",
+              "path": "/AiSOC/docs/operations/theming",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/troubleshooting",
+              "path": "/AiSOC/docs/operations/troubleshooting",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "operations/upgrades",
+              "path": "/AiSOC/docs/operations/upgrades",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "plugins/cli",
+              "path": "/AiSOC/docs/plugins/cli",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "plugins/go-sdk",
+              "path": "/AiSOC/docs/plugins/go-sdk",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "plugins/hello-plugin",
+              "path": "/AiSOC/docs/plugins/hello-plugin",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "plugins/lifecycle",
+              "path": "/AiSOC/docs/plugins/lifecycle",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "plugins/overview",
+              "path": "/AiSOC/docs/plugins/overview",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "plugins/publishing",
+              "path": "/AiSOC/docs/plugins/publishing",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "plugins/python-sdk",
+              "path": "/AiSOC/docs/plugins/python-sdk",
+              "sidebar": "docsSidebar"
+            },
+            {
+              "id": "quickstart",
+              "path": "/AiSOC/docs/quickstart",
+              "sidebar": "docsSidebar"
+            }
+          ],
+          "draftIds": [],
+          "sidebars": {
+            "docsSidebar": {
+              "link": {
+                "path": "/AiSOC/docs/intro",
+                "label": "intro"
+              }
+            }
+          }
+        }
+      ],
+      "breadcrumbs": true
+    }
+  }
+}

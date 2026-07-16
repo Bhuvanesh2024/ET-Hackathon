@@ -1,0 +1,27 @@
+{
+  "id": "connectors/zeek_suricata",
+  "title": "Zeek / Suricata NDR",
+  "description": "Ingest Zeek notice + Suricata eve.json alerts into AiSOC (zeek_suricata connector).",
+  "source": "@site/docs/connectors/zeek_suricata.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/zeek_suricata",
+  "permalink": "/AiSOC/docs/connectors/zeek_suricata",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/zeek_suricata.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Zeek / Suricata NDR",
+    "description": "Ingest Zeek notice + Suricata eve.json alerts into AiSOC (zeek_suricata connector)."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Windows Event / Sysmon",
+    "permalink": "/AiSOC/docs/connectors/windows_event"
+  },
+  "next": {
+    "title": "Syslog / CEF",
+    "permalink": "/AiSOC/docs/connectors/syslog_cef"
+  }
+}

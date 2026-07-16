@@ -1,0 +1,27 @@
+{
+  "id": "deployment/gcp",
+  "title": "GCP (Cloud Run + Cloud SQL)",
+  "description": "A serverless-first Terraform skeleton lives at",
+  "source": "@site/docs/deployment/gcp.md",
+  "sourceDirName": "deployment",
+  "slug": "/deployment/gcp",
+  "permalink": "/AiSOC/docs/deployment/gcp",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/deployment/gcp.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Kubernetes Deployment",
+    "permalink": "/AiSOC/docs/deployment/kubernetes"
+  },
+  "next": {
+    "title": "Azure (Container Apps + Postgres Flexible Server)",
+    "permalink": "/AiSOC/docs/deployment/azure"
+  }
+}

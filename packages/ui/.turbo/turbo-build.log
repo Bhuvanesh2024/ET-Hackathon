@@ -1,0 +1,4 @@
+
+> @aisoc/ui@0.1.0 build D:\Project\ET-Hackathon\AiSOC\packages\ui
+> tsc && node -e "const fs=require('fs'); fs.mkdirSync('dist', {recursive:true}); try { fs.copyFileSync('src/styles.css', 'dist/styles.css'); } catch(e){}"
+

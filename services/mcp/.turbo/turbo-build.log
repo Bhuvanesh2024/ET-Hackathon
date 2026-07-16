@@ -1,0 +1,4 @@
+
+> @aisoc/mcp@0.1.0 build D:\Project\ET-Hackathon\AiSOC\services\mcp
+> tsc -p tsconfig.json && node -e "import('node:fs').then(fs=>fs.chmodSync('dist/index.js', 0o755))"
+

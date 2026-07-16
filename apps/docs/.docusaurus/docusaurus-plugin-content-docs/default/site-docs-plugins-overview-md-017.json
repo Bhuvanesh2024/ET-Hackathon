@@ -1,0 +1,27 @@
+{
+  "id": "plugins/overview",
+  "title": "Plugin Overview",
+  "description": "AiSOC's plugin system lets the community extend the platform with new enrichers, actions, and connectors — all without forking the core.",
+  "source": "@site/docs/plugins/overview.md",
+  "sourceDirName": "plugins",
+  "slug": "/plugins/overview",
+  "permalink": "/AiSOC/docs/plugins/overview",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/plugins/overview.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Managed instance (tryaisoc.com)",
+    "permalink": "/AiSOC/docs/operations/managed-instance"
+  },
+  "next": {
+    "title": "Python Plugin SDK",
+    "permalink": "/AiSOC/docs/plugins/python-sdk"
+  }
+}

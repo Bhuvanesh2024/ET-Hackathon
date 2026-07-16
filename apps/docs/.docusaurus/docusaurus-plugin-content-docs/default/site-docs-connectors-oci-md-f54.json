@@ -1,0 +1,20 @@
+{
+  "id": "connectors/oci",
+  "title": "Oracle Cloud Infrastructure (OCI)",
+  "description": "OCI Audit service events into AiSOC via the OCI Audit ListEvents API.",
+  "source": "@site/docs/connectors/oci.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/oci",
+  "permalink": "/AiSOC/docs/connectors/oci",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/oci.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 80,
+  "frontMatter": {
+    "sidebar_position": 80,
+    "title": "Oracle Cloud Infrastructure (OCI)",
+    "description": "OCI Audit service events into AiSOC via the OCI Audit ListEvents API."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "deployment/env-vars",
+  "title": "Environment Variables",
+  "description": "This page is the source of truth for every environment variable AiSOC reads at runtime. Each section maps to a single service, mirroring the layout of services/ in the repo.",
+  "source": "@site/docs/deployment/env-vars.md",
+  "sourceDirName": "deployment",
+  "slug": "/deployment/env-vars",
+  "permalink": "/AiSOC/docs/deployment/env-vars",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/deployment/env-vars.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Azure (Container Apps + Postgres Flexible Server)",
+    "permalink": "/AiSOC/docs/deployment/azure"
+  },
+  "next": {
+    "title": "Development Setup",
+    "permalink": "/AiSOC/docs/contributing/dev-setup"
+  }
+}

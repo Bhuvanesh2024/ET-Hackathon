@@ -1,0 +1,29 @@
+{
+  "id": "connectors/aws-security-hub",
+  "title": "AWS Security Hub",
+  "description": "AWS Security Hub findings (GuardDuty, Inspector, Macie, third-party) with optional inline IP block / allow via EC2 security groups.",
+  "source": "@site/docs/connectors/aws-security-hub.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/aws-security-hub",
+  "permalink": "/AiSOC/docs/connectors/aws-security-hub",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/aws-security-hub.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 17,
+  "frontMatter": {
+    "sidebar_position": 17,
+    "title": "AWS Security Hub",
+    "description": "AWS Security Hub findings (GuardDuty, Inspector, Macie, third-party) with optional inline IP block / allow via EC2 security groups."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Wiz",
+    "permalink": "/AiSOC/docs/connectors/wiz"
+  },
+  "next": {
+    "title": "Lacework",
+    "permalink": "/AiSOC/docs/connectors/lacework"
+  }
+}

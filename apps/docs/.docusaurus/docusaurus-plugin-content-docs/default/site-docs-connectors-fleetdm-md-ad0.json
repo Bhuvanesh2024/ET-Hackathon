@@ -1,0 +1,29 @@
+{
+  "id": "connectors/fleetdm",
+  "title": "FleetDM",
+  "description": "Pull host posture and saved-query report rows from FleetDM into AiSOC.",
+  "source": "@site/docs/connectors/fleetdm.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/fleetdm",
+  "permalink": "/AiSOC/docs/connectors/fleetdm",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/fleetdm.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 15,
+  "frontMatter": {
+    "sidebar_position": 15,
+    "title": "FleetDM",
+    "description": "Pull host posture and saved-query report rows from FleetDM into AiSOC."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Wazuh",
+    "permalink": "/AiSOC/docs/connectors/wazuh"
+  },
+  "next": {
+    "title": "osquery Extensions",
+    "permalink": "/AiSOC/docs/connectors/osquery-extensions"
+  }
+}

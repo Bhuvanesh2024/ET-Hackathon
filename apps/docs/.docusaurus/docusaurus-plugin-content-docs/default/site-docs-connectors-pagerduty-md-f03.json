@@ -1,0 +1,20 @@
+{
+  "id": "connectors/pagerduty",
+  "title": "PagerDuty",
+  "description": "Pull PagerDuty incident lifecycle and audit-record events into AiSOC via the REST API.",
+  "source": "@site/docs/connectors/pagerduty.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/pagerduty",
+  "permalink": "/AiSOC/docs/connectors/pagerduty",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/pagerduty.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 73,
+  "frontMatter": {
+    "sidebar_position": 73,
+    "title": "PagerDuty",
+    "description": "Pull PagerDuty incident lifecycle and audit-record events into AiSOC via the REST API."
+  }
+}

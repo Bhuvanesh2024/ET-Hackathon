@@ -1,0 +1,29 @@
+{
+  "id": "connectors/google-workspace",
+  "title": "Google Workspace",
+  "description": "Admin, login, drive, and token activity from Google Workspace (formerly G Suite) into AiSOC via the Reports API.",
+  "source": "@site/docs/connectors/google-workspace.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/google-workspace",
+  "permalink": "/AiSOC/docs/connectors/google-workspace",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/google-workspace.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 8,
+  "frontMatter": {
+    "sidebar_position": 8,
+    "title": "Google Workspace",
+    "description": "Admin, login, drive, and token activity from Google Workspace (formerly G Suite) into AiSOC via the Reports API."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Microsoft 365 Audit",
+    "permalink": "/AiSOC/docs/connectors/m365-audit"
+  },
+  "next": {
+    "title": "Cloudflare Audit Logs",
+    "permalink": "/AiSOC/docs/connectors/cloudflare"
+  }
+}

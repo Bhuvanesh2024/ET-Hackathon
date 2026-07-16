@@ -1,0 +1,29 @@
+{
+  "id": "connectors/kubernetes-audit",
+  "title": "Kubernetes Audit Logs",
+  "description": "Dual-mode Kubernetes apiserver audit log connector — webhook (apiserver pushes to AiSOC's inbox) or file_tail (AiSOC reads a local audit log forward from a byte cursor). Powers cluster-level detections for kubectl exec, RBAC escalation, ServiceAccount token theft, and impersonation.",
+  "source": "@site/docs/connectors/kubernetes-audit.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/kubernetes-audit",
+  "permalink": "/AiSOC/docs/connectors/kubernetes-audit",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/kubernetes-audit.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 24,
+  "frontMatter": {
+    "sidebar_position": 24,
+    "title": "Kubernetes Audit Logs",
+    "description": "Dual-mode Kubernetes apiserver audit log connector — webhook (apiserver pushes to AiSOC's inbox) or file_tail (AiSOC reads a local audit log forward from a byte cursor). Powers cluster-level detections for kubectl exec, RBAC escalation, ServiceAccount token theft, and impersonation."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "AWS VPC Flow Logs",
+    "permalink": "/AiSOC/docs/connectors/aws-vpc-flow"
+  },
+  "next": {
+    "title": "IBM QRadar",
+    "permalink": "/AiSOC/docs/connectors/qradar"
+  }
+}

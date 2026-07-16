@@ -1,0 +1,29 @@
+{
+  "id": "benchmark-scoreboard",
+  "title": "Public Scoreboard",
+  "description": "Auto-updated weekly scoreboard of AiSOC eval runs — date, agent version, MITRE accuracy, MTC p50/p95, total USD cost, total tokens. Substrate rows are deterministic CI gates (clearly labelled); wet-eval rows are appended by the T5.5 weekly job. Reproducible, append-only, public.",
+  "source": "@site/docs/benchmark-scoreboard.mdx",
+  "sourceDirName": ".",
+  "slug": "/benchmark-scoreboard",
+  "permalink": "/AiSOC/docs/benchmark-scoreboard",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/benchmark-scoreboard.mdx",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6,
+    "title": "Public Scoreboard",
+    "description": "Auto-updated weekly scoreboard of AiSOC eval runs — date, agent version, MITRE accuracy, MTC p50/p95, total USD cost, total tokens. Substrate rows are deterministic CI gates (clearly labelled); wet-eval rows are appended by the T5.5 weekly job. Reproducible, append-only, public."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Benchmark Methodology",
+    "permalink": "/AiSOC/docs/benchmark-methodology"
+  },
+  "next": {
+    "title": "Platform Capabilities",
+    "permalink": "/AiSOC/docs/concepts/capabilities"
+  }
+}

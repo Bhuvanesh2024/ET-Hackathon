@@ -1,0 +1,29 @@
+{
+  "id": "benchmarks/alert-reduction",
+  "title": "Alert Reduction",
+  "description": "How the AiSOC alert-fusion substrate collapses a noisy 1,000-alert stream into ~247 incidents while losing zero critical alerts. Methodology, latest measured numbers, reproduction, and CI artefact location.",
+  "source": "@site/docs/benchmarks/alert-reduction.md",
+  "sourceDirName": "benchmarks",
+  "slug": "/benchmarks/alert-reduction",
+  "permalink": "/AiSOC/docs/benchmarks/alert-reduction",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/benchmarks/alert-reduction.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Alert Reduction",
+    "description": "How the AiSOC alert-fusion substrate collapses a noisy 1,000-alert stream into ~247 incidents while losing zero critical alerts. Methodology, latest measured numbers, reproduction, and CI artefact location."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Hello, hunt — write your first AiSOC detection",
+    "permalink": "/AiSOC/docs/detections/hello-hunt"
+  },
+  "next": {
+    "title": "Security model",
+    "permalink": "/AiSOC/docs/operations/security"
+  }
+}

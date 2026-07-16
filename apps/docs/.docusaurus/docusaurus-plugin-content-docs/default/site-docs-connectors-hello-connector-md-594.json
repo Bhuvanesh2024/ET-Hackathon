@@ -1,0 +1,29 @@
+{
+  "id": "connectors/hello-connector",
+  "title": "Hello, connector — write your first AiSOC integration",
+  "description": "A walkthrough that builds a real, runnable AiSOC connector against httpbin.org. No vendor account, no API key, just the BaseConnector contract front to back.",
+  "source": "@site/docs/connectors/hello-connector.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/hello-connector",
+  "permalink": "/AiSOC/docs/connectors/hello-connector",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/hello-connector.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Hello, connector — write your first AiSOC integration",
+    "description": "A walkthrough that builds a real, runnable AiSOC connector against httpbin.org. No vendor account, no API key, just the BaseConnector contract front to back."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Connectors overview",
+    "permalink": "/AiSOC/docs/connectors/"
+  },
+  "next": {
+    "title": "Endpoint connector decision matrix",
+    "permalink": "/AiSOC/docs/connectors/endpoint-decision-matrix"
+  }
+}

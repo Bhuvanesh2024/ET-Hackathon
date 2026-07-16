@@ -1,0 +1,29 @@
+{
+  "id": "operations/notifications",
+  "title": "Notifications & alerting",
+  "description": "All the ways AiSOC notifies humans — Slack ChatOps, Web Push to the responder PWA, email/webhook tickets, and honeytoken first-touch alerts — and how to configure each one.",
+  "source": "@site/docs/operations/notifications.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/notifications",
+  "permalink": "/AiSOC/docs/operations/notifications",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/notifications.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 9,
+  "frontMatter": {
+    "sidebar_position": 9,
+    "title": "Notifications & alerting",
+    "description": "All the ways AiSOC notifies humans — Slack ChatOps, Web Push to the responder PWA, email/webhook tickets, and honeytoken first-touch alerts — and how to configure each one."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Upgrades & versioning",
+    "permalink": "/AiSOC/docs/operations/upgrades"
+  },
+  "next": {
+    "title": "Case Reports: Auto-Summary & Blameless Post-mortem",
+    "permalink": "/AiSOC/docs/operations/case-reports"
+  }
+}

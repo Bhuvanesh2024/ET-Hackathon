@@ -1,0 +1,29 @@
+{
+  "id": "connectors/azure-activity",
+  "title": "Azure Activity Logs",
+  "description": "Subscription-scope control-plane events from Azure Resource Manager into AiSOC — IAM grants, policy edits, resource changes.",
+  "source": "@site/docs/connectors/azure-activity.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/azure-activity",
+  "permalink": "/AiSOC/docs/connectors/azure-activity",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/azure-activity.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Azure Activity Logs",
+    "description": "Subscription-scope control-plane events from Azure Resource Manager into AiSOC — IAM grants, policy edits, resource changes."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Microsoft Entra ID",
+    "permalink": "/AiSOC/docs/connectors/azure-entra"
+  },
+  "next": {
+    "title": "Microsoft Defender (XDR)",
+    "permalink": "/AiSOC/docs/connectors/azure-defender"
+  }
+}

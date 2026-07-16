@@ -1,0 +1,29 @@
+{
+  "id": "connectors/wazuh",
+  "title": "Wazuh",
+  "description": "Pull alerts from a Wazuh indexer (OpenSearch-compatible) into AiSOC for SIEM and HIDS coverage.",
+  "source": "@site/docs/connectors/wazuh.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/wazuh",
+  "permalink": "/AiSOC/docs/connectors/wazuh",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/wazuh.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 15,
+  "frontMatter": {
+    "sidebar_position": 15,
+    "title": "Wazuh",
+    "description": "Pull alerts from a Wazuh indexer (OpenSearch-compatible) into AiSOC for SIEM and HIDS coverage."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "osctrl",
+    "permalink": "/AiSOC/docs/connectors/osctrl"
+  },
+  "next": {
+    "title": "FleetDM",
+    "permalink": "/AiSOC/docs/connectors/fleetdm"
+  }
+}

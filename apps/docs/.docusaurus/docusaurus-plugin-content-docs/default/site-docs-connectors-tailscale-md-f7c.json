@@ -1,0 +1,29 @@
+{
+  "id": "connectors/tailscale",
+  "title": "Tailscale",
+  "description": "Zero-trust network audit logs from Tailscale into AiSOC — ACL changes, device approvals, key rotations, and more.",
+  "source": "@site/docs/connectors/tailscale.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/tailscale",
+  "permalink": "/AiSOC/docs/connectors/tailscale",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/tailscale.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 11,
+  "frontMatter": {
+    "sidebar_position": 11,
+    "title": "Tailscale",
+    "description": "Zero-trust network audit logs from Tailscale into AiSOC — ACL changes, device approvals, key rotations, and more."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "GitHub Audit + Code Scanning",
+    "permalink": "/AiSOC/docs/connectors/github"
+  },
+  "next": {
+    "title": "osctrl",
+    "permalink": "/AiSOC/docs/connectors/osctrl"
+  }
+}

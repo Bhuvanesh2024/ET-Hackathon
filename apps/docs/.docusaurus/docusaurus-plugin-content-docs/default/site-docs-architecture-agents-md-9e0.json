@@ -1,0 +1,29 @@
+{
+  "id": "architecture/agents",
+  "title": "The four AiSOC agents",
+  "description": "AiSOC ships with exactly four named agents, one per stage of how a SOC",
+  "source": "@site/docs/architecture/agents.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/agents",
+  "permalink": "/AiSOC/docs/architecture/agents",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/architecture/agents.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "title": "The four AiSOC agents",
+    "sidebar_label": "Four agents",
+    "sidebar_position": 2
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Repository overview",
+    "permalink": "/AiSOC/docs/architecture/overview"
+  },
+  "next": {
+    "title": "Security knowledge graph schema",
+    "permalink": "/AiSOC/docs/architecture/graph-schema"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "connectors/orca",
+  "title": "Orca Security",
+  "description": "Orca Security CNAPP alerts across workload, container, cloud configuration, identity, and data risk surfaces into AiSOC via the unified /api/alerts API.",
+  "source": "@site/docs/connectors/orca.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/orca",
+  "permalink": "/AiSOC/docs/connectors/orca",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/orca.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 20,
+  "frontMatter": {
+    "sidebar_position": 20,
+    "title": "Orca Security",
+    "description": "Orca Security CNAPP alerts across workload, container, cloud configuration, identity, and data risk surfaces into AiSOC via the unified /api/alerts API."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Prisma Cloud",
+    "permalink": "/AiSOC/docs/connectors/prisma-cloud"
+  },
+  "next": {
+    "title": "AWS GuardDuty",
+    "permalink": "/AiSOC/docs/connectors/aws-guardduty"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "connectors/falco",
+  "title": "Falco",
+  "description": "Receive Falco / falcosidekick runtime security events over HTTP into AiSOC.",
+  "source": "@site/docs/connectors/falco.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/falco",
+  "permalink": "/AiSOC/docs/connectors/falco",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/falco.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 72,
+  "frontMatter": {
+    "sidebar_position": 72,
+    "title": "Falco",
+    "description": "Receive Falco / falcosidekick runtime security events over HTTP into AiSOC."
+  }
+}

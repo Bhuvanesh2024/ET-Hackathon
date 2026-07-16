@@ -1,0 +1,2 @@
+[console_scripts]
+aisoc-sandbox = aisoc_sandbox.cli:main

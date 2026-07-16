@@ -1,0 +1,20 @@
+{
+  "id": "connectors/dropbox",
+  "title": "Dropbox",
+  "description": "Dropbox Business team audit log events into AiSOC via /2/team_log/get_events.",
+  "source": "@site/docs/connectors/dropbox.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/dropbox",
+  "permalink": "/AiSOC/docs/connectors/dropbox",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/dropbox.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 79,
+  "frontMatter": {
+    "sidebar_position": 79,
+    "title": "Dropbox",
+    "description": "Dropbox Business team audit log events into AiSOC via /2/team_log/get_events."
+  }
+}

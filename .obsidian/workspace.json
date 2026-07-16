@@ -1,0 +1,196 @@
+{
+  "main": {
+    "id": "3f60b36496ec83b9",
+    "type": "split",
+    "children": [
+      {
+        "id": "e16e979413405843",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "7085761d319aab6c",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ab1d4bb5b8303deb",
+    "type": "split",
+    "children": [
+      {
+        "id": "e076940eb3ce31ef",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "0c5106f21afaeef1",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "38a54479be3a496f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "4689cbe07f9af8df",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "95bd51578e0a2339",
+    "type": "split",
+    "children": [
+      {
+        "id": "65e01cb5043bf169",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1118ee9fa590c44b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "1b21d3f7846910f0",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "e245be46da785fa3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "a6b7622c50af0ec8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "9bef02ae0bc09f72",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "7085761d319aab6c",
+  "lastOpenFiles": [
+    "README.md",
+    "_tmp_28940_e6a105690f9a40588981a03ddb9eac0a",
+    "_tmp_16184_9b7ccddcd53e61e11cae93f5d6585914",
+    "_tmp_16952_795e3e952a89acbfd3d2ebaac55c7724",
+    "node_modules",
+    "_tmp_40768_14426f6f3412398adfee79b55d088368",
+    "_tmp_22188_10b43cce52b3473bf9b7cc303b2aa89a",
+    "_tmp_56884_43911827e887a43712428a8f1d35d2c5",
+    "Cyber/Challenge Evaluation.md",
+    "Cyber/Architecture.md",
+    "Cyber/Project Plan.md",
+    "Cyber/Skills Needed.md",
+    "examples/alerts/cisa-kev-recent.json",
+    "scripts/ingest_cisa_kev.py"
+  ]
+}

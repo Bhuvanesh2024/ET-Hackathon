@@ -1,0 +1,29 @@
+{
+  "id": "plugins/lifecycle",
+  "title": "Plugin lifecycle",
+  "description": "How a plugin moves from \"files on disk\" to \"running, signature-verified, hot-reloadable code in the platform\" — and how to operate it once it is loaded.",
+  "source": "@site/docs/plugins/lifecycle.md",
+  "sourceDirName": "plugins",
+  "slug": "/plugins/lifecycle",
+  "permalink": "/AiSOC/docs/plugins/lifecycle",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/plugins/lifecycle.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "sidebar_position": 6,
+    "title": "Plugin lifecycle",
+    "description": "How a plugin moves from \"files on disk\" to \"running, signature-verified, hot-reloadable code in the platform\" — and how to operate it once it is loaded."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Plugin CLI (aisoc-cli)",
+    "permalink": "/AiSOC/docs/plugins/cli"
+  },
+  "next": {
+    "title": "MCP server (Claude / Cursor / Cody)",
+    "permalink": "/AiSOC/docs/integrations/mcp"
+  }
+}

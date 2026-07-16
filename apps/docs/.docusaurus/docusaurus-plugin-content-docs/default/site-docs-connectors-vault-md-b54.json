@@ -1,0 +1,20 @@
+{
+  "id": "connectors/vault",
+  "title": "HashiCorp Vault",
+  "description": "Stream HashiCorp Vault audit-device events (secrets ops, policy changes, token issuance) into AiSOC.",
+  "source": "@site/docs/connectors/vault.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/vault",
+  "permalink": "/AiSOC/docs/connectors/vault",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/vault.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 83,
+  "frontMatter": {
+    "sidebar_position": 83,
+    "title": "HashiCorp Vault",
+    "description": "Stream HashiCorp Vault audit-device events (secrets ops, policy changes, token issuance) into AiSOC."
+  }
+}

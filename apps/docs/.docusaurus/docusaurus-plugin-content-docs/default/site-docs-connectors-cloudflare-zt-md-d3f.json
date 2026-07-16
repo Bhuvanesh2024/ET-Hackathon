@@ -1,0 +1,20 @@
+{
+  "id": "connectors/cloudflare-zt",
+  "title": "Cloudflare WAF + Zero Trust",
+  "description": "Pull Cloudflare WAF firewall events and Zero Trust Access audit logs into AiSOC.",
+  "source": "@site/docs/connectors/cloudflare-zt.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/cloudflare-zt",
+  "permalink": "/AiSOC/docs/connectors/cloudflare-zt",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/cloudflare-zt.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 85,
+  "frontMatter": {
+    "sidebar_position": 85,
+    "title": "Cloudflare WAF + Zero Trust",
+    "description": "Pull Cloudflare WAF firewall events and Zero Trust Access audit logs into AiSOC."
+  }
+}

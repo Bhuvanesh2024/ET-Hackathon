@@ -1,0 +1,27 @@
+{
+  "id": "connectors/llm_usage",
+  "title": "AI / LLM Usage Audit",
+  "description": "Ingest OpenAI + Anthropic organization audit logs into AiSOC to govern AI adoption.",
+  "source": "@site/docs/connectors/llm_usage.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/llm_usage",
+  "permalink": "/AiSOC/docs/connectors/llm_usage",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/llm_usage.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "AI / LLM Usage Audit",
+    "description": "Ingest OpenAI + Anthropic organization audit logs into AiSOC to govern AI adoption."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Syslog / CEF",
+    "permalink": "/AiSOC/docs/connectors/syslog_cef"
+  },
+  "next": {
+    "title": "Detection Coverage",
+    "permalink": "/AiSOC/docs/detections/coverage"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "features/connector-health",
+  "title": "Connector health & schema-drift sentinel",
+  "description": "How AiSOC fingerprints every connector's event schema, detects drift the moment a vendor changes its API, and gives you a single pane of health across every integration.",
+  "source": "@site/docs/features/connector-health.md",
+  "sourceDirName": "features",
+  "slug": "/features/connector-health",
+  "permalink": "/AiSOC/docs/features/connector-health",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/features/connector-health.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Connector health & schema-drift sentinel",
+    "description": "How AiSOC fingerprints every connector's event schema, detects drift the moment a vendor changes its API, and gives you a single pane of health across every integration."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "LLMOps",
+    "permalink": "/AiSOC/docs/concepts/llmops"
+  },
+  "next": {
+    "title": "Security data pipeline & tiered retention",
+    "permalink": "/AiSOC/docs/features/data-pipeline"
+  }
+}

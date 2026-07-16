@@ -1,0 +1,29 @@
+{
+  "id": "connectors/api-coverage",
+  "title": "Capability matrix",
+  "description": "Per-connector capability coverage — which connectors can pull alerts, query logs, pivot on entities, push cases to ITSM, isolate hosts, and more.",
+  "source": "@site/docs/connectors/api-coverage.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/api-coverage",
+  "permalink": "/AiSOC/docs/connectors/api-coverage",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/api-coverage.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 14,
+  "frontMatter": {
+    "sidebar_position": 14,
+    "title": "Capability matrix",
+    "description": "Per-connector capability coverage — which connectors can pull alerts, query logs, pivot on entities, push cases to ITSM, isolate hosts, and more."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Endpoint connector decision matrix",
+    "permalink": "/AiSOC/docs/connectors/endpoint-decision-matrix"
+  },
+  "next": {
+    "title": "Universal capture (push & email)",
+    "permalink": "/AiSOC/docs/connectors/universal-capture"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "operations/faq",
+  "title": "FAQ",
+  "description": "Frequently asked questions about AiSOC — what it is, how it deploys, how the agent and detection content work, and how teams actually adopt it.",
+  "source": "@site/docs/operations/faq.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/faq",
+  "permalink": "/AiSOC/docs/operations/faq",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/faq.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "FAQ",
+    "description": "Frequently asked questions about AiSOC — what it is, how it deploys, how the agent and detection content work, and how teams actually adopt it."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Troubleshooting",
+    "permalink": "/AiSOC/docs/operations/troubleshooting"
+  },
+  "next": {
+    "title": "Adoption consultation questions",
+    "permalink": "/AiSOC/docs/operations/adoption-questions"
+  }
+}

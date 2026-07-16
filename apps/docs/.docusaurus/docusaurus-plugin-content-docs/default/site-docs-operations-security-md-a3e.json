@@ -1,0 +1,29 @@
+{
+  "id": "operations/security",
+  "title": "Security model",
+  "description": "How AiSOC handles authentication, authorization, multi-tenant isolation, audit logging, and secrets — the controls operators care about.",
+  "source": "@site/docs/operations/security.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/security",
+  "permalink": "/AiSOC/docs/operations/security",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/security.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2,
+    "title": "Security model",
+    "description": "How AiSOC handles authentication, authorization, multi-tenant isolation, audit logging, and secrets — the controls operators care about."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Alert Reduction",
+    "permalink": "/AiSOC/docs/benchmarks/alert-reduction"
+  },
+  "next": {
+    "title": "Credential vault & secrets",
+    "permalink": "/AiSOC/docs/operations/credentials"
+  }
+}

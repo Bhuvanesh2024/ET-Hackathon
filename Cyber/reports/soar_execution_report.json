@@ -1,0 +1,224 @@
+{
+  "soar_execution_report": [
+    {
+      "incident_id": "INC-2026-001",
+      "playbook": "Ransomware Containment",
+      "total_steps": 6,
+      "autonomous_steps": 3,
+      "human_gated_steps": 3,
+      "execution_time_sec": 7.16,
+      "mttd_sec": 111.0,
+      "mttr_sec": 7.2,
+      "actions_log": [
+        {
+          "action": "isolate_endpoint",
+          "target": "infected_host",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 2.11,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585908+00:00"
+        },
+        {
+          "action": "snapshot_vm_state",
+          "target": "infected_host",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 3.7,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585921+00:00"
+        },
+        {
+          "action": "block_c2_ip",
+          "target": "c2_addresses",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 1.05,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585925+00:00"
+        },
+        {
+          "action": "revoke_credentials",
+          "target": "compromised_user",
+          "status": "PENDING_HUMAN_APPROVAL",
+          "execution_time_sec": 0.0,
+          "autonomous": false,
+          "gate": "HUMAN_APPROVAL",
+          "timestamp": "2026-07-16T04:22:12.585927+00:00"
+        },
+        {
+          "action": "notify_cert_in",
+          "target": "incident_report",
+          "status": "PENDING_HUMAN_APPROVAL",
+          "execution_time_sec": 0.0,
+          "autonomous": false,
+          "gate": "HUMAN_APPROVAL",
+          "timestamp": "2026-07-16T04:22:12.585929+00:00"
+        },
+        {
+          "action": "initiate_recovery",
+          "target": "backup_restore",
+          "status": "PENDING_HUMAN_APPROVAL",
+          "execution_time_sec": 0.0,
+          "autonomous": false,
+          "gate": "HUMAN_APPROVAL",
+          "timestamp": "2026-07-16T04:22:12.585930+00:00"
+        }
+      ]
+    },
+    {
+      "incident_id": "INC-2026-002",
+      "playbook": "Credential Brute Force Response",
+      "total_steps": 4,
+      "autonomous_steps": 4,
+      "human_gated_steps": 0,
+      "execution_time_sec": 6.35,
+      "mttd_sec": 17.0,
+      "mttr_sec": 6.4,
+      "actions_log": [
+        {
+          "action": "block_source_ip",
+          "target": "attacker_ip",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 1.34,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585942+00:00"
+        },
+        {
+          "action": "lock_account",
+          "target": "targeted_user",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 1.72,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585947+00:00"
+        },
+        {
+          "action": "enforce_mfa",
+          "target": "targeted_user",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 2.98,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585949+00:00"
+        },
+        {
+          "action": "alert_soc_analyst",
+          "target": "soc_team",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 0.32,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585951+00:00"
+        }
+      ]
+    },
+    {
+      "incident_id": "INC-2026-003",
+      "playbook": "Data Exfiltration Containment",
+      "total_steps": 5,
+      "autonomous_steps": 3,
+      "human_gated_steps": 2,
+      "execution_time_sec": 4.52,
+      "mttd_sec": 66.0,
+      "mttr_sec": 4.5,
+      "actions_log": [
+        {
+          "action": "throttle_egress",
+          "target": "source_host",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 1.04,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585959+00:00"
+        },
+        {
+          "action": "capture_pcap",
+          "target": "network_segment",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 2.08,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585961+00:00"
+        },
+        {
+          "action": "block_destination",
+          "target": "exfil_endpoint",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 1.2,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585963+00:00"
+        },
+        {
+          "action": "isolate_endpoint",
+          "target": "source_host",
+          "status": "PENDING_HUMAN_APPROVAL",
+          "execution_time_sec": 0.0,
+          "autonomous": false,
+          "gate": "HUMAN_APPROVAL",
+          "timestamp": "2026-07-16T04:22:12.585964+00:00"
+        },
+        {
+          "action": "preserve_evidence",
+          "target": "forensic_image",
+          "status": "PENDING_HUMAN_APPROVAL",
+          "execution_time_sec": 0.0,
+          "autonomous": false,
+          "gate": "HUMAN_APPROVAL",
+          "timestamp": "2026-07-16T04:22:12.585966+00:00"
+        }
+      ]
+    },
+    {
+      "incident_id": "INC-2026-004",
+      "playbook": "OT/SCADA Threat Response",
+      "total_steps": 4,
+      "autonomous_steps": 1,
+      "human_gated_steps": 3,
+      "execution_time_sec": 1.46,
+      "mttd_sec": 50.0,
+      "mttr_sec": 1.5,
+      "actions_log": [
+        {
+          "action": "activate_ot_firewall",
+          "target": "it_ot_boundary",
+          "status": "EXECUTED_AUTONOMOUSLY",
+          "execution_time_sec": 1.16,
+          "autonomous": true,
+          "gate": null,
+          "timestamp": "2026-07-16T04:22:12.585971+00:00"
+        },
+        {
+          "action": "switch_manual_control",
+          "target": "scada_systems",
+          "status": "PENDING_HUMAN_APPROVAL",
+          "execution_time_sec": 0.0,
+          "autonomous": false,
+          "gate": "HUMAN_APPROVAL",
+          "timestamp": "2026-07-16T04:22:12.585973+00:00"
+        },
+        {
+          "action": "isolate_ot_segment",
+          "target": "ot_network",
+          "status": "PENDING_HUMAN_APPROVAL",
+          "execution_time_sec": 0.0,
+          "autonomous": false,
+          "gate": "HUMAN_APPROVAL",
+          "timestamp": "2026-07-16T04:22:12.585974+00:00"
+        },
+        {
+          "action": "notify_ntpc_ops",
+          "target": "operations_team",
+          "status": "PENDING_HUMAN_APPROVAL",
+          "execution_time_sec": 0.0,
+          "autonomous": false,
+          "gate": "HUMAN_APPROVAL",
+          "timestamp": "2026-07-16T04:22:12.585976+00:00"
+        }
+      ]
+    }
+  ],
+  "generated": "2026-07-16T04:22:12.591401+00:00"
+}

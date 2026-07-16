@@ -1,0 +1,29 @@
+{
+  "id": "features/attack-path-agent",
+  "title": "Attack-path investigation agent",
+  "description": "How AiSOC's investigation graph adds an attack-path step that walks the knowledge graph, scores blast radius, and proposes containment actions on the highest-value pivots.",
+  "source": "@site/docs/features/attack-path-agent.md",
+  "sourceDirName": "features",
+  "slug": "/features/attack-path-agent",
+  "permalink": "/AiSOC/docs/features/attack-path-agent",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/features/attack-path-agent.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Attack-path investigation agent",
+    "description": "How AiSOC's investigation graph adds an attack-path step that walks the knowledge graph, scores blast radius, and proposes containment actions on the highest-value pivots."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Security data pipeline & tiered retention",
+    "permalink": "/AiSOC/docs/features/data-pipeline"
+  },
+  "next": {
+    "title": "Funnel KPIs and pipeline health",
+    "permalink": "/AiSOC/docs/console/funnel-kpis"
+  }
+}

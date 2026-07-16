@@ -1,0 +1,24 @@
+{
+  "id": "operations/theming",
+  "title": "Theming (light & dark)",
+  "description": "The AiSOC console ships dark-by-default and exposes a tri-state theme toggle in",
+  "source": "@site/docs/operations/theming.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/theming",
+  "permalink": "/AiSOC/docs/operations/theming",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/theming.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Codespaces & devcontainers",
+    "permalink": "/AiSOC/docs/operations/codespaces"
+  },
+  "next": {
+    "title": "Upgrades & versioning",
+    "permalink": "/AiSOC/docs/operations/upgrades"
+  }
+}

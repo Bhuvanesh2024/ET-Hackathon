@@ -1,0 +1,29 @@
+{
+  "id": "connectors/prisma-cloud",
+  "title": "Prisma Cloud",
+  "description": "Prisma Cloud (Palo Alto Networks) cloud security alerts across CSPM, CWPP, CIEM, and DSPM into AiSOC via the unified /alert/v1/alert API.",
+  "source": "@site/docs/connectors/prisma-cloud.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/prisma-cloud",
+  "permalink": "/AiSOC/docs/connectors/prisma-cloud",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/prisma-cloud.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 19,
+  "frontMatter": {
+    "sidebar_position": 19,
+    "title": "Prisma Cloud",
+    "description": "Prisma Cloud (Palo Alto Networks) cloud security alerts across CSPM, CWPP, CIEM, and DSPM into AiSOC via the unified /alert/v1/alert API."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Lacework",
+    "permalink": "/AiSOC/docs/connectors/lacework"
+  },
+  "next": {
+    "title": "Orca Security",
+    "permalink": "/AiSOC/docs/connectors/orca"
+  }
+}

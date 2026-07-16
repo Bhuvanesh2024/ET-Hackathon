@@ -1,0 +1,20 @@
+{
+  "id": "connectors/torq",
+  "title": "Torq",
+  "description": "Pull Torq workflow execution outcomes and audit events into AiSOC via the Public API.",
+  "source": "@site/docs/connectors/torq.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/torq",
+  "permalink": "/AiSOC/docs/connectors/torq",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/torq.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 71,
+  "frontMatter": {
+    "sidebar_position": 71,
+    "title": "Torq",
+    "description": "Pull Torq workflow execution outcomes and audit events into AiSOC via the Public API."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "connectors/netskope",
+  "title": "Netskope",
+  "description": "Ingest DLP/malware/anomaly alerts into AiSOC (netskope connector).",
+  "source": "@site/docs/connectors/netskope.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/netskope",
+  "permalink": "/AiSOC/docs/connectors/netskope",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/netskope.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {
+    "title": "Netskope",
+    "description": "Ingest DLP/malware/anomaly alerts into AiSOC (netskope connector)."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Devo",
+    "permalink": "/AiSOC/docs/connectors/devo"
+  },
+  "next": {
+    "title": "Windows Event / Sysmon",
+    "permalink": "/AiSOC/docs/connectors/windows_event"
+  }
+}

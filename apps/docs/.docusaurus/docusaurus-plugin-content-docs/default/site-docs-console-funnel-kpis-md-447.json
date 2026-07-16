@@ -1,0 +1,29 @@
+{
+  "id": "console/funnel-kpis",
+  "title": "Funnel KPIs and pipeline health",
+  "description": "How AiSOC turns raw telemetry into a six-tile operations funnel, an efficiency report, and a five-stage pipeline-health rail on the dashboard — backed by /metrics/funnel and /health/pipeline.",
+  "source": "@site/docs/console/funnel-kpis.md",
+  "sourceDirName": "console",
+  "slug": "/console/funnel-kpis",
+  "permalink": "/AiSOC/docs/console/funnel-kpis",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/console/funnel-kpis.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Funnel KPIs and pipeline health",
+    "description": "How AiSOC turns raw telemetry into a six-tile operations funnel, an efficiency report, and a five-stage pipeline-health rail on the dashboard — backed by /metrics/funnel and /health/pipeline."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Attack-path investigation agent",
+    "permalink": "/AiSOC/docs/features/attack-path-agent"
+  },
+  "next": {
+    "title": "Investigation Queue workbench",
+    "permalink": "/AiSOC/docs/console/queue"
+  }
+}

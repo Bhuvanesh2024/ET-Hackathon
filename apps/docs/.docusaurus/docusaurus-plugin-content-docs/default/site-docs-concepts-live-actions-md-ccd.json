@@ -1,0 +1,29 @@
+{
+  "id": "concepts/live-actions",
+  "title": "Live Actions",
+  "description": "Generic, vendor-agnostic action interface that lets agents and playbooks execute response capabilities (isolate host, block IP, disable user) against any registered vendor.",
+  "source": "@site/docs/concepts/live-actions.md",
+  "sourceDirName": "concepts",
+  "slug": "/concepts/live-actions",
+  "permalink": "/AiSOC/docs/concepts/live-actions",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/concepts/live-actions.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "Live Actions",
+    "description": "Generic, vendor-agnostic action interface that lets agents and playbooks execute response capabilities (isolate host, block IP, disable user) against any registered vendor."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Detection Rules",
+    "permalink": "/AiSOC/docs/concepts/detections"
+  },
+  "next": {
+    "title": "L0–L4 Automation Maturity",
+    "permalink": "/AiSOC/docs/concepts/automation-maturity"
+  }
+}

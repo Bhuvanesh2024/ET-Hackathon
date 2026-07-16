@@ -1,0 +1,29 @@
+{
+  "id": "connectors/wiz",
+  "title": "Wiz",
+  "description": "Wiz cloud security findings (CSPM, CWPP, CIEM, container, code) into AiSOC via the Wiz GraphQL API.",
+  "source": "@site/docs/connectors/wiz.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/wiz",
+  "permalink": "/AiSOC/docs/connectors/wiz",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/wiz.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 16,
+  "frontMatter": {
+    "sidebar_position": 16,
+    "title": "Wiz",
+    "description": "Wiz cloud security findings (CSPM, CWPP, CIEM, container, code) into AiSOC via the Wiz GraphQL API."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Linux Auditd",
+    "permalink": "/AiSOC/docs/connectors/auditd"
+  },
+  "next": {
+    "title": "AWS Security Hub",
+    "permalink": "/AiSOC/docs/connectors/aws-security-hub"
+  }
+}

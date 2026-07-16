@@ -1,0 +1,29 @@
+{
+  "id": "connectors/index",
+  "title": "Connectors overview",
+  "description": "Click-and-connect data sources for AiSOC — Azure, GCP, Microsoft 365, Google Workspace, Cloudflare, GitHub, and the rest of the catalog.",
+  "source": "@site/docs/connectors/index.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/",
+  "permalink": "/AiSOC/docs/connectors/",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/index.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Connectors overview",
+    "description": "Click-and-connect data sources for AiSOC — Azure, GCP, Microsoft 365, Google Workspace, Cloudflare, GitHub, and the rest of the catalog."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "ITSM as a projection of AiSOC",
+    "permalink": "/AiSOC/docs/architecture/itsm-as-source-of-truth"
+  },
+  "next": {
+    "title": "Hello, connector — write your first AiSOC integration",
+    "permalink": "/AiSOC/docs/connectors/hello-connector"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "connectors/azure-defender",
+  "title": "Microsoft Defender (XDR)",
+  "description": "Cross-product Defender alerts from Microsoft 365 Defender into AiSOC via the Microsoft Graph Security API.",
+  "source": "@site/docs/connectors/azure-defender.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/azure-defender",
+  "permalink": "/AiSOC/docs/connectors/azure-defender",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/azure-defender.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Microsoft Defender (XDR)",
+    "description": "Cross-product Defender alerts from Microsoft 365 Defender into AiSOC via the Microsoft Graph Security API."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Azure Activity Logs",
+    "permalink": "/AiSOC/docs/connectors/azure-activity"
+  },
+  "next": {
+    "title": "GCP Cloud Audit Logs",
+    "permalink": "/AiSOC/docs/connectors/gcp-cloud-audit"
+  }
+}

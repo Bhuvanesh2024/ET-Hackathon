@@ -1,0 +1,20 @@
+
+> @aisoc/docs@0.0.1 build D:\Project\ET-Hackathon\AiSOC\apps\docs
+> docusaurus build
+
+[INFO] [en] Creating an optimized production build...
+[90m[[90mwebpackbar[90m][39m [36mi[39m Compiling Client
+[90m[[90mwebpackbar[90m][39m [36mi[39m Compiling Server
+[90m[[90mwebpackbar[90m][39m [32m√[39m Server: Compiled successfully in 26.07s
+[90m[[90mwebpackbar[90m][39m [32m√[39m Client: Compiled successfully in 38.05s
+[WARNING] Docusaurus found broken anchors!
+
+Please check the pages of your site in the list below, and make sure you don't reference any anchor that does not exist.
+Note: it's possible to ignore broken anchors with the 'onBrokenAnchors' Docusaurus configuration, and let the build pass.
+
+Exhaustive list of all broken anchors found:
+- Broken anchor on source page path = /AiSOC/docs/architecture/overview:
+   -> linking to /AiSOC/docs/architecture#api-surface
+
+[SUCCESS] Generated static files in "build".
+[INFO] Use `npm run serve` command to test your build locally.

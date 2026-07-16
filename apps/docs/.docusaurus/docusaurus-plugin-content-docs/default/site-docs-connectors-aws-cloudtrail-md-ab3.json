@@ -1,0 +1,29 @@
+{
+  "id": "connectors/aws-cloudtrail",
+  "title": "AWS CloudTrail",
+  "description": "Native AWS CloudTrail audit-event ingestion with a curated high-signal allow-list — IAM grants, trail tampering, public-S3 changes, KMS destruction, and more.",
+  "source": "@site/docs/connectors/aws-cloudtrail.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/aws-cloudtrail",
+  "permalink": "/AiSOC/docs/connectors/aws-cloudtrail",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/aws-cloudtrail.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 22,
+  "frontMatter": {
+    "sidebar_position": 22,
+    "title": "AWS CloudTrail",
+    "description": "Native AWS CloudTrail audit-event ingestion with a curated high-signal allow-list — IAM grants, trail tampering, public-S3 changes, KMS destruction, and more."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "AWS GuardDuty",
+    "permalink": "/AiSOC/docs/connectors/aws-guardduty"
+  },
+  "next": {
+    "title": "AWS VPC Flow Logs",
+    "permalink": "/AiSOC/docs/connectors/aws-vpc-flow"
+  }
+}

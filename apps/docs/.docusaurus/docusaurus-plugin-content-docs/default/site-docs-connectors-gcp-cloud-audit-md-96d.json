@@ -1,0 +1,29 @@
+{
+  "id": "connectors/gcp-cloud-audit",
+  "title": "GCP Cloud Audit Logs",
+  "description": "Project-scope Admin Activity, Data Access, and System Event audit logs from Google Cloud into AiSOC.",
+  "source": "@site/docs/connectors/gcp-cloud-audit.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/gcp-cloud-audit",
+  "permalink": "/AiSOC/docs/connectors/gcp-cloud-audit",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/gcp-cloud-audit.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 5,
+  "frontMatter": {
+    "sidebar_position": 5,
+    "title": "GCP Cloud Audit Logs",
+    "description": "Project-scope Admin Activity, Data Access, and System Event audit logs from Google Cloud into AiSOC."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Microsoft Defender (XDR)",
+    "permalink": "/AiSOC/docs/connectors/azure-defender"
+  },
+  "next": {
+    "title": "GCP Security Command Center",
+    "permalink": "/AiSOC/docs/connectors/gcp-scc"
+  }
+}

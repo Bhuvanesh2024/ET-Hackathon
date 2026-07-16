@@ -1,0 +1,20 @@
+{
+  "id": "connectors/confluence-audit",
+  "title": "Atlassian Confluence Audit",
+  "description": "Pull Confluence Cloud audit-trail events (page, space, permission, user/group) into AiSOC.",
+  "source": "@site/docs/connectors/confluence-audit.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/confluence-audit",
+  "permalink": "/AiSOC/docs/connectors/confluence-audit",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/confluence-audit.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 75,
+  "frontMatter": {
+    "sidebar_position": 75,
+    "title": "Atlassian Confluence Audit",
+    "description": "Pull Confluence Cloud audit-trail events (page, space, permission, user/group) into AiSOC."
+  }
+}

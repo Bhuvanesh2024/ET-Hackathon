@@ -1,0 +1,131 @@
+{
+  "metrics": {
+    "detection_rate": 69.2,
+    "false_positive_rate": 3.2,
+    "precision": 81.8,
+    "f1_score": 75.0
+  },
+  "confusion_matrix": {
+    "tp": 9,
+    "fp": 2,
+    "tn": 60,
+    "fn": 4
+  },
+  "detected_attacks": [
+    {
+      "date": "2026-07-12",
+      "entity": "user:admin@aiims.nic.in",
+      "org": "AIIMS Delhi",
+      "sector": "Healthcare",
+      "attack_type": "Ransomware Staging (T1486)",
+      "composite_score": 3.16,
+      "anomalous_dimensions": [
+        "data_volume_mb(z=3.2)",
+        "failed_auth_count(z=3.1)",
+        "unique_destinations(z=3.2)",
+        "privilege_escalations(z=3.2)"
+      ]
+    },
+    {
+      "date": "2026-07-12",
+      "entity": "device:RBI-TXN-01",
+      "org": "RBI",
+      "sector": "Finance",
+      "attack_type": "Ransomware Staging (T1486)",
+      "composite_score": 3.16,
+      "anomalous_dimensions": [
+        "data_volume_mb(z=3.2)",
+        "failed_auth_count(z=3.2)",
+        "unique_destinations(z=3.2)",
+        "privilege_escalations(z=3.2)"
+      ]
+    },
+    {
+      "date": "2026-07-13",
+      "entity": "user:dr.sharma@aiims.nic.in",
+      "org": "AIIMS Delhi",
+      "sector": "Healthcare",
+      "attack_type": "Lateral Movement (T1021)",
+      "composite_score": 3.32,
+      "anomalous_dimensions": [
+        "unique_destinations(z=3.2)",
+        "privilege_escalations(z=3.3)"
+      ]
+    },
+    {
+      "date": "2026-07-14",
+      "entity": "user:admin@aiims.nic.in",
+      "org": "AIIMS Delhi",
+      "sector": "Healthcare",
+      "attack_type": "Data Exfiltration (T1041)",
+      "composite_score": 3.25,
+      "anomalous_dimensions": [
+        "data_volume_mb(z=3.3)"
+      ]
+    },
+    {
+      "date": "2026-07-14",
+      "entity": "user:exam_controller@cbse.gov.in",
+      "org": "CBSE",
+      "sector": "Education",
+      "attack_type": "Data Exfiltration (T1041)",
+      "composite_score": 3.34,
+      "anomalous_dimensions": [
+        "data_volume_mb(z=3.3)"
+      ]
+    },
+    {
+      "date": "2026-07-14",
+      "entity": "user:netops@nic.gov.in",
+      "org": "NIC",
+      "sector": "Government IT",
+      "attack_type": "Ransomware Staging (T1486)",
+      "composite_score": 3.46,
+      "anomalous_dimensions": [
+        "data_volume_mb(z=3.5)",
+        "failed_auth_count(z=3.4)",
+        "unique_destinations(z=3.4)",
+        "privilege_escalations(z=3.5)"
+      ]
+    },
+    {
+      "date": "2026-07-15",
+      "entity": "user:dr.sharma@aiims.nic.in",
+      "org": "AIIMS Delhi",
+      "sector": "Healthcare",
+      "attack_type": "Ransomware Staging (T1486)",
+      "composite_score": 3.6,
+      "anomalous_dimensions": [
+        "data_volume_mb(z=3.6)",
+        "failed_auth_count(z=3.6)",
+        "unique_destinations(z=3.5)",
+        "privilege_escalations(z=3.3)"
+      ]
+    },
+    {
+      "date": "2026-07-15",
+      "entity": "device:RBI-TXN-01",
+      "org": "RBI",
+      "sector": "Finance",
+      "attack_type": "Data Exfiltration (T1041)",
+      "composite_score": 3.57,
+      "anomalous_dimensions": [
+        "session_duration_min(z=3.5)",
+        "data_volume_mb(z=3.6)"
+      ]
+    },
+    {
+      "date": "2026-07-15",
+      "entity": "network:cbse-dmz",
+      "org": "CBSE",
+      "sector": "Education",
+      "attack_type": "Data Exfiltration (T1041)",
+      "composite_score": 3.61,
+      "anomalous_dimensions": [
+        "session_duration_min(z=3.6)",
+        "data_volume_mb(z=3.6)"
+      ]
+    }
+  ],
+  "generated": "2026-07-16T04:22:10.617920+00:00"
+}

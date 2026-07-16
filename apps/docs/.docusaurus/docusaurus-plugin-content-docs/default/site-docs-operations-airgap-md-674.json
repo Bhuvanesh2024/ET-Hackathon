@@ -1,0 +1,24 @@
+{
+  "id": "operations/airgap",
+  "title": "Air-gapped deployment",
+  "description": "AiSOC ships with first-class support for fully air-gapped deployments — no",
+  "source": "@site/docs/operations/airgap.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/airgap",
+  "permalink": "/AiSOC/docs/operations/airgap",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/airgap.md",
+  "tags": [],
+  "version": "current",
+  "frontMatter": {},
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Secrets & CI tokens",
+    "permalink": "/AiSOC/docs/operations/secrets"
+  },
+  "next": {
+    "title": "Air-gapped mode",
+    "permalink": "/AiSOC/docs/operations/air-gapped"
+  }
+}

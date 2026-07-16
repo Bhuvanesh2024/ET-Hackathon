@@ -1,0 +1,29 @@
+{
+  "id": "connectors/aws-vpc-flow",
+  "title": "AWS VPC Flow Logs",
+  "description": "Native AWS VPC Flow Logs ingestion via CloudWatch Logs with a default REJECT-only filter pattern — surfaces blocked network flows without paying to ingest the steady-state ACCEPT firehose.",
+  "source": "@site/docs/connectors/aws-vpc-flow.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/aws-vpc-flow",
+  "permalink": "/AiSOC/docs/connectors/aws-vpc-flow",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/aws-vpc-flow.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 23,
+  "frontMatter": {
+    "sidebar_position": 23,
+    "title": "AWS VPC Flow Logs",
+    "description": "Native AWS VPC Flow Logs ingestion via CloudWatch Logs with a default REJECT-only filter pattern — surfaces blocked network flows without paying to ingest the steady-state ACCEPT firehose."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "AWS CloudTrail",
+    "permalink": "/AiSOC/docs/connectors/aws-cloudtrail"
+  },
+  "next": {
+    "title": "Kubernetes Audit Logs",
+    "permalink": "/AiSOC/docs/connectors/kubernetes-audit"
+  }
+}

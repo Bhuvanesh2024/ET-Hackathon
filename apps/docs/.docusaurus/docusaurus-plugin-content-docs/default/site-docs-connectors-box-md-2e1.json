@@ -1,0 +1,20 @@
+{
+  "id": "connectors/box",
+  "title": "Box",
+  "description": "Box enterprise admin audit log events into AiSOC via the Box Events API.",
+  "source": "@site/docs/connectors/box.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/box",
+  "permalink": "/AiSOC/docs/connectors/box",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/box.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 77,
+  "frontMatter": {
+    "sidebar_position": 77,
+    "title": "Box",
+    "description": "Box enterprise admin audit log events into AiSOC via the Box Events API."
+  }
+}

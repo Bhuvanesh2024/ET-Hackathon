@@ -1,0 +1,29 @@
+{
+  "id": "connectors/m365-audit",
+  "title": "Microsoft 365 Audit",
+  "description": "Tenant-wide Microsoft 365 audit events (Exchange, SharePoint, Teams, OneDrive, Azure AD) via the Office 365 Management Activity API.",
+  "source": "@site/docs/connectors/m365-audit.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/m365-audit",
+  "permalink": "/AiSOC/docs/connectors/m365-audit",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/m365-audit.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 7,
+  "frontMatter": {
+    "sidebar_position": 7,
+    "title": "Microsoft 365 Audit",
+    "description": "Tenant-wide Microsoft 365 audit events (Exchange, SharePoint, Teams, OneDrive, Azure AD) via the Office 365 Management Activity API."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "GCP Security Command Center",
+    "permalink": "/AiSOC/docs/connectors/gcp-scc"
+  },
+  "next": {
+    "title": "Google Workspace",
+    "permalink": "/AiSOC/docs/connectors/google-workspace"
+  }
+}

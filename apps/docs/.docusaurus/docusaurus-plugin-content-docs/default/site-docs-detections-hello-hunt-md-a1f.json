@@ -1,0 +1,29 @@
+{
+  "id": "detections/hello-hunt",
+  "title": "Hello, hunt — write your first AiSOC detection",
+  "description": "A walkthrough that ships a runnable AiSOC detection rule end to end. Author the YAML, pin it with positive and negative fixtures, run it against the rule engine, and surface it in the marketplace — no vendor account required.",
+  "source": "@site/docs/detections/hello-hunt.md",
+  "sourceDirName": "detections",
+  "slug": "/detections/hello-hunt",
+  "permalink": "/AiSOC/docs/detections/hello-hunt",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/detections/hello-hunt.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Hello, hunt — write your first AiSOC detection",
+    "description": "A walkthrough that ships a runnable AiSOC detection rule end to end. Author the YAML, pin it with positive and negative fixtures, run it against the rule engine, and surface it in the marketplace — no vendor account required."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Detection Coverage",
+    "permalink": "/AiSOC/docs/detections/coverage"
+  },
+  "next": {
+    "title": "Alert Reduction",
+    "permalink": "/AiSOC/docs/benchmarks/alert-reduction"
+  }
+}

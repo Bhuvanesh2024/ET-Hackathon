@@ -1,0 +1,29 @@
+{
+  "id": "concepts/capabilities",
+  "title": "Platform Capabilities",
+  "description": "Full index of AiSOC Tier 1, 2, and 3 capabilities with API references.",
+  "source": "@site/docs/concepts/capabilities.md",
+  "sourceDirName": "concepts",
+  "slug": "/concepts/capabilities",
+  "permalink": "/AiSOC/docs/concepts/capabilities",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/concepts/capabilities.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "Platform Capabilities",
+    "description": "Full index of AiSOC Tier 1, 2, and 3 capabilities with API references."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Public Scoreboard",
+    "permalink": "/AiSOC/docs/benchmark-scoreboard"
+  },
+  "next": {
+    "title": "Cases",
+    "permalink": "/AiSOC/docs/concepts/cases"
+  }
+}

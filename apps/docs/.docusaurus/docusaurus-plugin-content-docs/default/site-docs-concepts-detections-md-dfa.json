@@ -1,0 +1,27 @@
+{
+  "id": "concepts/detections",
+  "title": "Detection Rules",
+  "description": "AiSOC ships detection content in a Sigma-inspired YAML format and arranges it",
+  "source": "@site/docs/concepts/detections.md",
+  "sourceDirName": "concepts",
+  "slug": "/concepts/detections",
+  "permalink": "/AiSOC/docs/concepts/detections",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/concepts/detections.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Playbooks",
+    "permalink": "/AiSOC/docs/concepts/playbooks"
+  },
+  "next": {
+    "title": "Live Actions",
+    "permalink": "/AiSOC/docs/concepts/live-actions"
+  }
+}

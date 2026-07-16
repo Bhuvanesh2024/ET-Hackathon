@@ -1,0 +1,23 @@
+{
+  "id": "glossary",
+  "title": "Glossary",
+  "description": "A reference for terminology used across AiSOC docs, code, and the UI.",
+  "source": "@site/docs/glossary.md",
+  "sourceDirName": ".",
+  "slug": "/glossary",
+  "permalink": "/AiSOC/docs/glossary",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/glossary.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 99,
+  "frontMatter": {
+    "sidebar_position": 99
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Contribution Guidelines",
+    "permalink": "/AiSOC/docs/contributing/guidelines"
+  }
+}

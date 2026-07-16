@@ -1,0 +1,20 @@
+{
+  "id": "connectors/snowflake",
+  "title": "Snowflake",
+  "description": "Pull Snowflake login + query history from SNOWFLAKE.ACCOUNT_USAGE into AiSOC for exfiltration and anomaly detection.",
+  "source": "@site/docs/connectors/snowflake.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/snowflake",
+  "permalink": "/AiSOC/docs/connectors/snowflake",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/snowflake.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 84,
+  "frontMatter": {
+    "sidebar_position": 84,
+    "title": "Snowflake",
+    "description": "Pull Snowflake login + query history from SNOWFLAKE.ACCOUNT_USAGE into AiSOC for exfiltration and anomaly detection."
+  }
+}

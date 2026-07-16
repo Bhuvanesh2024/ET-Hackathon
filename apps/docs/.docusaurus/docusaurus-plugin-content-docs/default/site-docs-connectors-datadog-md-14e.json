@@ -1,0 +1,20 @@
+{
+  "id": "connectors/datadog",
+  "title": "Datadog",
+  "description": "Datadog logs and Cloud SIEM signals into AiSOC via the Datadog v2 API.",
+  "source": "@site/docs/connectors/datadog.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/datadog",
+  "permalink": "/AiSOC/docs/connectors/datadog",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/datadog.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 78,
+  "frontMatter": {
+    "sidebar_position": 78,
+    "title": "Datadog",
+    "description": "Datadog logs and Cloud SIEM signals into AiSOC via the Datadog v2 API."
+  }
+}

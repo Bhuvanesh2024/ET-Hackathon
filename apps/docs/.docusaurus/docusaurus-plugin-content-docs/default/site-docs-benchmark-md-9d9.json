@@ -1,0 +1,29 @@
+{
+  "id": "benchmark",
+  "title": "Public Eval Harness",
+  "description": "AiSOC's open, deterministic regression harness. 200 synthetic incidents drawn from 55 distinct templates with backing telemetry (Sysmon, M365, CloudTrail, Azure sign-in, Linux auditd, …). Per-case and per-template CI gates over the substrate, plus operational coverage gates (synthetic telemetry corpus, playbook completion rate). Honest about what it measures — and what it doesn't.",
+  "source": "@site/docs/benchmark.md",
+  "sourceDirName": ".",
+  "slug": "/benchmark",
+  "permalink": "/AiSOC/docs/benchmark",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/benchmark.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 4,
+  "frontMatter": {
+    "sidebar_position": 4,
+    "title": "Public Eval Harness",
+    "description": "AiSOC's open, deterministic regression harness. 200 synthetic incidents drawn from 55 distinct templates with backing telemetry (Sysmon, M365, CloudTrail, Azure sign-in, Linux auditd, …). Per-case and per-template CI gates over the substrate, plus operational coverage gates (synthetic telemetry corpus, playbook completion rate). Honest about what it measures — and what it doesn't."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Architecture",
+    "permalink": "/AiSOC/docs/architecture"
+  },
+  "next": {
+    "title": "Benchmark Methodology",
+    "permalink": "/AiSOC/docs/benchmark-methodology"
+  }
+}

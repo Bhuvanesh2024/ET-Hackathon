@@ -1,0 +1,503 @@
+{
+  "/AiSOC/blog-b0b": {
+    "__comp": "a6aa9e1f",
+    "__context": {
+      "plugin": "36994c47"
+    },
+    "sidebar": "814f3328",
+    "items": [],
+    "__props": "eefc758a"
+  },
+  "/AiSOC/docs-f3b": {
+    "__comp": "5e95c892",
+    "__context": {
+      "plugin": "aba21aa0"
+    }
+  },
+  "/AiSOC/docs-486": {
+    "__comp": "a7bd4aaa",
+    "__props": "ea6885b1"
+  },
+  "/AiSOC/docs-940": {
+    "__comp": "a94703ab"
+  },
+  "/AiSOC/docs/api/graphql-6db": {
+    "__comp": "17896441",
+    "content": "2ceede4b"
+  },
+  "/AiSOC/docs/api/rest-7b6": {
+    "__comp": "17896441",
+    "content": "df8142cd"
+  },
+  "/AiSOC/docs/api/websocket-3dd": {
+    "__comp": "17896441",
+    "content": "57596e9e"
+  },
+  "/AiSOC/docs/architecture-0a8": {
+    "__comp": "17896441",
+    "content": "5281b7a2"
+  },
+  "/AiSOC/docs/architecture/agents-393": {
+    "__comp": "17896441",
+    "content": "9e0c5ebb"
+  },
+  "/AiSOC/docs/architecture/graph-schema-6eb": {
+    "__comp": "17896441",
+    "content": "17b6c725"
+  },
+  "/AiSOC/docs/architecture/itsm-as-source-of-truth-72f": {
+    "__comp": "17896441",
+    "content": "1977b0e9"
+  },
+  "/AiSOC/docs/architecture/overview-cbd": {
+    "__comp": "17896441",
+    "content": "0b1ac180"
+  },
+  "/AiSOC/docs/benchmark-0d9": {
+    "__comp": "17896441",
+    "content": "9d965dc0"
+  },
+  "/AiSOC/docs/benchmark-methodology-238": {
+    "__comp": "17896441",
+    "content": "5cec28cf"
+  },
+  "/AiSOC/docs/benchmark-scoreboard-a39": {
+    "__comp": "17896441",
+    "content": "0f8ee48e"
+  },
+  "/AiSOC/docs/benchmarks/alert-reduction-1be": {
+    "__comp": "17896441",
+    "content": "71fbdc90"
+  },
+  "/AiSOC/docs/concepts/automation-maturity-546": {
+    "__comp": "17896441",
+    "content": "76e63e24"
+  },
+  "/AiSOC/docs/concepts/capabilities-c3b": {
+    "__comp": "17896441",
+    "content": "7dbe2fd0"
+  },
+  "/AiSOC/docs/concepts/cases-8fd": {
+    "__comp": "17896441",
+    "content": "39b6e7e3"
+  },
+  "/AiSOC/docs/concepts/detections-248": {
+    "__comp": "17896441",
+    "content": "dfad0ef7"
+  },
+  "/AiSOC/docs/concepts/live-actions-45d": {
+    "__comp": "17896441",
+    "content": "ccd09664"
+  },
+  "/AiSOC/docs/concepts/llmops-8ef": {
+    "__comp": "17896441",
+    "content": "70d5fedc"
+  },
+  "/AiSOC/docs/concepts/model-router-dcf": {
+    "__comp": "17896441",
+    "content": "1a90182c"
+  },
+  "/AiSOC/docs/concepts/playbooks-652": {
+    "__comp": "17896441",
+    "content": "af39ea6f"
+  },
+  "/AiSOC/docs/connectors/-662": {
+    "__comp": "17896441",
+    "content": "bc282f5b"
+  },
+  "/AiSOC/docs/connectors/abnormal_security-a4c": {
+    "__comp": "17896441",
+    "content": "73c59666"
+  },
+  "/AiSOC/docs/connectors/api-coverage-ba7": {
+    "__comp": "17896441",
+    "content": "d228a04e"
+  },
+  "/AiSOC/docs/connectors/auditd-89e": {
+    "__comp": "17896441",
+    "content": "0ca91c40"
+  },
+  "/AiSOC/docs/connectors/aws-cloudtrail-cb5": {
+    "__comp": "17896441",
+    "content": "ab360eda"
+  },
+  "/AiSOC/docs/connectors/aws-guardduty-6bc": {
+    "__comp": "17896441",
+    "content": "d2def632"
+  },
+  "/AiSOC/docs/connectors/aws-security-hub-4aa": {
+    "__comp": "17896441",
+    "content": "5d210e52"
+  },
+  "/AiSOC/docs/connectors/aws-vpc-flow-728": {
+    "__comp": "17896441",
+    "content": "56d3418d"
+  },
+  "/AiSOC/docs/connectors/azure-activity-51c": {
+    "__comp": "17896441",
+    "content": "bf744305"
+  },
+  "/AiSOC/docs/connectors/azure-defender-8f1": {
+    "__comp": "17896441",
+    "content": "0fa8babf"
+  },
+  "/AiSOC/docs/connectors/azure-entra-28d": {
+    "__comp": "17896441",
+    "content": "fbfbd73f"
+  },
+  "/AiSOC/docs/connectors/box-d18": {
+    "__comp": "17896441",
+    "content": "2e1ac95c"
+  },
+  "/AiSOC/docs/connectors/cloudflare-80b": {
+    "__comp": "17896441",
+    "content": "5084c3e9"
+  },
+  "/AiSOC/docs/connectors/cloudflare-zt-cd2": {
+    "__comp": "17896441",
+    "content": "d3f9ff79"
+  },
+  "/AiSOC/docs/connectors/confluence-audit-015": {
+    "__comp": "17896441",
+    "content": "576925d6"
+  },
+  "/AiSOC/docs/connectors/datadog-603": {
+    "__comp": "17896441",
+    "content": "14e4d6ae"
+  },
+  "/AiSOC/docs/connectors/devo-a93": {
+    "__comp": "17896441",
+    "content": "27f92d77"
+  },
+  "/AiSOC/docs/connectors/dropbox-ed4": {
+    "__comp": "17896441",
+    "content": "0d73637c"
+  },
+  "/AiSOC/docs/connectors/endpoint-decision-matrix-574": {
+    "__comp": "17896441",
+    "content": "a58cbb99"
+  },
+  "/AiSOC/docs/connectors/exabeam-e41": {
+    "__comp": "17896441",
+    "content": "fd29b698"
+  },
+  "/AiSOC/docs/connectors/falco-b89": {
+    "__comp": "17896441",
+    "content": "9d6efd77"
+  },
+  "/AiSOC/docs/connectors/fleetdm-5b0": {
+    "__comp": "17896441",
+    "content": "ad0e0b02"
+  },
+  "/AiSOC/docs/connectors/gcp-cloud-audit-9ab": {
+    "__comp": "17896441",
+    "content": "96da1200"
+  },
+  "/AiSOC/docs/connectors/gcp-scc-528": {
+    "__comp": "17896441",
+    "content": "e336fc2d"
+  },
+  "/AiSOC/docs/connectors/github-d0d": {
+    "__comp": "17896441",
+    "content": "080728c7"
+  },
+  "/AiSOC/docs/connectors/gitlab-ef2": {
+    "__comp": "17896441",
+    "content": "ba8ab63f"
+  },
+  "/AiSOC/docs/connectors/google-workspace-85f": {
+    "__comp": "17896441",
+    "content": "6d321927"
+  },
+  "/AiSOC/docs/connectors/hello-connector-6ac": {
+    "__comp": "17896441",
+    "content": "59476d49"
+  },
+  "/AiSOC/docs/connectors/kubernetes-audit-6a4": {
+    "__comp": "17896441",
+    "content": "0d606a21"
+  },
+  "/AiSOC/docs/connectors/lacework-006": {
+    "__comp": "17896441",
+    "content": "4da40bfc"
+  },
+  "/AiSOC/docs/connectors/llm_usage-c13": {
+    "__comp": "17896441",
+    "content": "c6e2cd2d"
+  },
+  "/AiSOC/docs/connectors/m365-audit-62d": {
+    "__comp": "17896441",
+    "content": "03be3852"
+  },
+  "/AiSOC/docs/connectors/netskope-6b4": {
+    "__comp": "17896441",
+    "content": "f9e7092b"
+  },
+  "/AiSOC/docs/connectors/oci-54c": {
+    "__comp": "17896441",
+    "content": "f54bbd55"
+  },
+  "/AiSOC/docs/connectors/opsgenie-95c": {
+    "__comp": "17896441",
+    "content": "ad900266"
+  },
+  "/AiSOC/docs/connectors/orca-c04": {
+    "__comp": "17896441",
+    "content": "aa57965a"
+  },
+  "/AiSOC/docs/connectors/osctrl-1de": {
+    "__comp": "17896441",
+    "content": "b238ed8c"
+  },
+  "/AiSOC/docs/connectors/osquery-extensions-45c": {
+    "__comp": "17896441",
+    "content": "e308896a"
+  },
+  "/AiSOC/docs/connectors/pagerduty-ceb": {
+    "__comp": "17896441",
+    "content": "f03c7d45"
+  },
+  "/AiSOC/docs/connectors/prisma-cloud-111": {
+    "__comp": "17896441",
+    "content": "25c8b0a7"
+  },
+  "/AiSOC/docs/connectors/qradar-de9": {
+    "__comp": "17896441",
+    "content": "fed648c0"
+  },
+  "/AiSOC/docs/connectors/securonix-c63": {
+    "__comp": "17896441",
+    "content": "93ac8d0a"
+  },
+  "/AiSOC/docs/connectors/snowflake-b43": {
+    "__comp": "17896441",
+    "content": "32c49e34"
+  },
+  "/AiSOC/docs/connectors/sublime_security-4bc": {
+    "__comp": "17896441",
+    "content": "c0204853"
+  },
+  "/AiSOC/docs/connectors/sysdig-5b8": {
+    "__comp": "17896441",
+    "content": "3dd197bb"
+  },
+  "/AiSOC/docs/connectors/syslog_cef-201": {
+    "__comp": "17896441",
+    "content": "e5a1b402"
+  },
+  "/AiSOC/docs/connectors/tailscale-856": {
+    "__comp": "17896441",
+    "content": "f7c0eea8"
+  },
+  "/AiSOC/docs/connectors/tines-010": {
+    "__comp": "17896441",
+    "content": "163446d2"
+  },
+  "/AiSOC/docs/connectors/torq-6e8": {
+    "__comp": "17896441",
+    "content": "c1151228"
+  },
+  "/AiSOC/docs/connectors/universal-capture-54c": {
+    "__comp": "17896441",
+    "content": "1293c155"
+  },
+  "/AiSOC/docs/connectors/vault-0af": {
+    "__comp": "17896441",
+    "content": "b54702b7"
+  },
+  "/AiSOC/docs/connectors/wazuh-4dd": {
+    "__comp": "17896441",
+    "content": "e65fd6db"
+  },
+  "/AiSOC/docs/connectors/windows_event-d2a": {
+    "__comp": "17896441",
+    "content": "0124055e"
+  },
+  "/AiSOC/docs/connectors/wiz-56f": {
+    "__comp": "17896441",
+    "content": "bbe596c3"
+  },
+  "/AiSOC/docs/connectors/zeek_suricata-d71": {
+    "__comp": "17896441",
+    "content": "661b96a7"
+  },
+  "/AiSOC/docs/console/funnel-kpis-a84": {
+    "__comp": "17896441",
+    "content": "447afb95"
+  },
+  "/AiSOC/docs/console/investigation-rail-f6e": {
+    "__comp": "17896441",
+    "content": "9686953c"
+  },
+  "/AiSOC/docs/console/queue-188": {
+    "__comp": "17896441",
+    "content": "cc192fba"
+  },
+  "/AiSOC/docs/console/rule-tuning-28b": {
+    "__comp": "17896441",
+    "content": "d47d73cd"
+  },
+  "/AiSOC/docs/contributing/dev-setup-fee": {
+    "__comp": "17896441",
+    "content": "1588bb27"
+  },
+  "/AiSOC/docs/contributing/guidelines-50b": {
+    "__comp": "17896441",
+    "content": "31015eea"
+  },
+  "/AiSOC/docs/deployment/azure-5ef": {
+    "__comp": "17896441",
+    "content": "5f9fa6f5"
+  },
+  "/AiSOC/docs/deployment/docker-120": {
+    "__comp": "17896441",
+    "content": "ff8b1e34"
+  },
+  "/AiSOC/docs/deployment/env-vars-4c8": {
+    "__comp": "17896441",
+    "content": "5eeb71e2"
+  },
+  "/AiSOC/docs/deployment/gcp-9a1": {
+    "__comp": "17896441",
+    "content": "cc979c4a"
+  },
+  "/AiSOC/docs/deployment/kubernetes-3d2": {
+    "__comp": "17896441",
+    "content": "04da809a"
+  },
+  "/AiSOC/docs/detections/coverage-a3b": {
+    "__comp": "17896441",
+    "content": "3bd84ac4"
+  },
+  "/AiSOC/docs/detections/hello-hunt-ca0": {
+    "__comp": "17896441",
+    "content": "a1fcd13a"
+  },
+  "/AiSOC/docs/features/attack-path-agent-4a1": {
+    "__comp": "17896441",
+    "content": "23b79fa0"
+  },
+  "/AiSOC/docs/features/connector-health-04f": {
+    "__comp": "17896441",
+    "content": "ce975c2e"
+  },
+  "/AiSOC/docs/features/data-pipeline-5b4": {
+    "__comp": "17896441",
+    "content": "7a884000"
+  },
+  "/AiSOC/docs/glossary-398": {
+    "__comp": "17896441",
+    "content": "e747ec83"
+  },
+  "/AiSOC/docs/installation-37e": {
+    "__comp": "17896441",
+    "content": "3b8c55ea"
+  },
+  "/AiSOC/docs/integrations/mcp-1bd": {
+    "__comp": "17896441",
+    "content": "f1285d9a"
+  },
+  "/AiSOC/docs/integrations/misp-push-c76": {
+    "__comp": "17896441",
+    "content": "51320dcb"
+  },
+  "/AiSOC/docs/intro-cae": {
+    "__comp": "17896441",
+    "content": "0e384e19"
+  },
+  "/AiSOC/docs/operations/adoption-questions-318": {
+    "__comp": "17896441",
+    "content": "15679ce1"
+  },
+  "/AiSOC/docs/operations/air-gapped-dd9": {
+    "__comp": "17896441",
+    "content": "618e28ae"
+  },
+  "/AiSOC/docs/operations/airgap-9de": {
+    "__comp": "17896441",
+    "content": "67408a1e"
+  },
+  "/AiSOC/docs/operations/case-reports-cd6": {
+    "__comp": "17896441",
+    "content": "20f03c80"
+  },
+  "/AiSOC/docs/operations/codespaces-fb3": {
+    "__comp": "17896441",
+    "content": "9e08f736"
+  },
+  "/AiSOC/docs/operations/credentials-5a4": {
+    "__comp": "17896441",
+    "content": "5af51503"
+  },
+  "/AiSOC/docs/operations/faq-840": {
+    "__comp": "17896441",
+    "content": "bd5506fa"
+  },
+  "/AiSOC/docs/operations/managed-instance-7c8": {
+    "__comp": "17896441",
+    "content": "fe204fde"
+  },
+  "/AiSOC/docs/operations/notifications-2b0": {
+    "__comp": "17896441",
+    "content": "50cd3ce5"
+  },
+  "/AiSOC/docs/operations/secrets-393": {
+    "__comp": "17896441",
+    "content": "eb5976dd"
+  },
+  "/AiSOC/docs/operations/security-310": {
+    "__comp": "17896441",
+    "content": "a3eef11f"
+  },
+  "/AiSOC/docs/operations/theming-fab": {
+    "__comp": "17896441",
+    "content": "671588c3"
+  },
+  "/AiSOC/docs/operations/troubleshooting-2ce": {
+    "__comp": "17896441",
+    "content": "2db7685e"
+  },
+  "/AiSOC/docs/operations/upgrades-ad7": {
+    "__comp": "17896441",
+    "content": "f57ef2d9"
+  },
+  "/AiSOC/docs/plugins/cli-a24": {
+    "__comp": "17896441",
+    "content": "4603eaa7"
+  },
+  "/AiSOC/docs/plugins/go-sdk-363": {
+    "__comp": "17896441",
+    "content": "0a9f3ac1"
+  },
+  "/AiSOC/docs/plugins/hello-plugin-9c6": {
+    "__comp": "17896441",
+    "content": "1d03c764"
+  },
+  "/AiSOC/docs/plugins/lifecycle-35e": {
+    "__comp": "17896441",
+    "content": "61aea219"
+  },
+  "/AiSOC/docs/plugins/overview-c58": {
+    "__comp": "17896441",
+    "content": "017b72a7"
+  },
+  "/AiSOC/docs/plugins/publishing-9c9": {
+    "__comp": "17896441",
+    "content": "aa8656ef"
+  },
+  "/AiSOC/docs/plugins/python-sdk-d75": {
+    "__comp": "17896441",
+    "content": "6a6dbb01"
+  },
+  "/AiSOC/docs/quickstart-89a": {
+    "__comp": "17896441",
+    "content": "8070e160"
+  },
+  "/AiSOC/-0f1": {
+    "__comp": "1df93b7f",
+    "__context": {
+      "plugin": "a7456010"
+    },
+    "config": "5e9f5e1a"
+  }
+}

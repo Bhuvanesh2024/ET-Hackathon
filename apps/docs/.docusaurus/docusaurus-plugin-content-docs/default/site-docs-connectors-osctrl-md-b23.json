@@ -1,0 +1,29 @@
+{
+  "id": "connectors/osctrl",
+  "title": "osctrl",
+  "description": "Pull osquery distributed-query results from osctrl into AiSOC for endpoint detection.",
+  "source": "@site/docs/connectors/osctrl.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/osctrl",
+  "permalink": "/AiSOC/docs/connectors/osctrl",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/osctrl.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 14,
+  "frontMatter": {
+    "sidebar_position": 14,
+    "title": "osctrl",
+    "description": "Pull osquery distributed-query results from osctrl into AiSOC for endpoint detection."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Tailscale",
+    "permalink": "/AiSOC/docs/connectors/tailscale"
+  },
+  "next": {
+    "title": "Wazuh",
+    "permalink": "/AiSOC/docs/connectors/wazuh"
+  }
+}

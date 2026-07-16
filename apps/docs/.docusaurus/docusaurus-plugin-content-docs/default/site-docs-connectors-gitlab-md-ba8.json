@@ -1,0 +1,20 @@
+{
+  "id": "connectors/gitlab",
+  "title": "GitLab Audit + Vulnerability Findings",
+  "description": "Group audit events and security vulnerability findings from GitLab SaaS or self-managed into AiSOC.",
+  "source": "@site/docs/connectors/gitlab.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/gitlab",
+  "permalink": "/AiSOC/docs/connectors/gitlab",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/gitlab.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 11,
+  "frontMatter": {
+    "sidebar_position": 11,
+    "title": "GitLab Audit + Vulnerability Findings",
+    "description": "Group audit events and security vulnerability findings from GitLab SaaS or self-managed into AiSOC."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "architecture/itsm-as-source-of-truth",
+  "title": "ITSM as a projection of AiSOC",
+  "description": "Why AiSOC is the source of truth for security cases, how the bidirectional ITSM bridge works, and how status conflicts are resolved.",
+  "source": "@site/docs/architecture/itsm-as-source-of-truth.md",
+  "sourceDirName": "architecture",
+  "slug": "/architecture/itsm-as-source-of-truth",
+  "permalink": "/AiSOC/docs/architecture/itsm-as-source-of-truth",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/architecture/itsm-as-source-of-truth.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 1,
+  "frontMatter": {
+    "sidebar_position": 1,
+    "title": "ITSM as a projection of AiSOC",
+    "description": "Why AiSOC is the source of truth for security cases, how the bidirectional ITSM bridge works, and how status conflicts are resolved."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Security knowledge graph schema",
+    "permalink": "/AiSOC/docs/architecture/graph-schema"
+  },
+  "next": {
+    "title": "Connectors overview",
+    "permalink": "/AiSOC/docs/connectors/"
+  }
+}

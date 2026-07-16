@@ -1,0 +1,29 @@
+{
+  "id": "operations/air-gapped",
+  "title": "Air-gapped / Local-LLM Mode",
+  "description": "AiSOC can run entirely within your network perimeter with zero outbound LLM",
+  "source": "@site/docs/operations/air-gapped.md",
+  "sourceDirName": "operations",
+  "slug": "/operations/air-gapped",
+  "permalink": "/AiSOC/docs/operations/air-gapped",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/operations/air-gapped.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 6,
+  "frontMatter": {
+    "title": "Air-gapped / Local-LLM Mode",
+    "sidebar_label": "Air-gapped mode",
+    "sidebar_position": 6
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Air-gapped deployment",
+    "permalink": "/AiSOC/docs/operations/airgap"
+  },
+  "next": {
+    "title": "Codespaces & devcontainers",
+    "permalink": "/AiSOC/docs/operations/codespaces"
+  }
+}

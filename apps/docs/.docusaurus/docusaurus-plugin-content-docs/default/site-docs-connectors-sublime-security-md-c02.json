@@ -1,0 +1,20 @@
+{
+  "id": "connectors/sublime_security",
+  "title": "Sublime Security",
+  "description": "Sublime Security email-detection events into AiSOC via /v1/messages.",
+  "source": "@site/docs/connectors/sublime_security.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/sublime_security",
+  "permalink": "/AiSOC/docs/connectors/sublime_security",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/sublime_security.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 81,
+  "frontMatter": {
+    "sidebar_position": 81,
+    "title": "Sublime Security",
+    "description": "Sublime Security email-detection events into AiSOC via /v1/messages."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "contributing/guidelines",
+  "title": "Contribution Guidelines",
+  "description": "Thank you for contributing to AiSOC! This guide covers everything you need to",
+  "source": "@site/docs/contributing/guidelines.md",
+  "sourceDirName": "contributing",
+  "slug": "/contributing/guidelines",
+  "permalink": "/AiSOC/docs/contributing/guidelines",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/contributing/guidelines.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 2,
+  "frontMatter": {
+    "sidebar_position": 2
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Development Setup",
+    "permalink": "/AiSOC/docs/contributing/dev-setup"
+  },
+  "next": {
+    "title": "Glossary",
+    "permalink": "/AiSOC/docs/glossary"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "connectors/osquery-extensions",
+  "title": "osquery Extensions",
+  "description": "Custom osquery virtual tables that surface AiSOC data directly in the osquery shell.",
+  "source": "@site/docs/connectors/osquery-extensions.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/osquery-extensions",
+  "permalink": "/AiSOC/docs/connectors/osquery-extensions",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/osquery-extensions.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 20,
+  "frontMatter": {
+    "sidebar_position": 20,
+    "title": "osquery Extensions",
+    "description": "Custom osquery virtual tables that surface AiSOC data directly in the osquery shell."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "FleetDM",
+    "permalink": "/AiSOC/docs/connectors/fleetdm"
+  },
+  "next": {
+    "title": "Linux Auditd",
+    "permalink": "/AiSOC/docs/connectors/auditd"
+  }
+}

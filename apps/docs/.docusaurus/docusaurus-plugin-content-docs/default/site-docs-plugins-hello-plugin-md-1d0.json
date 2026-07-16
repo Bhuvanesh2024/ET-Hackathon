@@ -1,0 +1,29 @@
+{
+  "id": "plugins/hello-plugin",
+  "title": "Hello, plugin — write your first AiSOC enricher",
+  "description": "A walkthrough that ships a runnable AiSOC plugin end to end. Author the manifest, implement the EnricherPlugin contract, register it with the runtime, and pin the whole thing with a smoke test — no vendor account, no API key, just the Python plugin SDK front to back.",
+  "source": "@site/docs/plugins/hello-plugin.md",
+  "sourceDirName": "plugins",
+  "slug": "/plugins/hello-plugin",
+  "permalink": "/AiSOC/docs/plugins/hello-plugin",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/plugins/hello-plugin.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 3,
+  "frontMatter": {
+    "sidebar_position": 3,
+    "title": "Hello, plugin — write your first AiSOC enricher",
+    "description": "A walkthrough that ships a runnable AiSOC plugin end to end. Author the manifest, implement the EnricherPlugin contract, register it with the runtime, and pin the whole thing with a smoke test — no vendor account, no API key, just the Python plugin SDK front to back."
+  },
+  "sidebar": "docsSidebar",
+  "previous": {
+    "title": "Python Plugin SDK",
+    "permalink": "/AiSOC/docs/plugins/python-sdk"
+  },
+  "next": {
+    "title": "Go Plugin SDK",
+    "permalink": "/AiSOC/docs/plugins/go-sdk"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "connectors/sysdig",
+  "title": "Sysdig Secure",
+  "description": "Pull Sysdig Secure runtime / cloud detection events (Falco-style policy hits) into AiSOC.",
+  "source": "@site/docs/connectors/sysdig.md",
+  "sourceDirName": "connectors",
+  "slug": "/connectors/sysdig",
+  "permalink": "/AiSOC/docs/connectors/sysdig",
+  "draft": false,
+  "unlisted": false,
+  "editUrl": "https://github.com/beenuar/AiSOC/tree/main/apps/docs/docs/connectors/sysdig.md",
+  "tags": [],
+  "version": "current",
+  "sidebarPosition": 82,
+  "frontMatter": {
+    "sidebar_position": 82,
+    "title": "Sysdig Secure",
+    "description": "Pull Sysdig Secure runtime / cloud detection events (Falco-style policy hits) into AiSOC."
+  }
+}
