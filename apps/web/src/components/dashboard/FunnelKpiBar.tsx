@@ -84,24 +84,24 @@ function Tile({ label, value, delta, lowerIsBetter = false, unit }: TileProps) {
         : delta > 0;
   const deltaColor =
     isGood === null
-      ? 'text-gray-500'
+      ? 'text-velvet-content-tertiary'
       : isGood
-        ? 'text-green-400'
-        : 'text-red-400';
+        ? 'text-velvet-success'
+        : 'text-velvet-error';
 
   return (
-    <div className="bg-gray-900/60 border border-gray-800/60 rounded-xl p-4 min-w-0">
-      <p className="text-[11px] text-gray-500 font-medium uppercase tracking-wider truncate">
+    <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-4 min-w-0 hover:scale-[1.03] hover:border-velvet-border-strong/50 hover:shadow-glow-sapphire-sm transition-all duration-300">
+      <p className="text-[11px] text-velvet-content-tertiary font-semibold uppercase tracking-wider truncate">
         {label}
       </p>
-      <p className="text-2xl font-bold text-gray-100 mt-1 tabular-nums truncate">
+      <p className="text-2xl font-bold text-velvet-content-primary mt-1 tabular-nums truncate">
         {value}
       </p>
       <div className="flex items-baseline gap-2 mt-1">
-        <span className={clsx('text-xs font-medium tabular-nums', deltaColor)}>
+        <span className={clsx('text-xs font-bold tabular-nums', deltaColor)}>
           {formatDelta(delta)}
         </span>
-        {unit && <span className="text-[11px] text-gray-600 truncate">{unit}</span>}
+        {unit && <span className="text-[11px] text-velvet-content-tertiary/70 truncate">{unit}</span>}
       </div>
     </div>
   );
@@ -109,12 +109,12 @@ function Tile({ label, value, delta, lowerIsBetter = false, unit }: TileProps) {
 
 function LoadingTile({ label }: { label: string }) {
   return (
-    <div className="bg-gray-900/60 border border-gray-800/60 rounded-xl p-4 min-w-0">
-      <p className="text-[11px] text-gray-500 font-medium uppercase tracking-wider truncate">
+    <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-4 min-w-0">
+      <p className="text-[11px] text-velvet-content-tertiary font-semibold uppercase tracking-wider truncate">
         {label}
       </p>
-      <div className="mt-2 h-7 w-20 rounded bg-gray-800/60 animate-pulse" />
-      <div className="mt-2 h-3 w-12 rounded bg-gray-800/40 animate-pulse" />
+      <div className="mt-2 h-7 w-20 rounded-lg bg-velvet-surface-sunken/60 animate-pulse" />
+      <div className="mt-2 h-3 w-12 rounded-lg bg-velvet-surface-sunken/40 animate-pulse" />
     </div>
   );
 }
@@ -146,31 +146,26 @@ export function FunnelKpiBar({
     },
   );
 
-  // Error takes priority over loading and stale data. Without this ordering
-  // the loading branch wins after a failure and the user stares at skeleton
-  // tiles forever; if we let stale data through silently, the analyst sees
-  // confidently-rendered numbers that may be hours old. Bias toward making
-  // the failure visible — SWR will keep retrying every 4s underneath.
   if (error) {
     const errorMessage =
       error instanceof Error ? error.message : String(error);
     return (
-      <div>
+      <div className="velvet-root">
         <div className="flex items-center justify-between mb-3">
           <div>
-            <h2 className="text-base font-semibold text-gray-100">
+            <h2 className="text-base font-bold text-velvet-content-primary">
               Operations Funnel
             </h2>
-            <p className="text-xs text-gray-500 mt-0.5">
+            <p className="text-xs text-velvet-content-tertiary mt-0.5">
               Live tenant pipeline: events → correlations → alerts
             </p>
           </div>
-          <span className="text-xs text-gray-500">Last {period}</span>
+          <span className="text-xs text-velvet-content-tertiary">Last {period}</span>
         </div>
-        <div className="rounded-xl border border-red-900/60 bg-red-950/40 px-4 py-3 text-sm text-red-200">
-          <p className="font-semibold">Funnel metrics unavailable</p>
-          <p className="mt-1 text-xs text-red-300/80">{errorMessage}</p>
-          <p className="mt-1 text-xs text-red-300/60">
+        <div className="rounded-2xl border border-red-950/60 bg-red-950/40 px-4 py-3 text-sm text-velvet-ruby-soft">
+          <p className="font-bold">Funnel metrics unavailable</p>
+          <p className="mt-1 text-xs text-velvet-ruby-soft/80">{errorMessage}</p>
+          <p className="mt-1 text-xs text-velvet-ruby-soft/60">
             SWR will keep retrying every 4s; refresh the page if it persists.
           </p>
         </div>
@@ -180,10 +175,10 @@ export function FunnelKpiBar({
 
   if (isLoading || !data) {
     return (
-      <div>
+      <div className="velvet-root">
         <div className="flex items-center justify-between mb-3">
-          <h2 className="text-base font-semibold text-gray-100">Operations Funnel</h2>
-          <span className="text-xs text-gray-500">Last {period}</span>
+          <h2 className="text-base font-bold text-velvet-content-primary">Operations Funnel</h2>
+          <span className="text-xs text-velvet-content-tertiary">Last {period}</span>
         </div>
         <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">
           {TILE_LABELS.map((l) => (
@@ -197,17 +192,17 @@ export function FunnelKpiBar({
   const { deltas } = data;
 
   return (
-    <div>
+    <div className="velvet-root">
       <div className="flex items-center justify-between mb-3">
         <div>
-          <h2 className="text-base font-semibold text-gray-100">
+          <h2 className="text-base font-bold text-velvet-content-primary">
             Operations Funnel
           </h2>
-          <p className="text-xs text-gray-500 mt-0.5">
+          <p className="text-xs text-velvet-content-tertiary mt-0.5">
             Live tenant pipeline: events → correlations → alerts
           </p>
         </div>
-        <span className="text-xs text-gray-500">Last {period}</span>
+        <span className="text-xs text-velvet-content-tertiary">Last {period}</span>
       </div>
 
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3">

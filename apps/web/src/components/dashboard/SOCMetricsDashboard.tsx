@@ -81,11 +81,11 @@ function KpiCard({
   color?: string;
 }) {
   return (
-    <div className="bg-gray-900 border border-gray-700 rounded-lg p-4 flex flex-col gap-1">
-      <span className="text-xs text-gray-400 uppercase tracking-wider">{label}</span>
-      <span className={`text-2xl font-bold ${color ?? "text-white"}`}>
+    <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-4 flex flex-col gap-1 hover:scale-[1.02] hover:border-velvet-border-strong/50 hover:shadow-glow-sapphire-sm transition-all duration-300">
+      <span className="text-xs text-velvet-content-tertiary font-semibold uppercase tracking-wider">{label}</span>
+      <span className={`text-2xl font-bold ${color ?? "text-velvet-content-primary"}`}>
         {value}
-        {unit && <span className="text-sm font-normal text-gray-400 ml-1">{unit}</span>}
+        {unit && <span className="text-sm font-normal text-velvet-content-tertiary/75 ml-1">{unit}</span>}
       </span>
     </div>
   );
@@ -127,22 +127,22 @@ function AttackHeatmap({ cells }: { cells: AttackHeatmapCell[] }) {
     <div className="space-y-4">
       {Object.entries(tacticGroups).map(([tactic, techniques]) => (
         <div key={tactic}>
-          <div className="text-xs font-semibold text-gray-300 mb-1 uppercase tracking-wide">
+          <div className="text-xs font-bold text-velvet-content-secondary mb-1.5 uppercase tracking-wide">
             {tactic}
           </div>
-          <div className="flex flex-wrap gap-1">
+          <div className="flex flex-wrap gap-1.5">
             {techniques.map((cell) => {
               const intensity = Math.max(0.15, cell.count / maxCount);
-              const bgClass = TACTIC_COLORS[tactic] ?? "bg-gray-800";
+              const bgClass = TACTIC_COLORS[tactic] ?? "bg-velvet-surface-sunken";
               return (
                 <div
                   key={cell.technique}
                   title={`${cell.technique}: ${cell.count} alerts`}
-                  className={`${bgClass} border border-gray-600 rounded px-2 py-1 text-xs text-gray-200 cursor-default`}
+                  className={`${bgClass} border border-velvet-border/30 hover:border-velvet-border-strong/50 hover:scale-[1.01] transition-all rounded px-2.5 py-1 text-xs text-velvet-content-secondary cursor-default`}
                   style={{ opacity: intensity }}
                 >
                   {cell.technique}
-                  <span className="ml-1 text-gray-400">({cell.count})</span>
+                  <span className="ml-1 text-velvet-content-tertiary">({cell.count})</span>
                 </div>
               );
             })}
@@ -193,21 +193,21 @@ export function SOCMetricsDashboard() {
         : null;
 
   return (
-    <div className="space-y-6">
+    <div className="space-y-6 velvet-root">
       {/* Header */}
       <div className="flex items-center justify-between">
-        <h2 className="text-lg font-semibold text-white">SOC Performance Metrics</h2>
+        <h2 className="text-base font-bold text-velvet-content-primary">SOC Performance Metrics</h2>
         <button
           onClick={refresh}
-          className="text-xs text-gray-400 hover:text-gray-200 px-3 py-1 border border-gray-700 rounded transition-colors"
+          className="text-xs text-velvet-content-secondary hover:text-velvet-content-primary px-3 py-1 border border-velvet-border hover:border-velvet-border-strong rounded-lg transition-colors"
         >
           Refresh
         </button>
       </div>
 
       {errorMessage && (
-        <div className="rounded border border-red-900/60 bg-red-950/40 px-3 py-2 text-xs text-red-200">
-          <span className="font-semibold">SOC metrics unavailable:</span>{" "}
+        <div className="rounded-2xl border border-red-955/60 bg-red-950/40 px-3 py-2 text-xs text-velvet-ruby-soft">
+          <span className="font-bold">SOC metrics unavailable:</span>{" "}
           {errorMessage}. Showing last known mock baseline; the live numbers
           will refresh automatically once the API recovers.
         </div>
@@ -221,10 +221,10 @@ export function SOCMetricsDashboard() {
             unit="hrs"
             color={
               (kpis?.mttd_hours ?? 0) > 4
-                ? "text-red-400"
+                ? "text-velvet-error"
                 : (kpis?.mttd_hours ?? 0) > 2
-                ? "text-yellow-400"
-                : "text-green-400"
+                ? "text-velvet-warning"
+                : "text-velvet-success"
             }
           />
           <KpiCard
@@ -233,10 +233,10 @@ export function SOCMetricsDashboard() {
             unit="hrs"
             color={
               (kpis?.mttr_hours ?? 0) > 24
-                ? "text-red-400"
+                ? "text-velvet-error"
                 : (kpis?.mttr_hours ?? 0) > 8
-                ? "text-yellow-400"
-                : "text-green-400"
+                ? "text-velvet-warning"
+                : "text-velvet-success"
             }
           />
           <KpiCard
@@ -245,10 +245,10 @@ export function SOCMetricsDashboard() {
             unit="hrs"
             color={
               (kpis?.mttc_hours ?? 0) > 24
-                ? "text-red-400"
+                ? "text-velvet-error"
                 : (kpis?.mttc_hours ?? 0) > 8
-                ? "text-yellow-400"
-                : "text-green-400"
+                ? "text-velvet-warning"
+                : "text-velvet-success"
             }
           />
           <KpiCard
@@ -258,10 +258,10 @@ export function SOCMetricsDashboard() {
             }
             color={
               (kpis?.escalation_rate ?? 0) > 0.5
-                ? "text-red-400"
+                ? "text-velvet-error"
                 : (kpis?.escalation_rate ?? 0) > 0.25
-                ? "text-yellow-400"
-                : "text-green-400"
+                ? "text-velvet-warning"
+                : "text-velvet-success"
             }
           />
           <KpiCard
@@ -273,10 +273,10 @@ export function SOCMetricsDashboard() {
             }
             color={
               (kpis?.false_positive_rate ?? 0) > 0.3
-                ? "text-red-400"
+                ? "text-velvet-error"
                 : (kpis?.false_positive_rate ?? 0) > 0.15
-                ? "text-yellow-400"
-                : "text-green-400"
+                ? "text-velvet-warning"
+                : "text-velvet-success"
             }
           />
           <KpiCard
@@ -290,21 +290,21 @@ export function SOCMetricsDashboard() {
           <KpiCard
             label="Cases Closed (7d)"
             value={kpis?.cases_closed_7d ?? "—"}
-            color="text-green-400"
+            color="text-velvet-success"
           />
           <KpiCard
             label="Analyst Overrides (7d)"
             value={kpis?.analyst_overrides_7d ?? "—"}
-            color="text-blue-400"
+            color="text-velvet-info"
           />
         </div>
 
       {/* Confidence Calibration Curve */}
-      <div className="bg-gray-900 border border-gray-700 rounded-lg p-4">
-        <h3 className="text-sm font-semibold text-gray-300 mb-1">
+      <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.4)] hover:border-velvet-border-strong/40 transition-all duration-300">
+        <h3 className="text-sm font-bold text-velvet-content-secondary mb-1">
           Agent Confidence Calibration (7d)
         </h3>
-        <p className="text-xs text-gray-500 mb-4">
+        <p className="text-xs text-velvet-content-tertiary mb-4">
           Predicted confidence vs. actual true-positive rate. Diagonal alignment indicates
           well-calibrated confidence.
         </p>
@@ -312,8 +312,8 @@ export function SOCMetricsDashboard() {
       </div>
 
       {/* ATT&CK Heatmap */}
-      <div className="bg-gray-900 border border-gray-700 rounded-lg p-4">
-        <h3 className="text-sm font-semibold text-gray-300 mb-4">
+      <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.4)] hover:border-velvet-border-strong/40 transition-all duration-300">
+        <h3 className="text-sm font-bold text-velvet-content-secondary mb-4">
           ATT&amp;CK Technique Heatmap
         </h3>
         <AttackHeatmap cells={heatmap} />
@@ -356,31 +356,31 @@ function CostTelemetryPanel() {
         : null;
 
   return (
-    <div className="bg-gray-900 border border-gray-700 rounded-lg p-4">
+    <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.4)] hover:border-velvet-border-strong/40 transition-all duration-300">
       <div className="flex items-center justify-between mb-1">
-        <h3 className="text-sm font-semibold text-gray-300">
+        <h3 className="text-sm font-bold text-velvet-content-secondary">
           Investigation Cost Telemetry (30d)
         </h3>
-        <span className="text-xs text-gray-500">
+        <span className="text-xs text-velvet-content-tertiary">
           Tokens · Latency · Spend per model, aggregated across runs
         </span>
       </div>
-      <p className="text-xs text-gray-500 mb-4">
+      <p className="text-xs text-velvet-content-tertiary/75 mb-4">
         Source of truth for TCO transparency. Per-run breakdowns are available on
         each investigation detail view.
       </p>
 
       {errorMessage && (
-        <div className="mb-3 rounded border border-red-900/60 bg-red-950/40 px-3 py-2 text-xs text-red-200">
-          <span className="font-semibold">Cost telemetry unavailable:</span>{" "}
+        <div className="mb-3 rounded-2xl border border-red-955/60 bg-red-950/40 px-3 py-2 text-xs text-velvet-ruby-soft">
+          <span className="font-bold">Cost telemetry unavailable:</span>{" "}
           {errorMessage}. Showing baseline projections until the API recovers.
         </div>
       )}
 
       {isLoading && !resolved ? (
-        <div className="h-32 animate-pulse bg-gray-800 rounded" />
+        <div className="h-32 animate-pulse bg-velvet-surface-sunken/45 rounded-lg" />
       ) : !totals || totals.runs === 0 ? (
-        <div className="text-gray-500 text-sm flex items-center justify-center h-24">
+        <div className="text-velvet-content-tertiary text-sm flex items-center justify-center h-24">
           No investigation runs with cost telemetry in the last 30 days.
         </div>
       ) : (
@@ -392,10 +392,10 @@ function CostTelemetryPanel() {
               value={formatUsd(totals.total_cost_usd)}
               color={
                 totals.total_cost_usd > 100
-                  ? "text-red-400"
+                  ? "text-velvet-error"
                   : totals.total_cost_usd > 25
-                  ? "text-yellow-400"
-                  : "text-green-400"
+                  ? "text-velvet-warning"
+                  : "text-velvet-success"
               }
             />
             <KpiCard label="Runs" value={totals.runs} />
@@ -410,10 +410,10 @@ function CostTelemetryPanel() {
               unit="s"
               color={
                 totals.avg_latency_per_call_ms > 10_000
-                  ? "text-red-400"
+                  ? "text-velvet-error"
                   : totals.avg_latency_per_call_ms > 5_000
-                  ? "text-yellow-400"
-                  : "text-green-400"
+                  ? "text-velvet-warning"
+                  : "text-velvet-success"
               }
             />
           </div>
@@ -422,14 +422,14 @@ function CostTelemetryPanel() {
           <div className="overflow-x-auto">
             <table className="min-w-full text-xs">
               <thead>
-                <tr className="text-gray-500 border-b border-gray-800">
-                  <th className="text-left py-2 pr-4 font-medium">Model</th>
-                  <th className="text-right py-2 pr-4 font-medium">Runs</th>
-                  <th className="text-right py-2 pr-4 font-medium">Calls</th>
-                  <th className="text-right py-2 pr-4 font-medium">Prompt Tokens</th>
-                  <th className="text-right py-2 pr-4 font-medium">Completion Tokens</th>
-                  <th className="text-right py-2 pr-4 font-medium">Spend</th>
-                  <th className="text-left py-2 font-medium">Share</th>
+                <tr className="text-velvet-content-tertiary border-b border-velvet-border/60">
+                  <th className="text-left py-2 pr-4 font-bold">Model</th>
+                  <th className="text-right py-2 pr-4 font-bold">Runs</th>
+                  <th className="text-right py-2 pr-4 font-bold">Calls</th>
+                  <th className="text-right py-2 pr-4 font-bold">Prompt Tokens</th>
+                  <th className="text-right py-2 pr-4 font-bold">Completion Tokens</th>
+                  <th className="text-right py-2 pr-4 font-bold">Spend</th>
+                  <th className="text-left py-2 font-bold">Share</th>
                 </tr>
               </thead>
               <tbody>
@@ -438,30 +438,30 @@ function CostTelemetryPanel() {
                   return (
                     <tr
                       key={row.model}
-                      className="border-b border-gray-800/50 last:border-0"
+                      className="border-b border-velvet-border/30 last:border-0"
                     >
-                      <td className="py-2 pr-4 text-gray-200 font-mono">
+                      <td className="py-2 pr-4 text-velvet-content-secondary font-mono">
                         {row.model}
                       </td>
-                      <td className="py-2 pr-4 text-right text-gray-400">
+                      <td className="py-2 pr-4 text-right text-velvet-content-tertiary">
                         {row.runs}
                       </td>
-                      <td className="py-2 pr-4 text-right text-gray-400">
+                      <td className="py-2 pr-4 text-right text-velvet-content-tertiary">
                         {row.calls}
                       </td>
-                      <td className="py-2 pr-4 text-right text-gray-400 font-mono">
+                      <td className="py-2 pr-4 text-right text-velvet-content-tertiary font-mono">
                         {formatTokens(row.total_prompt_tokens)}
                       </td>
-                      <td className="py-2 pr-4 text-right text-gray-400 font-mono">
+                      <td className="py-2 pr-4 text-right text-velvet-content-tertiary font-mono">
                         {formatTokens(row.total_completion_tokens)}
                       </td>
-                      <td className="py-2 pr-4 text-right text-white font-mono">
+                      <td className="py-2 pr-4 text-right text-velvet-content-primary font-mono font-bold">
                         {formatUsd(row.total_cost_usd)}
                       </td>
                       <td className="py-2 min-w-[120px]">
-                        <div className="h-2 bg-gray-800 rounded overflow-hidden">
+                        <div className="h-2 bg-velvet-surface-sunken rounded overflow-hidden border border-velvet-border/20">
                           <div
-                            className="h-full bg-blue-700"
+                            className="h-full bg-gradient-to-r from-velvet-sapphire-soft to-velvet-sapphire-softer"
                             style={{ width: `${sharePct}%` }}
                           />
                         </div>
@@ -481,7 +481,7 @@ function CostTelemetryPanel() {
 function CalibrationCurve({ buckets }: { buckets: CalibrationBucket[] }) {
   if (!buckets || buckets.length === 0) {
     return (
-      <div className="text-gray-500 text-sm flex items-center justify-center h-40">
+      <div className="text-velvet-content-tertiary text-sm flex items-center justify-center h-40">
         Not enough labeled investigations to compute calibration yet.
       </div>
     );
@@ -492,7 +492,7 @@ function CalibrationCurve({ buckets }: { buckets: CalibrationBucket[] }) {
   return (
     <div className="space-y-2">
       {/* Header row */}
-      <div className="grid grid-cols-12 gap-2 text-xs text-gray-500 px-1">
+      <div className="grid grid-cols-12 gap-2 text-xs text-velvet-content-tertiary px-1">
         <div className="col-span-3">Confidence Bin</div>
         <div className="col-span-6">Predicted vs Actual TP Rate</div>
         <div className="col-span-2 text-right">Actual</div>
@@ -503,14 +503,13 @@ function CalibrationCurve({ buckets }: { buckets: CalibrationBucket[] }) {
         const hi = (bucket.predicted_upper * 100).toFixed(0);
         const midpoint = (bucket.predicted_lower + bucket.predicted_upper) / 2;
         const actual = bucket.actual_tp_rate;
-        // Drift is gap between actual and the midpoint of the predicted band.
         const drift = Math.abs(actual - midpoint);
         const driftColor =
           drift > 0.2
-            ? "bg-red-500"
+            ? "bg-velvet-error"
             : drift > 0.1
-            ? "bg-yellow-500"
-            : "bg-green-500";
+            ? "bg-velvet-warning"
+            : "bg-velvet-success";
         const sampleOpacity = Math.max(
           0.2,
           bucket.sample_count / maxSamples
@@ -524,13 +523,13 @@ function CalibrationCurve({ buckets }: { buckets: CalibrationBucket[] }) {
               1,
             )}%; ${bucket.sample_count} samples`}
           >
-            <div className="col-span-3 text-gray-400">
+            <div className="col-span-3 text-velvet-content-tertiary">
               {lo}-{hi}%
             </div>
-            <div className="col-span-6 relative h-5 bg-gray-800 rounded">
+            <div className="col-span-6 relative h-5 bg-velvet-surface-sunken rounded border border-velvet-border/30">
               {/* Predicted band */}
               <div
-                className="absolute top-0 bottom-0 bg-blue-900 opacity-40 rounded"
+                className="absolute top-0 bottom-0 bg-velvet-sapphire/40 rounded"
                 style={{
                   left: `${bucket.predicted_lower * 100}%`,
                   width: `${(bucket.predicted_upper - bucket.predicted_lower) * 100}%`,
@@ -538,7 +537,7 @@ function CalibrationCurve({ buckets }: { buckets: CalibrationBucket[] }) {
               />
               {/* Actual marker */}
               <div
-                className={`absolute top-0 bottom-0 w-1 ${driftColor}`}
+                className={`absolute top-0 bottom-0 w-1.5 ${driftColor}`}
                 style={{
                   left: `calc(${actual * 100}% - 2px)`,
                   opacity: sampleOpacity,
@@ -546,17 +545,17 @@ function CalibrationCurve({ buckets }: { buckets: CalibrationBucket[] }) {
               />
             </div>
             <div
-              className={`col-span-2 text-right font-mono ${
+              className={`col-span-2 text-right font-mono font-bold ${
                 drift > 0.2
-                  ? "text-red-400"
+                  ? "text-velvet-error"
                   : drift > 0.1
-                  ? "text-yellow-400"
-                  : "text-green-400"
+                  ? "text-velvet-warning"
+                  : "text-velvet-success"
               }`}
             >
               {(actual * 100).toFixed(1)}%
             </div>
-            <div className="col-span-1 text-right text-gray-500 font-mono">
+            <div className="col-span-1 text-right text-velvet-content-tertiary font-mono">
               {bucket.sample_count}
             </div>
           </div>

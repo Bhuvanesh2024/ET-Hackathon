@@ -52,31 +52,31 @@ function statusStyles(status: Status) {
   switch (status) {
     case 'green':
       return {
-        dot: 'bg-green-500',
-        ring: 'ring-green-500/30',
-        text: 'text-green-400',
-        bar: 'bg-green-500/70',
+        dot: 'bg-velvet-success animate-pulse',
+        ring: 'ring-velvet-success/30',
+        text: 'text-velvet-success font-semibold',
+        bar: 'bg-velvet-success/70',
       };
     case 'yellow':
       return {
-        dot: 'bg-amber-500',
-        ring: 'ring-amber-500/30',
-        text: 'text-amber-400',
-        bar: 'bg-amber-500/70',
+        dot: 'bg-velvet-warning animate-pulse',
+        ring: 'ring-velvet-warning/30',
+        text: 'text-velvet-warning font-semibold',
+        bar: 'bg-velvet-warning/70',
       };
     case 'red':
       return {
-        dot: 'bg-red-500',
-        ring: 'ring-red-500/30',
-        text: 'text-red-400',
-        bar: 'bg-red-500/70',
+        dot: 'bg-velvet-error animate-pulse',
+        ring: 'ring-velvet-error/30',
+        text: 'text-velvet-error font-semibold',
+        bar: 'bg-velvet-error/70',
       };
     default:
       return {
-        dot: 'bg-gray-600',
-        ring: 'ring-gray-600/30',
-        text: 'text-gray-500',
-        bar: 'bg-gray-600/50',
+        dot: 'bg-velvet-content-tertiary',
+        ring: 'ring-velvet-content-tertiary/30',
+        text: 'text-velvet-content-tertiary',
+        bar: 'bg-velvet-content-tertiary/50',
       };
   }
 }
@@ -107,9 +107,9 @@ function formatErrorRate(ratio: number): string {
 function StageCard({ stage }: { stage: PipelineStage }) {
   const styles = statusStyles(stage.status);
   return (
-    <div className="bg-gray-900/60 border border-gray-800/60 rounded-xl p-4 min-w-0">
+    <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-4 min-w-0 hover:scale-[1.03] hover:border-velvet-border-strong/50 hover:shadow-glow-sapphire-sm transition-all duration-300">
       <div className="flex items-center justify-between mb-1">
-        <p className="text-sm font-semibold text-gray-100 truncate">
+        <p className="text-sm font-bold text-velvet-content-primary truncate">
           {STAGE_LABELS[stage.stage]}
         </p>
         <span
@@ -117,26 +117,26 @@ function StageCard({ stage }: { stage: PipelineStage }) {
           aria-label={`status ${stage.status}`}
         />
       </div>
-      <p className="text-[11px] text-gray-500 truncate">
+      <p className="text-[11px] text-velvet-content-tertiary truncate">
         {STAGE_DESCRIPTIONS[stage.stage]}
       </p>
 
       <dl className="mt-3 space-y-1.5">
         <div className="flex items-baseline justify-between text-xs">
-          <dt className="text-gray-500">Backlog</dt>
-          <dd className="font-medium text-gray-200 tabular-nums">
+          <dt className="text-velvet-content-tertiary">Backlog</dt>
+          <dd className="font-bold text-velvet-content-secondary font-mono tabular-nums">
             {formatBacklog(stage.backlog)}
           </dd>
         </div>
         <div className="flex items-baseline justify-between text-xs">
-          <dt className="text-gray-500">p95</dt>
-          <dd className="font-medium text-gray-200 tabular-nums">
+          <dt className="text-velvet-content-tertiary">p95</dt>
+          <dd className="font-bold text-velvet-content-secondary font-mono tabular-nums">
             {formatLatency(stage.p95_latency_ms)}
           </dd>
         </div>
         <div className="flex items-baseline justify-between text-xs">
-          <dt className="text-gray-500">Errors</dt>
-          <dd className={clsx('font-medium tabular-nums', styles.text)}>
+          <dt className="text-velvet-content-tertiary">Errors</dt>
+          <dd className={clsx('font-bold font-mono tabular-nums', styles.text)}>
             {formatErrorRate(stage.error_rate)}
           </dd>
         </div>
@@ -147,20 +147,20 @@ function StageCard({ stage }: { stage: PipelineStage }) {
 
 function LoadingStage({ stage }: { stage: PipelineStage['stage'] }) {
   return (
-    <div className="bg-gray-900/60 border border-gray-800/60 rounded-xl p-4 min-w-0">
+    <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-4 min-w-0">
       <div className="flex items-center justify-between mb-1">
-        <p className="text-sm font-semibold text-gray-100 truncate">
+        <p className="text-sm font-bold text-velvet-content-primary truncate">
           {STAGE_LABELS[stage]}
         </p>
-        <span className="h-2.5 w-2.5 rounded-full bg-gray-700 animate-pulse" />
+        <span className="h-2.5 w-2.5 rounded-full bg-velvet-surface-sunken animate-pulse" />
       </div>
-      <p className="text-[11px] text-gray-500 truncate">
+      <p className="text-[11px] text-velvet-content-tertiary truncate">
         {STAGE_DESCRIPTIONS[stage]}
       </p>
       <div className="mt-3 space-y-2">
-        <div className="h-3 w-full rounded bg-gray-800/60 animate-pulse" />
-        <div className="h-3 w-full rounded bg-gray-800/60 animate-pulse" />
-        <div className="h-3 w-2/3 rounded bg-gray-800/60 animate-pulse" />
+        <div className="h-3 w-full rounded bg-velvet-surface-sunken/60 animate-pulse" />
+        <div className="h-3 w-full rounded bg-velvet-surface-sunken/60 animate-pulse" />
+        <div className="h-3 w-2/3 rounded bg-velvet-surface-sunken/40 animate-pulse" />
       </div>
     </div>
   );
@@ -177,26 +177,24 @@ export function PipelineHealth() {
     },
   );
 
-  // Build a stage→data map and render in canonical order so the UI never
-  // re-orders mid-flight even if the API ever changes its ordering.
   const stagesByName: Partial<Record<PipelineStage['stage'], PipelineStage>> = {};
   for (const s of data?.stages ?? []) stagesByName[s.stage] = s;
 
   return (
-    <div>
+    <div className="velvet-root">
       <div className="flex items-center justify-between mb-3">
         <div>
-          <h2 className="text-base font-semibold text-gray-100">
+          <h2 className="text-base font-bold text-velvet-content-primary">
             Pipeline Health
           </h2>
-          <p className="text-xs text-gray-500 mt-0.5">
+          <p className="text-xs text-velvet-content-tertiary mt-0.5">
             Ingest → normalize → fuse → correlate → alert
           </p>
         </div>
         {error ? (
-          <span className="text-xs text-red-400">unavailable</span>
+          <span className="text-xs text-velvet-error font-semibold">unavailable</span>
         ) : (
-          <span className="text-xs text-gray-500">Live</span>
+          <span className="text-xs text-velvet-success font-semibold animate-pulse">● Live</span>
         )}
       </div>
 

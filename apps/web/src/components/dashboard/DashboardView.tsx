@@ -36,22 +36,22 @@ const RechartsArea = dynamic(
           <AreaChart data={props.data}>
             <defs>
               <linearGradient id="alertGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="5%" stopColor="#3b82f6" stopOpacity={0.2} />
-                <stop offset="95%" stopColor="#3b82f6" stopOpacity={0} />
+                <stop offset="5%" stopColor="#60a5fa" stopOpacity={0.35} />
+                <stop offset="95%" stopColor="#60a5fa" stopOpacity={0} />
               </linearGradient>
             </defs>
-            <CartesianGrid strokeDasharray="3 3" stroke="#1f2937" />
-            <XAxis dataKey="time" tick={{ fill: '#6b7280', fontSize: 10 }} tickLine={false} axisLine={false} interval={3} />
-            <YAxis tick={{ fill: '#6b7280', fontSize: 10 }} tickLine={false} axisLine={false} />
+            <CartesianGrid strokeDasharray="3 3" stroke="rgba(176, 171, 186, 0.08)" />
+            <XAxis dataKey="time" tick={{ fill: 'var(--velvet-content-tertiary)', fontSize: 10 }} tickLine={false} axisLine={false} interval={3} />
+            <YAxis tick={{ fill: 'var(--velvet-content-tertiary)', fontSize: 10 }} tickLine={false} axisLine={false} />
             <Tooltip content={<CustomTooltip />} />
-            <Area type="monotone" dataKey="count" stroke="#3b82f6" fill="url(#alertGrad)" strokeWidth={2} name="Alerts" />
+            <Area type="monotone" dataKey="count" stroke="#60a5fa" fill="url(#alertGrad)" strokeWidth={2} name="Alerts" />
           </AreaChart>
         </ResponsiveContainer>
       );
     }
     return RechartsAreaInner;
   }),
-  { ssr: false, loading: () => <div className="h-[180px] bg-gray-800/30 animate-pulse rounded" /> },
+  { ssr: false, loading: () => <div className="h-[180px] bg-velvet-surface-raised/20 animate-pulse rounded-lg" /> },
 );
 
 const RechartsPie = dynamic(
@@ -66,14 +66,14 @@ const RechartsPie = dynamic(
                 <Cell key={i} fill={entry.color} />
               ))}
             </Pie>
-            <Tooltip formatter={(value, name) => [value, name]} contentStyle={{ background: '#111827', border: '1px solid #374151', borderRadius: '8px', fontSize: '12px' }} />
+            <Tooltip formatter={(value, name) => [value, name]} contentStyle={{ background: '#181820', border: '1px solid rgba(176, 171, 186, 0.28)', borderRadius: '12px', fontSize: '12px' }} />
           </PieChart>
         </ResponsiveContainer>
       );
     }
     return RechartsPieInner;
   }),
-  { ssr: false, loading: () => <div className="h-[140px] bg-gray-800/30 animate-pulse rounded" /> },
+  { ssr: false, loading: () => <div className="h-[140px] bg-velvet-surface-raised/20 animate-pulse rounded-lg" /> },
 );
 
 const RechartsBar = dynamic(
@@ -83,18 +83,18 @@ const RechartsBar = dynamic(
       return (
         <ResponsiveContainer width="100%" height={180}>
           <BarChart data={props.data} layout="vertical">
-            <CartesianGrid strokeDasharray="3 3" stroke="#1f2937" horizontal={false} />
-            <XAxis type="number" tick={{ fill: '#6b7280', fontSize: 10 }} tickLine={false} axisLine={false} />
-            <YAxis type="category" dataKey="tactic" tick={{ fill: '#9ca3af', fontSize: 10 }} tickLine={false} axisLine={false} width={100} />
+            <CartesianGrid strokeDasharray="3 3" stroke="rgba(176, 171, 186, 0.08)" horizontal={false} />
+            <XAxis type="number" tick={{ fill: 'var(--velvet-content-tertiary)', fontSize: 10 }} tickLine={false} axisLine={false} />
+            <YAxis type="category" dataKey="tactic" tick={{ fill: 'var(--velvet-content-secondary)', fontSize: 10 }} tickLine={false} axisLine={false} width={100} />
             <Tooltip content={<CustomTooltip />} />
-            <Bar dataKey="count" fill="#8b5cf6" radius={[0, 4, 4, 0]} name="Alerts" />
+            <Bar dataKey="count" fill="#34d399" radius={[0, 4, 4, 0]} name="Alerts" />
           </BarChart>
         </ResponsiveContainer>
       );
     }
     return RechartsBarInner;
   }),
-  { ssr: false, loading: () => <div className="h-[180px] bg-gray-800/30 animate-pulse rounded" /> },
+  { ssr: false, loading: () => <div className="h-[180px] bg-velvet-surface-raised/20 animate-pulse rounded-lg" /> },
 );
 
 class DashboardErrorBoundary extends Component<{ children: ReactNode }, { hasError: boolean }> {
@@ -175,30 +175,39 @@ interface MetricCardProps {
 }
 
 const COLOR_MAP = {
-  red: 'text-red-400',
-  orange: 'text-orange-400',
+  red: 'text-velvet-error',
+  orange: 'text-velvet-warning',
   yellow: 'text-yellow-400',
-  green: 'text-green-400',
-  blue: 'text-blue-400',
-  purple: 'text-purple-400',
-  gray: 'text-gray-400',
+  green: 'text-velvet-success',
+  blue: 'text-velvet-info',
+  purple: 'text-[#c084fc]',
+  gray: 'text-velvet-content-tertiary',
 };
 
 function MetricCard({ label, value, sub, color = 'blue', trend }: MetricCardProps) {
+  const glowClass = color === 'red' ? 'hover:shadow-glow-ruby-md hover:border-velvet-ruby-soft/40' :
+                    color === 'orange' ? 'hover:shadow-glow-ruby-sm hover:border-velvet-ruby-soft/20' :
+                    color === 'green' ? 'hover:shadow-glow-emerald-sm hover:border-velvet-emerald-mint/20' :
+                    'hover:shadow-glow-sapphire-sm hover:border-velvet-sapphire-soft/20';
+
   return (
-    <div className="bg-gray-900/60 border border-gray-800/60 rounded-xl p-5">
+    <div className={clsx(
+      "bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-5",
+      "hover:scale-[1.02] hover:border-velvet-border-strong/50 transition-all duration-300",
+      glowClass
+    )}>
       <div>
-        <p className="text-xs text-gray-500 font-medium uppercase tracking-wider mb-2">{label}</p>
-        <p className={clsx('text-3xl font-bold', COLOR_MAP[color])}>{value}</p>
-        {sub && <p className="text-xs text-gray-500 mt-1">{sub}</p>}
+        <p className="text-xs text-velvet-content-tertiary font-medium uppercase tracking-wider mb-2">{label}</p>
+        <p className={clsx('text-3xl font-bold tracking-tight', COLOR_MAP[color])}>{value}</p>
+        {sub && <p className="text-xs text-velvet-content-tertiary/80 mt-1">{sub}</p>}
       </div>
       {trend && (
         <div className={clsx(
-          'flex items-center gap-1 mt-3 text-xs',
-          trend.value >= 0 ? 'text-red-400' : 'text-green-400'
+          'flex items-center gap-1 mt-3 text-xs font-semibold',
+          trend.value >= 0 ? 'text-velvet-error' : 'text-velvet-success'
         )}>
-          <span>{trend.value >= 0 ? '+' : '-'}{Math.abs(trend.value)}%</span>
-          <span className="text-gray-600">{trend.label}</span>
+          <span>{trend.value >= 0 ? '▲ +' : '▼ -'}{Math.abs(trend.value)}%</span>
+          <span className="text-velvet-content-tertiary/60 font-normal">{trend.label}</span>
         </div>
       )}
     </div>
@@ -210,10 +219,10 @@ function MetricCard({ label, value, sub, color = 'blue', trend }: MetricCardProp
 function CustomTooltip({ active, payload, label }: any) {
   if (!active || !payload?.length) return null;
   return (
-    <div className="bg-gray-900 border border-gray-700 rounded-lg px-3 py-2 text-xs">
-      <p className="text-gray-400 mb-1">{label}</p>
+    <div className="bg-velvet-surface-overlay border border-velvet-border-strong/80 rounded-xl px-3 py-2 text-xs shadow-[0_4px_12px_rgba(0,0,0,0.5)] backdrop-blur-md">
+      <p className="text-velvet-content-tertiary mb-1">{label}</p>
       {payload.map((p: any, i: number) => (
-        <p key={i} style={{ color: p.color }} className="font-medium">
+        <p key={i} style={{ color: p.color }} className="font-semibold">
           {p.name}: {p.value}
         </p>
       ))}
@@ -428,11 +437,11 @@ export function DashboardView() {
   }));
 
   const SEVERITY_CHART_DATA = [
-    { name: 'Critical', value: metrics.alerts.critical, color: '#ef4444' },
-    { name: 'High', value: metrics.alerts.high, color: '#f97316' },
-    { name: 'Medium', value: metrics.alerts.medium, color: '#eab308' },
-    { name: 'Low', value: metrics.alerts.low, color: '#3b82f6' },
-    { name: 'Info', value: metrics.alerts.info ?? 0, color: '#64748b' },
+    { name: 'Critical', value: metrics.alerts.critical, color: '#fb7185' },
+    { name: 'High', value: metrics.alerts.high, color: '#be123c' },
+    { name: 'Medium', value: metrics.alerts.medium, color: '#fbbf24' },
+    { name: 'Low', value: metrics.alerts.low, color: '#60a5fa' },
+    { name: 'Info', value: metrics.alerts.info ?? 0, color: '#8e879e' },
   ];
 
   // WS-F3: drag-and-drop widget reordering
@@ -460,8 +469,8 @@ export function DashboardView() {
         {/* Section header */}
         <div className="flex items-center justify-between mb-4">
           <div>
-            <h2 className="text-xl font-semibold text-gray-100">Security Operations Center</h2>
-            <p className="text-sm text-gray-500 mt-0.5">
+            <h2 className="text-xl font-bold text-velvet-content-primary">Security Operations Center</h2>
+            <p className="text-sm text-velvet-content-tertiary mt-0.5">
               Entity-risk alerting, confidence-scored triage, and{' '}
               {metrics.sources.filter((s) => s.status === 'active').length} connected sources
             </p>
@@ -507,24 +516,24 @@ export function DashboardView() {
 
     'charts-row': (
       <div className="grid grid-cols-3 gap-4">
-        <div className="col-span-2 bg-gray-900/60 border border-gray-800/60 rounded-xl p-5">
+        <div className="col-span-2 bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.4)] hover:border-velvet-border-strong/40 transition-all duration-300">
           <div className="flex items-center justify-between mb-4">
-            <h3 className="text-sm font-medium text-gray-300">Alert Volume (24h)</h3>
-            <span className="text-xs text-gray-500">Last 24 hours</span>
+            <h3 className="text-sm font-semibold text-velvet-content-secondary">Alert Volume (24h)</h3>
+            <span className="text-xs text-velvet-content-tertiary">Last 24 hours</span>
           </div>
           <RechartsArea data={trendData} />
         </div>
-        <div className="bg-gray-900/60 border border-gray-800/60 rounded-xl p-5">
-          <h3 className="text-sm font-medium text-gray-300 mb-4">Severity Breakdown</h3>
+        <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.4)] hover:border-velvet-border-strong/40 transition-all duration-300">
+          <h3 className="text-sm font-semibold text-velvet-content-secondary mb-4">Severity Breakdown</h3>
           <RechartsPie data={SEVERITY_CHART_DATA} />
           <div className="space-y-1.5 mt-2">
             {SEVERITY_CHART_DATA.map((d) => (
               <div key={d.name} className="flex items-center justify-between text-xs">
                 <div className="flex items-center gap-1.5">
-                  <span className="w-2 h-2 rounded-full" style={{ background: d.color }} />
-                  <span className="text-gray-400">{d.name}</span>
+                  <span className="w-2.5 h-2.5 rounded-full" style={{ background: d.color }} />
+                  <span className="text-velvet-content-secondary">{d.name}</span>
                 </div>
-                <span className="text-gray-300 font-medium">{d.value}</span>
+                <span className="text-velvet-content-primary font-semibold">{d.value}</span>
               </div>
             ))}
           </div>
@@ -534,12 +543,12 @@ export function DashboardView() {
 
     'bottom-row': (
       <div className="grid grid-cols-3 gap-4">
-        <div className="bg-gray-900/60 border border-gray-800/60 rounded-xl p-5">
-          <h3 className="text-sm font-medium text-gray-300 mb-4">Top MITRE ATT&CK Tactics</h3>
+        <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.4)] hover:border-velvet-border-strong/40 transition-all duration-300">
+          <h3 className="text-sm font-semibold text-velvet-content-secondary mb-4">Top MITRE ATT&CK Tactics</h3>
           <RechartsBar data={metrics.topMitre} />
         </div>
-        <div className="bg-gray-900/60 border border-gray-800/60 rounded-xl p-5">
-          <h3 className="text-sm font-medium text-gray-300 mb-4">Connected Sources</h3>
+        <div className="bg-velvet-surface-raised/40 border border-velvet-border backdrop-blur-md rounded-2xl p-5 shadow-[0_8px_30px_rgb(0,0,0,0.4)] hover:border-velvet-border-strong/40 transition-all duration-300">
+          <h3 className="text-sm font-semibold text-velvet-content-secondary mb-4">Connected Sources</h3>
           <div className="space-y-3">
             {metrics.sources.map((src) => {
               const maxCount = Math.max(...metrics.sources.map(s => s.count));
@@ -549,15 +558,15 @@ export function DashboardView() {
                   <div className="flex items-center justify-between mb-1">
                     <div className="flex items-center gap-2">
                       <span className={clsx(
-                        'w-1.5 h-1.5 rounded-full',
-                        src.status === 'active' ? 'bg-green-500' : 'bg-gray-500'
+                        'w-2 h-2 rounded-full',
+                        src.status === 'active' ? 'bg-velvet-success animate-pulse' : 'bg-velvet-content-tertiary'
                       )} />
-                      <span className="text-xs text-gray-300">{src.name}</span>
+                      <span className="text-xs text-velvet-content-secondary">{src.name}</span>
                     </div>
-                    <span className="text-xs text-gray-500">{src.count}</span>
+                    <span className="text-xs text-velvet-content-tertiary font-mono">{src.count}</span>
                   </div>
-                  <div className="h-1 bg-gray-800 rounded-full">
-                    <div className="h-1 bg-blue-500/60 rounded-full" style={{ width: `${pct}%` }} />
+                  <div className="h-1.5 bg-velvet-surface-sunken rounded-full overflow-hidden">
+                    <div className="h-full bg-gradient-to-r from-velvet-sapphire-soft to-velvet-sapphire-softer rounded-full" style={{ width: `${pct}%` }} />
                   </div>
                 </div>
               );
@@ -585,14 +594,14 @@ export function DashboardView() {
 
   return (
     <DashboardErrorBoundary>
-      <div className="space-y-5">
+      <div className="space-y-5 velvet-root">
         {metricsErrorMessage && (
-          <div className="rounded-xl border border-red-900/60 bg-red-950/40 px-4 py-3 text-sm text-red-200">
-            <p className="font-semibold">Dashboard metrics unavailable</p>
-            <p className="mt-1 text-xs text-red-300/80">
+          <div className="rounded-2xl border border-red-950/60 bg-red-950/40 px-4 py-3 text-sm text-velvet-ruby-soft">
+            <p className="font-bold">Dashboard metrics unavailable</p>
+            <p className="mt-1 text-xs text-velvet-ruby-soft/80">
               {metricsErrorMessage}
             </p>
-            <p className="mt-1 text-xs text-red-300/60">
+            <p className="mt-1 text-xs text-velvet-ruby-soft/60">
               Showing baseline mock data while SWR retries every 4s. Refresh the
               page if it persists.
             </p>

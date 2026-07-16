@@ -38,14 +38,14 @@ export function DashboardWelcome() {
       role="region"
       aria-label="Welcome to CNI Resilience Platform"
       data-testid="dashboard-welcome"
-      className="rounded-xl border border-brand-400/30 bg-gradient-to-br from-brand-500/10 to-brand-700/5 p-5"
+      className="rounded-2xl border border-velvet-border-strong/40 bg-gradient-to-br from-velvet-sapphire/20 via-velvet-surface-base/80 to-velvet-ruby/15 p-6 shadow-glow-sapphire-sm backdrop-blur-md velvet-root"
     >
       <div className="flex items-start justify-between gap-4">
         <div>
-          <p className="text-xs font-semibold uppercase tracking-wider text-brand-300">
+          <p className="text-xs font-bold uppercase tracking-wider text-velvet-sapphire-soft">
             CNI Cyber Resilience Console (India Sector)
           </p>
-          <h2 className="mt-1 text-lg font-semibold text-fg-primary">
+          <h2 className="mt-1.5 text-lg font-bold text-velvet-content-primary">
             Defending critical national institutions against low-and-slow APT campaigns and ransomware threats.
           </h2>
         </div>
@@ -53,7 +53,7 @@ export function DashboardWelcome() {
           type="button"
           onClick={dismiss}
           aria-label="Dismiss welcome message"
-          className="rounded-md p-1.5 text-fg-muted transition hover:bg-surface-hover hover:text-fg-primary"
+          className="rounded-lg p-1.5 text-velvet-content-tertiary transition hover:bg-velvet-surface-overlay hover:text-velvet-content-primary"
         >
           <svg viewBox="0 0 20 20" className="h-4 w-4" fill="currentColor" aria-hidden="true">
             <path d="M6.28 5.22a.75.75 0 011.06 0L10 7.88l2.66-2.66a.75.75 0 111.06 1.06L11.06 8.94l2.66 2.66a.75.75 0 11-1.06 1.06L10 10l-2.66 2.66a.75.75 0 11-1.06-1.06l2.66-2.66-2.66-2.66a.75.75 0 010-1.06z" />
@@ -97,15 +97,15 @@ function Tip({
   cta: { label: string; href: string };
 }) {
   return (
-    <li className="rounded-lg border border-surface-border bg-surface-card/60 p-4">
-      <div className="flex items-center gap-2">
-        <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-brand-500/20 text-xs font-bold text-brand-200">
+    <li className="rounded-xl border border-velvet-border bg-velvet-surface-raised/40 p-5 shadow-sm hover:scale-[1.01] hover:border-velvet-border-strong/60 transition-all duration-300">
+      <div className="flex items-center gap-2.5">
+        <span className="inline-flex h-6 w-6 items-center justify-center rounded-full bg-velvet-sapphire/40 text-xs font-bold text-velvet-sapphire-soft">
           {step}
         </span>
-        <h3 className="text-sm font-semibold text-fg-primary">{title}</h3>
+        <h3 className="text-sm font-bold text-velvet-content-primary">{title}</h3>
       </div>
-      <p className="mt-2 text-xs leading-relaxed text-fg-muted">{body}</p>
-      <Link href={cta.href} className="mt-3 inline-block text-xs font-semibold text-brand-300 hover:text-brand-200">
+      <p className="mt-2.5 text-xs leading-relaxed text-velvet-content-secondary">{body}</p>
+      <Link href={cta.href} className="mt-3.5 inline-block text-xs font-bold text-velvet-sapphire-soft hover:text-velvet-sapphire-softer hover:underline transition">
         {cta.label}
       </Link>
     </li>
