@@ -24,7 +24,7 @@ import Link from 'next/link';
  *   - BYOC blueprint      → `infra/terraform/byoc/` (consumes your VPC,
  *                            KMS, IAM — used for OCI / DigitalOcean /
  *                            Hetzner / sovereign clouds).
- *   - BYO LLM endpoint    → `AISOC_LLM_*` env vars + tenant LLM credential
+ *   - BYO LLM endpoint    → `SeCuR_LLM_*` env vars + tenant LLM credential
  *                            vault.
  *
  * The cloud × region grid is split into "First-class" (AWS / Azure / GCP —
@@ -39,12 +39,12 @@ import Link from 'next/link';
  */
 
 export const metadata: Metadata = {
-  title: 'Sovereign + air-gap deployment — AiSOC',
+  title: 'Sovereign + air-gap deployment — SeCuR',
   description:
-    'AiSOC runs anywhere: air-gapped, on-prem, hybrid, public cloud, or managed SaaS — with cloud LLM APIs, a local Ollama sidecar, or a bring-your-own LLM endpoint. EU, US, India, or custom data residency.',
+    'SeCuR runs anywhere: air-gapped, on-prem, hybrid, public cloud, or managed SaaS — with cloud LLM APIs, a local Ollama sidecar, or a bring-your-own LLM endpoint. EU, US, India, or custom data residency.',
   alternates: { canonical: '/sovereign' },
   openGraph: {
-    title: 'AiSOC runs where you do — sovereign by default',
+    title: 'SeCuR runs where you do — sovereign by default',
     description:
       'Air-gapped, on-prem, hybrid, public cloud, managed SaaS · cloud LLM, local Ollama, or BYO endpoint · EU / US / India / custom residency.',
     type: 'article',
@@ -58,7 +58,7 @@ type DeploymentMode = {
   // Controls the deployment maps to. These are the audit frameworks the
   // platform's surfaced controls (RBAC, tenant isolation, audit logs,
   // immutable ledger, encrypted vault, evidence dashboards) align to —
-  // NOT a statement that AiSOC itself holds an audit report. See the
+  // NOT a statement that SeCuR itself holds an audit report. See the
   // disclaimer below the matrix.
   controlsAligned: string;
   artefact: string;
@@ -80,7 +80,7 @@ const DEPLOYMENT_MODES: DeploymentMode[] = [
     llm: 'Local Ollama or BYO endpoint',
     residency: 'Operator-defined',
     controlsAligned: 'SOC 2 · ISO 27001 · GDPR · DPDP',
-    artefact: 'Helm chart (infra/helm/aisoc)',
+    artefact: 'Helm chart (infra/helm/SeCuR)',
     artefactHref:
       'https://github.com/beenuar/AiSOC/blob/main/infra/helm/aisoc/Chart.yaml',
   },
@@ -127,15 +127,15 @@ const DEPLOYMENT_MODES: DeploymentMode[] = [
     llm: 'Cloud APIs (default) · BYO',
     residency: 'EU · US · India',
     controlsAligned: 'SOC 2 (in progress) · GDPR (target)',
-    artefact: 'tryaisoc.com',
-    artefactHref: 'mailto:hello@tryaisoc.com?subject=AiSOC%20managed%20waitlist',
+    artefact: 'trysecur.com',
+    artefactHref: 'mailto:hello@trysecur.com?subject=SeCuR%20managed%20waitlist',
   },
 ];
 
 const PILLARS = [
   {
     label: 'Air-gap by config flag',
-    body: 'Set AISOC_AIRGAPPED=true and the platform refuses to make outbound calls — no LLM provider, no threat-intel feed, no telemetry. The Ollama overlay ships a pinned local model so the demo seed runs end-to-end with zero external calls.',
+    body: 'Set SeCuR_AIRGAPPED=true and the platform refuses to make outbound calls — no LLM provider, no threat-intel feed, no telemetry. The Ollama overlay ships a pinned local model so the demo seed runs end-to-end with zero external calls.',
     cite: 'infra/compose/docker-compose.airgap.yml',
   },
   {
@@ -146,7 +146,7 @@ const PILLARS = [
   {
     label: 'Helm + Terraform first-class',
     body: 'A single Helm release deploys every service into your cluster; Terraform configs cover AWS EKS (root stack + modules/eks), Azure Container Apps (terraform/azure/), GCP Cloud Run (terraform/gcp/), and a generic BYOC blueprint (terraform/byoc/) for every other cloud. Bring your own VPC, KMS, and IAM — the modules consume them rather than reinventing them.',
-    cite: 'infra/helm/aisoc · infra/terraform/{azure,gcp,byoc} · root main.tf for AWS',
+    cite: 'infra/helm/SeCuR · infra/terraform/{azure,gcp,byoc} · root main.tf for AWS',
   },
   {
     label: 'Data residency by VPC',
@@ -180,9 +180,9 @@ const REGIONS = ['US', 'EU', 'India', 'Singapore', 'Custom'];
 
 // Frameworks the platform's controls (RBAC, tenant isolation, audit logs,
 // immutable ledger, encrypted vault, evidence dashboards) map to. These are
-// NOT statements that AiSOC itself holds a third-party audit report — see
+// NOT statements that SeCuR itself holds a third-party audit report — see
 // the disclaimer rendered under the matrix. The Managed SaaS row carries
-// the live audit status, which is the only place we hold AiSOC itself
+// the live audit status, which is the only place we hold SeCuR itself
 // against a framework.
 const COMPLIANCE_BADGES = [
   { label: 'Aligned to SOC 2', tone: 'border-emerald-500/30 text-emerald-200' },
@@ -215,7 +215,7 @@ export default function SovereignPage() {
             </span>
           </div>
           <h1 className="text-4xl font-bold tracking-tight text-white md:text-5xl">
-            AiSOC runs where you do.
+            SeCuR runs where you do.
             <br />
             <span className="text-brand-300">Sovereign by default.</span>
           </h1>
@@ -228,7 +228,7 @@ export default function SovereignPage() {
           </p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a
-              href="mailto:hello@tryaisoc.com?subject=AiSOC%20sovereign%20deployment"
+              href="mailto:hello@trysecur.com?subject=SeCuR%20sovereign%20deployment"
               className="inline-flex items-center gap-2 rounded-md bg-brand-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-400"
             >
               Talk to us about sovereign deployment
@@ -370,10 +370,10 @@ export default function SovereignPage() {
             technical controls (RBAC, multi-tenant RLS, immutable audit
             ledger, encrypted credential vault, evidence dashboards) that
             help <span className="italic">you</span> meet your audit
-            obligations under each framework. AiSOC the platform is{' '}
+            obligations under each framework. SeCuR the platform is{' '}
             <span className="italic">not</span> itself a SOC 2 / ISO 27001
             / GDPR / DPDP certified entity — the Managed SaaS row carries
-            the live audit-track status. If you need AiSOC-the-product to
+            the live audit-track status. If you need SeCuR-the-product to
             be in scope of your auditor’s testing, talk to us about the
             sovereign deployment.
           </p>
@@ -513,12 +513,12 @@ export default function SovereignPage() {
               label="Air-gap overlay"
               path="infra/compose/docker-compose.airgap.yml"
               href="https://github.com/beenuar/AiSOC/blob/main/infra/compose/docker-compose.airgap.yml"
-              body="Compose overlay that adds an Ollama sidecar with a pinned model and flips AISOC_AIRGAPPED=true on every service that calls an LLM."
+              body="Compose overlay that adds an Ollama sidecar with a pinned model and flips SeCuR_AIRGAPPED=true on every service that calls an LLM."
             />
             <RepoArtefact
               label="Helm chart"
               path="infra/helm/aisoc/"
-              href="https://github.com/beenuar/AiSOC/tree/main/infra/helm/aisoc"
+              href="https://github.com/beenuar/AiSOC/tree/main/infra/helm/SeCuR"
               body="Single Helm release for every backend service, the web console, and the realtime gateway. Production-shaped values for resource limits, secrets, and ingress."
             />
             <RepoArtefact
@@ -563,10 +563,10 @@ export default function SovereignPage() {
           </p>
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <a
-              href="mailto:hello@tryaisoc.com?subject=AiSOC%20sovereign%20deployment"
+              href="mailto:hello@trysecur.com?subject=SeCuR%20sovereign%20deployment"
               className="inline-flex items-center gap-2 rounded-md bg-brand-500 px-4 py-2 text-sm font-semibold text-white transition hover:bg-brand-400"
             >
-              Email hello@tryaisoc.com
+              Email hello@trysecur.com
             </a>
             <Link
               href="/customers"

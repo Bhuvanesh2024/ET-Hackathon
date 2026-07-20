@@ -1,5 +1,5 @@
 /**
- * AiSOC API Client
+ * SeCuR API Client
  *
  * Typed HTTP client that talks to the Core API service and a few sibling
  * microservices (agents, fusion, threatintel, enrichment).
@@ -14,7 +14,7 @@
  *     `/api/v1/*`, `/api/v1/contextual/*`, `/ws/*` and `/sse` paths to the
  *     right downstream service. This makes the bundle host-agnostic — the
  *     same image works on `localhost:3000`, behind nginx, or behind a
- *     Cloudflare Tunnel pointed at `tryaisoc.com`.
+ *     Cloudflare Tunnel pointed at `trysecur.com`.
  *   - `NEXT_PUBLIC_*_URL` env vars are still honoured if you want to bypass
  *     the proxy (e.g. point the bundle at a different API origin during
  *     local debugging).
@@ -26,7 +26,7 @@
  * we fall back to `''` (same-origin) so Next.js rewrites can proxy the request.
  *
  * This prevents a misconfigured NEXT_PUBLIC_*_URL (e.g. pointing directly at
- * api.tryaisoc.com) from bypassing the proxy and triggering CORS blocks.
+ * api.trysecur.com) from bypassing the proxy and triggering CORS blocks.
  */
 function safeBase(url: string): string {
   if (!url) return '';
@@ -106,7 +106,7 @@ export const DEFAULT_TENANT_ID = TENANT_ID;
 // `NEXT_PUBLIC_TENANT_ID` remains the floor so demo and SSR contexts keep
 // working when no user is logged in.
 
-export const ACTIVE_TENANT_KEY = 'aisoc.activeTenantId';
+export const ACTIVE_TENANT_KEY = 'SeCuR.activeTenantId';
 
 export function getActiveTenantId(): string {
   if (typeof window === 'undefined') return TENANT_ID;
@@ -186,7 +186,7 @@ async function request<T>(path: string, options: FetchOptions = {}): Promise<T> 
         (headers as Record<string, string>).Authorization ??
         (headers as Record<string, string>).authorization;
       if (!existing) {
-        const token = window.localStorage.getItem('aisoc.responder.accessToken');
+        const token = window.localStorage.getItem('SeCuR.responder.accessToken');
         if (token) {
           (headers as Record<string, string>).Authorization = `Bearer ${token}`;
         }
@@ -228,9 +228,9 @@ async function request<T>(path: string, options: FetchOptions = {}): Promise<T> 
 
 // ─── Auth ────────────────────────────────────────────────────────────────────
 
-export const AUTH_TOKEN_KEY = 'aisoc.responder.accessToken';
-export const AUTH_REFRESH_KEY = 'aisoc.responder.refreshToken';
-export const AUTH_USER_KEY = 'aisoc.responder.user';
+export const AUTH_TOKEN_KEY = 'SeCuR.responder.accessToken';
+export const AUTH_REFRESH_KEY = 'SeCuR.responder.refreshToken';
+export const AUTH_USER_KEY = 'SeCuR.responder.user';
 
 export interface AuthUser {
   id: string;
@@ -273,7 +273,7 @@ export const authApi = {
    * The backend returns access + refresh tokens only, so we follow up with
    * ``GET /api/v1/auth/me`` to fetch the user record. On success, persist
    * everything under the same localStorage keys the responder PWA uses
-   * (``aisoc.responder.accessToken`` etc.) so the existing ``request()``
+   * (``SeCuR.responder.accessToken`` etc.) so the existing ``request()``
    * helper attaches the JWT automatically and a single login covers desktop
    * + mobile.
    */
@@ -947,7 +947,7 @@ export const queueApi = {
 
 // ─── Risk-Based Alerting (entity rollup) ─────────────────────────────────────
 //
-// Wave 1 of the AiSOC v6 capability roadmap: alerts contribute time-decayed
+// Wave 1 of the SeCuR v6 capability roadmap: alerts contribute time-decayed
 // risk *points* onto the entities they touch (user / host / src_ip / domain).
 // Once an entity crosses ``rba_promotion_threshold`` it becomes the primary
 // unit of triage in the UI — so the analyst opens "the user fox.beach" with
@@ -1548,7 +1548,7 @@ export const casesApi = {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `aisoc-report-${runId}.pdf`;
+    a.download = `SeCuR-report-${runId}.pdf`;
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -4465,7 +4465,7 @@ export const autonomyPolicyApi = {
 //
 // When an analyst corrects an AI verdict, the API:
 //   1. updates the alert's ``disposition``
-//   2. writes the lesson into ``aisoc_institutional_memory`` (so future
+//   2. writes the lesson into ``SeCuR_institutional_memory`` (so future
 //      investigations of similar alerts pull this up)
 //   3. surfaces *retroactive candidates* — past alerts in the same tenant
 //      sharing the same coarse signature that would now flip disposition.
@@ -4568,9 +4568,9 @@ export const feedbackApi = {
 // in the Settings → "Deployment & AI" panel cannot drift from runtime behaviour.
 
 export interface AirgapStatus {
-  /** True when AISOC_AIRGAPPED is set; the egress gate is enforcing. */
+  /** True when SeCuR_AIRGAPPED is set; the egress gate is enforcing. */
   enabled: boolean;
-  /** Operator-supplied AISOC_AIRGAP_ALLOWLIST entries. */
+  /** Operator-supplied SeCuR_AIRGAP_ALLOWLIST entries. */
   allowlist: string[];
   /** Always-allowed private/internal suffixes (.local, .internal, ...). */
   implicit_private_suffixes: string[];
@@ -4593,7 +4593,7 @@ export type LlmEffectivePath = 'live' | 'fallback';
 export interface LlmStatus {
   /** Stable provider id classified from the configured base URL. */
   provider: LlmProvider;
-  /** LLM_MODEL / OPENAI_MODEL / AISOC_LLM_MODEL — empty string when unset. */
+  /** LLM_MODEL / OPENAI_MODEL / SeCuR_LLM_MODEL — empty string when unset. */
   model: string;
   /** Configured base URL (LLM_BASE_URL or OPENAI_BASE_URL). Empty when unset. */
   base_url: string;
@@ -4865,7 +4865,7 @@ export interface CostHeadline {
   total_cost_usd: number;
   /** Sum of prompt + completion tokens. */
   total_tokens: number;
-  /** Total LLM API call count (one row in aisoc_run_costs ≈ one call). */
+  /** Total LLM API call count (one row in SeCuR_run_costs ≈ one call). */
   total_calls: number;
   /** Distinct investigation_runs that produced cost in the window. */
   total_runs: number;
@@ -5032,7 +5032,7 @@ export const auditApi = {
     }
     const filename = parseFilenameFromContentDisposition(
       response.headers.get('Content-Disposition'),
-      `aisoc-audit-${timestampSlug()}.csv`,
+      `SeCuR-audit-${timestampSlug()}.csv`,
     );
     const body = await response.text();
     return { body, filename };
@@ -5060,7 +5060,7 @@ export const auditApi = {
     }
     const filename = parseFilenameFromContentDisposition(
       response.headers.get('Content-Disposition'),
-      `aisoc-audit-${timestampSlug()}.html`,
+      `SeCuR-audit-${timestampSlug()}.html`,
     );
     const html = await response.text();
     return { html, filename };

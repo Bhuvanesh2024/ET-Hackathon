@@ -105,7 +105,7 @@ export function Hero() {
             className="mx-auto mt-6 max-w-2xl text-base leading-relaxed text-velvet-content-secondary sm:text-lg sm:leading-[1.6] motion-safe:animate-fade-in-up"
             style={{ animationDelay: '420ms' }}
           >
-            AiSOC is the open agentic Security Operations Center. Four named
+            SeCuR is the open agentic Security Operations Center. Four named
             agents investigate every incident end-to-end, and every prompt,
             tool call, and rationale lands in a replayable ledger.
             Self-host in five minutes, take it air-gapped on a flag, or join
@@ -117,7 +117,7 @@ export function Hero() {
             style={{ animationDelay: '540ms' }}
           >
             <Link
-              href="https://tryaisoc.com/dashboard"
+              href="https://trysecur.com/dashboard"
               className="group inline-flex h-11 w-full items-center justify-center gap-2 rounded-md bg-velvet-emerald-cta px-6 text-sm font-semibold text-velvet-content-primary shadow-[0_1px_0_rgba(255,255,255,0.18)_inset] transition-[filter,box-shadow,transform] duration-200 ease-landing-out-quart hover:brightness-110 motion-safe:hover:shadow-glow-emerald-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-velvet-emerald-mint focus-visible:ring-offset-2 focus-visible:ring-offset-velvet-surface-base sm:w-auto"
             >
               Open the live dashboard

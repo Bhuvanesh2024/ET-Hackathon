@@ -206,12 +206,12 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
             onChange={(e) => setSearch(e.target.value)}
             placeholder="Search playbooks by name, tag, description…"
             aria-label="Search playbooks"
-            className="flex-1 rounded-lg border border-gray-700 bg-gray-900 px-3 py-2 text-sm text-gray-100 placeholder-gray-500 focus:border-blue-500 focus:outline-none"
+            className="flex-1 rounded-lg border border-surface-border bg-surface-raised/80 px-3 py-2 text-sm text-fg-primary placeholder-fg-subtle/50 focus:border-brand-500 focus:outline-none"
           />
         </div>
 
         <div
-          className="flex gap-1 rounded-lg border border-gray-700 bg-gray-900 p-1"
+          className="flex gap-1 rounded-lg border border-surface-border bg-surface-subtle/60 p-1"
           role="tablist"
           aria-label="Playbook source"
         >
@@ -239,7 +239,7 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
         {hasActiveFilters && (
           <button
             onClick={clearAllFilters}
-            className="text-xs text-gray-500 hover:text-red-400 transition-colors px-2 py-1 rounded border border-gray-800 hover:border-red-900"
+            className="text-xs text-fg-muted hover:text-red-500 transition-colors px-2 py-1 rounded border border-surface-border hover:border-red-500/50"
           >
             Clear filters
           </button>
@@ -249,7 +249,7 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
       {/* Category facet (only when a category is meaningful) */}
       {showCategoryRow && (
         <div className="flex flex-wrap items-center gap-2" aria-label="Filter by category">
-          <span className="text-xs text-gray-600 w-16 shrink-0">Category</span>
+          <span className="text-xs text-fg-subtle w-16 shrink-0 font-medium">Category</span>
           <CategoryPill
             label="All"
             active={category === 'all'}
@@ -273,7 +273,7 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
 
       {/* MITRE Tactic filter */}
       <div className="flex flex-wrap items-center gap-2" aria-label="Filter by MITRE tactic">
-        <span className="text-xs text-gray-600 w-16 shrink-0">MITRE</span>
+        <span className="text-xs text-fg-subtle w-16 shrink-0 font-medium">MITRE</span>
         <FacetPill
           label="All"
           active={mitreTactic === 'all'}
@@ -288,7 +288,7 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
               label={`${tactic} (${n})`}
               active={mitreTactic === tactic}
               onClick={() => setMitreTactic(tactic)}
-              activeClass="bg-red-900/40 text-red-300 border-red-800"
+              activeClass="bg-brand-500/10 text-brand-600 dark:text-brand-300 border-brand-500/30"
             />
           );
         })}
@@ -296,7 +296,7 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
 
       {/* Severity filter */}
       <div className="flex flex-wrap items-center gap-2" aria-label="Filter by severity">
-        <span className="text-xs text-gray-600 w-16 shrink-0">Severity</span>
+        <span className="text-xs text-fg-subtle w-16 shrink-0 font-medium">Severity</span>
         <FacetPill
           label="All"
           active={severity === 'all'}
@@ -306,11 +306,11 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
           const n = severityCounts[sev];
           if (n === 0) return null;
           const COLOR_MAP: Record<SeverityLevel, string> = {
-            info:     'bg-blue-900/40 text-blue-300 border-blue-800',
-            low:      'bg-gray-800/60 text-gray-300 border-gray-600',
-            medium:   'bg-yellow-900/40 text-yellow-300 border-yellow-800',
-            high:     'bg-orange-900/40 text-orange-300 border-orange-800',
-            critical: 'bg-red-900/60 text-red-200 border-red-700',
+            info:     'bg-indigo-500/10 text-indigo-600 dark:text-indigo-300 border-indigo-500/20',
+            low:      'bg-surface-subtle/50 text-fg-secondary border-surface-border',
+            medium:   'bg-yellow-500/10 text-yellow-600 dark:text-yellow-300 border-yellow-500/20',
+            high:     'bg-brand-500/10 text-brand-600 dark:text-brand-300 border-brand-500/20',
+            critical: 'bg-red-500/15 text-red-600 dark:text-red-200 border-red-500/30',
           };
           return (
             <FacetPill
@@ -326,7 +326,7 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
 
       {/* Integration filter */}
       <div className="flex flex-wrap items-center gap-2" aria-label="Filter by integration">
-        <span className="text-xs text-gray-600 w-16 shrink-0">Uses</span>
+        <span className="text-xs text-fg-subtle w-16 shrink-0 font-medium">Uses</span>
         <FacetPill
           label="All"
           active={integration === 'all'}
@@ -341,7 +341,7 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
               label={`${intType} (${n})`}
               active={integration === intType}
               onClick={() => setIntegration(intType)}
-              activeClass="bg-teal-900/40 text-teal-300 border-teal-800"
+              activeClass="bg-teal-500/10 text-teal-600 dark:text-teal-300 border-teal-500/20"
             />
           );
         })}
@@ -350,7 +350,7 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
       {forkError && (
         <div
           role="alert"
-          className="rounded-md border border-red-500/30 bg-red-500/5 px-4 py-2 text-xs text-red-200"
+          className="rounded-md border border-red-500/30 bg-red-500/5 px-4 py-2 text-xs text-red-600 dark:text-red-200"
         >
           {forkError}
         </div>
@@ -359,8 +359,8 @@ export function PlaybooksGallery({ playbooks, initialFilters }: PlaybooksGallery
       {/* Empty state */}
       {filtered.length === 0 && (
         <div className="flex flex-col items-center justify-center py-20 text-center">
-          <div className="text-lg font-medium text-gray-400 mb-2">No matching playbooks</div>
-          <div className="text-sm text-gray-600 mb-6">
+          <div className="text-lg font-medium text-fg-secondary mb-2">No matching playbooks</div>
+          <div className="text-sm text-fg-muted mb-6">
             Try clearing your filters, or create a new playbook from scratch.
           </div>
           <Link
@@ -416,8 +416,8 @@ function FacetPill({
       className={clsx(
         'rounded-full px-3 py-0.5 text-xs font-medium border transition-colors',
         active
-          ? activeClass ?? 'bg-blue-900/40 text-blue-200 border-blue-700'
-          : 'border-gray-800 text-gray-500 hover:text-gray-300 hover:border-gray-700',
+          ? activeClass ?? 'bg-blue-500/10 text-blue-600 dark:text-blue-200 border-blue-500/30'
+          : 'border-surface-border text-fg-muted hover:text-fg-primary hover:border-surface-border',
       )}
     >
       {label}
@@ -451,7 +451,7 @@ function SourcePill({
           ? tone === 'pack'
             ? 'bg-purple-700 text-white'
             : 'bg-blue-600 text-white'
-          : 'text-gray-400 hover:text-gray-200',
+          : 'text-fg-muted hover:text-fg-primary',
       )}
     >
       {label} ({count})
@@ -470,13 +470,13 @@ function CategoryPill({
   onClick: () => void;
   tone?: PackCategory;
 }) {
-  const activeClasses = tone ? categoryBadgeClass(tone) : 'bg-blue-900/40 text-blue-200 border-blue-700';
+  const activeClasses = tone ? categoryBadgeClass(tone) : 'bg-blue-500/10 text-blue-600 dark:text-blue-200 border-blue-500/30';
   return (
     <button
       onClick={onClick}
       className={clsx(
         'rounded-full px-3 py-1 text-xs font-medium border transition-colors',
-        active ? activeClasses : 'border-gray-800 text-gray-500 hover:text-gray-300 hover:border-gray-700',
+        active ? activeClasses : 'border-surface-border text-fg-muted hover:text-fg-primary hover:border-surface-border',
       )}
     >
       {label}
@@ -505,18 +505,18 @@ function PlaybookRow({
   const integrations = integrationsOf(playbook);
 
   const SEVERITY_MINI: Record<SeverityLevel, string> = {
-    info:     'bg-blue-900/40 text-blue-400 border-blue-800',
-    low:      'bg-gray-800/60 text-gray-400 border-gray-700',
-    medium:   'bg-yellow-900/40 text-yellow-400 border-yellow-800',
-    high:     'bg-orange-900/40 text-orange-400 border-orange-800',
-    critical: 'bg-red-900/50 text-red-300 border-red-800',
+    info:     'bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 border-indigo-500/20',
+    low:      'bg-surface-subtle/50 text-fg-secondary border-surface-border',
+    medium:   'bg-yellow-500/10 text-yellow-600 dark:text-yellow-400 border-yellow-500/20',
+    high:     'bg-brand-500/10 text-brand-600 dark:text-brand-400 border-brand-500/20',
+    critical: 'bg-red-500/15 text-red-600 dark:text-red-300 border-red-500/30',
   };
 
   return (
     <div
       className={clsx(
-        'bg-gray-900/60 border rounded-xl px-5 py-4 flex items-center gap-4 transition-colors',
-        playbook.enabled ? 'border-gray-800 hover:border-gray-700' : 'border-gray-800/40 opacity-70',
+        'bg-surface-card border rounded-xl px-5 py-4 flex items-center gap-4 transition-colors',
+        playbook.enabled ? 'border-surface-border hover:border-brand-500/30' : 'border-surface-border/40 opacity-70',
       )}
     >
       <EnabledToggle playbook={playbook} />
@@ -540,7 +540,7 @@ function PlaybookRow({
           )}
           <Link
             href={`/playbooks/${playbook.id}`}
-            className="text-white font-medium hover:text-blue-300 transition-colors truncate"
+            className="text-fg-primary font-medium hover:text-blue-600 dark:hover:text-blue-300 transition-colors truncate"
           >
             {playbook.name}
           </Link>
@@ -552,15 +552,15 @@ function PlaybookRow({
             {triggerOn}
           </span>
           {!playbook.enabled && (
-            <span className="text-xs px-1.5 py-0.5 rounded border border-gray-700 text-gray-500">
+            <span className="text-xs px-1.5 py-0.5 rounded border border-surface-border text-fg-subtle">
               disabled
             </span>
           )}
         </div>
         {playbook.description && (
-          <p className="text-sm text-gray-500 mt-0.5 line-clamp-2">{playbook.description}</p>
+          <p className="text-sm text-fg-muted mt-0.5 line-clamp-2">{playbook.description}</p>
         )}
-        <div className="flex items-center gap-3 mt-1 text-xs text-gray-700">
+        <div className="flex items-center gap-3 mt-1 text-xs text-fg-subtle">
           <span>{playbook.steps.length} steps</span>
           <span>v{playbook.version}</span>
           {playbook.author && <span>by {playbook.author}</span>}
@@ -571,14 +571,14 @@ function PlaybookRow({
             {tactics.slice(0, 3).map((t) => (
               <span
                 key={t}
-                className="text-[9px] px-1.5 py-0.5 rounded border border-red-900/60 bg-red-950/40 text-red-400"
+                className="text-[9px] px-1.5 py-0.5 rounded border border-brand-500/30 bg-brand-500/10 text-brand-600 dark:text-brand-300"
                 title={`MITRE tactic: ${t}`}
               >
                 {t}
               </span>
             ))}
             {tactics.length > 3 && (
-              <span className="text-[9px] text-gray-600">+{tactics.length - 3} more</span>
+              <span className="text-[9px] text-fg-subtle">+{tactics.length - 3} more</span>
             )}
             {sevs.map((s) => (
               <span
@@ -592,14 +592,14 @@ function PlaybookRow({
             {integrations.slice(0, 2).map((i) => (
               <span
                 key={i}
-                className="text-[9px] px-1.5 py-0.5 rounded border border-teal-900/60 bg-teal-950/40 text-teal-400"
+                className="text-[9px] px-1.5 py-0.5 rounded border border-teal-500/30 bg-teal-500/10 text-teal-600 dark:text-teal-400"
                 title={`Integration: ${i}`}
               >
                 {i}
               </span>
             ))}
             {integrations.length > 2 && (
-              <span className="text-[9px] text-gray-600">+{integrations.length - 2} integrations</span>
+              <span className="text-[9px] text-fg-subtle">+{integrations.length - 2} integrations</span>
             )}
           </div>
         )}
@@ -609,7 +609,7 @@ function PlaybookRow({
         <button
           onClick={onPreview}
           aria-label={`Preview DAG for ${playbook.name}`}
-          className="text-xs px-2.5 py-1 rounded border border-gray-700 text-gray-300 hover:text-blue-300 hover:border-blue-800 transition-colors"
+          className="text-xs px-2.5 py-1 rounded border border-surface-border text-fg-secondary hover:text-blue-600 dark:hover:text-blue-300 hover:border-blue-500/50 transition-colors"
         >
           Preview
         </button>
@@ -626,13 +626,13 @@ function PlaybookRow({
           <>
             <Link
               href={`/playbooks/${playbook.id}`}
-              className="text-xs px-2.5 py-1 rounded border border-gray-700 text-gray-400 hover:text-gray-200 hover:border-gray-600 transition-colors"
+              className="text-xs px-2.5 py-1 rounded border border-surface-border text-fg-secondary hover:text-brand-500 hover:border-brand-500/50 transition-colors"
             >
               Edit
             </Link>
             <button
               onClick={() => deletePlaybook(playbook.id)}
-              className="text-xs px-2.5 py-1 rounded border border-gray-800 text-gray-600 hover:text-red-400 hover:border-red-900 transition-colors"
+              className="text-xs px-2.5 py-1 rounded border border-surface-border text-fg-muted hover:text-red-500 hover:border-red-500/50 transition-colors"
               aria-label={`Delete ${playbook.name}`}
             >
               Delete

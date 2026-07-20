@@ -5,8 +5,8 @@
 [INFO] [en] Creating an optimized production build...
 [90m[[90mwebpackbar[90m][39m [36mi[39m Compiling Client
 [90m[[90mwebpackbar[90m][39m [36mi[39m Compiling Server
-[90m[[90mwebpackbar[90m][39m [32m√[39m Server: Compiled successfully in 26.07s
-[90m[[90mwebpackbar[90m][39m [32m√[39m Client: Compiled successfully in 38.05s
+[90m[[90mwebpackbar[90m][39m [32m√[39m Server: Compiled successfully in 27.05s
+[90m[[90mwebpackbar[90m][39m [32m√[39m Client: Compiled successfully in 34.27s
 [WARNING] Docusaurus found broken anchors!
 
 Please check the pages of your site in the list below, and make sure you don't reference any anchor that does not exist.

@@ -3,7 +3,7 @@
 /**
  * `/waitlist` — managed-instance signup landing page (T6.1).
  *
- * This is the public marketing surface for `tryaisoc.com`. The page
+ * This is the public marketing surface for `trysecur.com`. The page
  * collects email + company + role + current SOC stack + motivation,
  * POSTs to `/v1/waitlist/signup` (rate-limited per-IP on the API side),
  * and then flips into a success state.
@@ -140,7 +140,7 @@ export default function WaitlistPage() {
         const detail = await response.text().catch(() => '');
         setError(
           `Could not submit (HTTP ${response.status}). ${
-            detail ? detail.slice(0, 240) : 'Please try again or email hello@tryaisoc.com.'
+            detail ? detail.slice(0, 240) : 'Please try again or email hello@trysecur.com.'
           }`,
         );
         return;
@@ -149,7 +149,7 @@ export default function WaitlistPage() {
       setSuccess(true);
     } catch (err) {
       setError(
-        `Network error: ${(err as Error).message}. Please try again or email hello@tryaisoc.com.`,
+        `Network error: ${(err as Error).message}. Please try again or email hello@trysecur.com.`,
       );
     } finally {
       setSubmitting(false);
@@ -166,20 +166,20 @@ export default function WaitlistPage() {
         <div className="mx-auto max-w-3xl">
           <div className="mb-3 flex flex-wrap items-center gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full border border-brand-500/20 bg-brand-500/10 px-3 py-1 text-xs font-medium text-brand-300">
-              Invite-only beta · tryaisoc.com
+              Invite-only beta · trysecur.com
             </span>
             <span className="text-xs text-gray-500">
               We typically respond within 5 business days.
             </span>
           </div>
           <h1 className="text-4xl font-bold tracking-tight text-white md:text-5xl">
-            Run AiSOC as a managed service —
+            Run SeCuR as a managed service —
             <br />
             <span className="text-brand-300">invite-only beta.</span>
           </h1>
           <p className="mt-5 max-w-2xl text-lg leading-relaxed text-gray-400">
             Skip the Kubernetes cluster. We host the same MIT-licensed
-            agent loop on <code className="rounded bg-white/[0.05] px-1 py-0.5 text-sm">tryaisoc.com</code>,
+            agent loop on <code className="rounded bg-white/[0.05] px-1 py-0.5 text-sm">trysecur.com</code>,
             ship it on a dedicated tenant with your own connectors and
             credential vault, and put your team in front of real
             investigations on day one. Self-hosting stays a first-class
@@ -334,7 +334,7 @@ export default function WaitlistPage() {
                 <p className="text-xs text-gray-500">
                   We store this in our own database, not a marketing
                   SaaS. The team that reads it is the same team that
-                  builds AiSOC.
+                  builds SeCuR.
                 </p>
                 <button
                   type="submit"
@@ -445,7 +445,7 @@ function SuccessCard() {
         </a>{' '}
         and run it locally with{' '}
         <code className="rounded bg-white/[0.05] px-1 py-0.5 text-xs">
-          pnpm aisoc:demo
+          pnpm SeCuR:demo
         </code>{' '}
         while you wait.
       </p>

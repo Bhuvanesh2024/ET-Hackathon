@@ -1,10 +1,10 @@
 /**
- * T3.8 — AiSOC console Badge primitive.
+ * T3.8 — SeCuR console Badge primitive.
  *
  * The console scatters ~30 inline ``<span class="text-xs ...">`` badges
  * with subtly different palettes. This component codifies the five
  * semantic tones we actually use (info / success / warning / danger /
- * neutral) plus the AiSOC-specific severity tones (low / medium / high
+ * neutral) plus the SeCuR-specific severity tones (low / medium / high
  * / critical) that mirror the OCSF severity ladder.
  *
  * Use this anywhere you would have inlined a label pill: alert

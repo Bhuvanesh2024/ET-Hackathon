@@ -10,12 +10,12 @@ import type { Metadata } from 'next';
  */
 
 export const metadata: Metadata = {
-  title: 'Terms — AiSOC',
+  title: 'Terms — SeCuR',
   description:
-    'Terms of service for AiSOC: MIT licence governs the open-source distribution; additional terms cover the marketing site, the managed waitlist, and the (waitlisted) managed tier.',
+    'Terms of service for SeCuR: MIT licence governs the open-source distribution; additional terms cover the marketing site, the managed waitlist, and the (waitlisted) managed tier.',
   alternates: { canonical: '/terms' },
   openGraph: {
-    title: 'AiSOC terms of service',
+    title: 'SeCuR terms of service',
     description:
       'MIT-licensed distribution + waitlist + managed-tier terms, plain English, in one page.',
     type: 'article',
@@ -28,11 +28,11 @@ const SECTIONS: Array<{ heading: string; body: string[] }> = [
   {
     heading: 'Open-source distribution',
     body: [
-      'The AiSOC source tree is released under the MIT licence — the canonical version lives at github.com/beenuar/AiSOC/blob/main/LICENSE. The licence text is the binding instrument. These terms do not modify, restrict, or replace it.',
+      'The SeCuR source tree is released under the MIT licence — the canonical version lives at github.com/beenuar/AiSOC/blob/main/LICENSE. The licence text is the binding instrument. These terms do not modify, restrict, or replace it.',
     ],
   },
   {
-    heading: 'Marketing site (tryaisoc.com)',
+    heading: 'Marketing site (trysecur.com)',
     body: [
       'The marketing site is provided as-is for informational purposes. Numbers we cite (connector count, detection count, benchmark scores) are auto-generated from the repo by the same scripts that gate CI, so they reflect the on-disk state of the main branch at build time. We make no warranty that this represents your fork or your deployment.',
       'Do not attempt to circumvent the published rate-limits, abuse the contact endpoints, or use the marketing site to host third-party content. If you find a vulnerability, report it via SECURITY.md rather than exercising it in the wild.',
@@ -41,7 +41,7 @@ const SECTIONS: Array<{ heading: string; body: string[] }> = [
   {
     heading: 'Managed waitlist',
     body: [
-      'Joining the managed waitlist does not constitute a binding offer of service. We open managed-tier seats in waves and contact waitlist members in the order they signed up, modulo regional capacity. You can withdraw at any time by emailing privacy@tryaisoc.com.',
+      'Joining the managed waitlist does not constitute a binding offer of service. We open managed-tier seats in waves and contact waitlist members in the order they signed up, modulo regional capacity. You can withdraw at any time by emailing privacy@trysecur.com.',
     ],
   },
   {
@@ -59,7 +59,7 @@ const SECTIONS: Array<{ heading: string; body: string[] }> = [
   {
     heading: 'Disputes',
     body: [
-      'Disputes about the open-source distribution: governed by the MIT licence text. Disputes about the marketing site and the managed waitlist: governed by Singapore law; contact legal@tryaisoc.com first, before any formal action.',
+      'Disputes about the open-source distribution: governed by the MIT licence text. Disputes about the marketing site and the managed waitlist: governed by Singapore law; contact legal@trysecur.com first, before any formal action.',
     ],
   },
 ];

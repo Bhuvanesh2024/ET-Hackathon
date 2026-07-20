@@ -181,7 +181,7 @@ export function OnboardingView() {
           Connect your first security tool
         </h1>
         <p className="text-gray-400 max-w-2xl leading-relaxed">
-          AiSOC pulls signals from the tools you already run and stitches them into a single
+          SeCuR pulls signals from the tools you already run and stitches them into a single
           investigation timeline. Most teams start with their endpoint or identity provider —
           you can wire up the rest later.
         </p>
@@ -298,12 +298,12 @@ export function OnboardingView() {
        *
        * The push-ingest docs live on the Docusaurus site (separate origin from
        * the Next.js app), so we link out to GH Pages rather than to a path
-       * under tryaisoc.com that would 404. The detections route is singular
+       * under trysecur.com that would 404. The detections route is singular
        * (/detection) — earlier copy here said /detections and 404'd. */}
       <section className="mt-12 grid sm:grid-cols-2 gap-4">
         <NextStepCard
           title="Bring your own data"
-          body="No connector for your tool? Push raw events into AiSOC over a tenant-scoped HTTPS endpoint."
+          body="No connector for your tool? Push raw events into SeCuR over a tenant-scoped HTTPS endpoint."
           href="https://beenuar.github.io/AiSOC/docs/operations/credentials/"
           cta="Push-ingest docs"
         />

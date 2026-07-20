@@ -11,7 +11,7 @@ import { Problem } from '@/components/landing/sections/Problem';
 import { CONNECTOR_COUNT } from '@/data/connectorCount';
 
 /**
- * AiSOC root (`/`) — marketing landing page (T6.5).
+ * SeCuR root (`/`) — marketing landing page (T6.5).
  *
  * 16-section narrative for the v8.0 GTM push. Above-the-fold sections
  * (StickyNav, Hero, ProofStrip, Problem) are eagerly imported because
@@ -75,17 +75,17 @@ const Footer = dynamic(
 const siteUrl = getPublicSiteUrl();
 
 export const metadata: Metadata = {
-  // Use `absolute` so the root layout's `template: '%s | AiSOC'` does not
-  // append a redundant " | AiSOC" to a title that already leads with the
+  // Use `absolute` so the root layout's `template: '%s | SeCuR'` does not
+  // append a redundant " | SeCuR" to a title that already leads with the
   // brand.
-  title: { absolute: 'AiSOC — open-source AI Security Operations Center' },
-  description: `AiSOC is an MIT-licensed, agentic SOC: four specialised agents (Detect, Triage, Hunt, Respond), ${CONNECTOR_COUNT} first-party connectors, a 200-incident benchmark harness, and air-gap deploy on a single flag. Self-host in five minutes or join the managed waitlist.`,
+  title: { absolute: 'SeCuR — open-source AI Security Operations Center' },
+  description: `SeCuR is an MIT-licensed, agentic SOC: four specialised agents (Detect, Triage, Hunt, Respond), ${CONNECTOR_COUNT} first-party connectors, a 200-incident benchmark harness, and air-gap deploy on a single flag. Self-host in five minutes or join the managed waitlist.`,
   alternates: { canonical: '/' },
   openGraph: {
-    title: 'AiSOC — open-source AI Security Operations Center',
-    description: `Four agents, ${CONNECTOR_COUNT} connectors, a public benchmark, and air-gap on a flag. Self-host the full stack under MIT, or join the managed waitlist at tryaisoc.com.`,
+    title: 'SeCuR — open-source AI Security Operations Center',
+    description: `Four agents, ${CONNECTOR_COUNT} connectors, a public benchmark, and air-gap on a flag. Self-host the full stack under MIT, or join the managed waitlist at trysecur.com.`,
     url: siteUrl,
-    siteName: 'AiSOC',
+    siteName: 'SeCuR',
     type: 'website',
     locale: 'en_US',
     images: [
@@ -93,13 +93,13 @@ export const metadata: Metadata = {
         url: '/og-image.svg',
         width: 1200,
         height: 630,
-        alt: `AiSOC — open-source AI SOC with four specialised agents and ${CONNECTOR_COUNT} connectors`,
+        alt: `SeCuR — open-source AI SOC with four specialised agents and ${CONNECTOR_COUNT} connectors`,
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AiSOC — open-source AI Security Operations Center',
+    title: 'SeCuR — open-source AI Security Operations Center',
     description: `Four agents. ${CONNECTOR_COUNT} connectors. A public benchmark. Air-gap on a flag. MIT-licensed.`,
     images: ['/og-image.svg'],
   },
@@ -108,8 +108,8 @@ export const metadata: Metadata = {
 const productJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'SoftwareApplication',
-  name: 'AiSOC',
-  alternateName: ['AI SOC', 'AiSOC Platform', 'Agentic SOC'],
+  name: 'SeCuR',
+  alternateName: ['AI SOC', 'SeCuR Platform', 'Agentic SOC'],
   applicationCategory: 'SecurityApplication',
   applicationSubCategory: 'Security Operations Center',
   operatingSystem: 'Linux, macOS, Docker',
@@ -118,12 +118,12 @@ const productJsonLd = {
   downloadUrl: 'https://github.com/beenuar/AiSOC',
   installUrl: docs('quickstart'),
   releaseNotes: 'https://github.com/beenuar/AiSOC/releases',
-  description: `AiSOC is an MIT-licensed agentic Security Operations Center: four specialised agents (Detect, Triage, Hunt, Respond), ${CONNECTOR_COUNT} first-party connectors, a public 200-incident benchmark, and air-gap deploy on a single environment flag.`,
+  description: `SeCuR is an MIT-licensed agentic Security Operations Center: four specialised agents (Detect, Triage, Hunt, Respond), ${CONNECTOR_COUNT} first-party connectors, a public 200-incident benchmark, and air-gap deploy on a single environment flag.`,
   featureList: [
     'Four specialised agents: Detect, Triage, Hunt, Respond',
     `${CONNECTOR_COUNT} first-party connectors across EDR, SIEM, cloud, IAM, SaaS, VCS, network`,
     'Public 200-incident benchmark harness with substrate self-consistency gates',
-    'Air-gap mode (AISOC_AIRGAPPED=true) with local Ollama sidecar',
+    'Air-gap mode (SeCuR_AIRGAPPED=true) with local Ollama sidecar',
     'L0–L4 automation maturity ladder for human-in-the-loop guardrails',
     'Encrypted connector vault (Fernet AES-128-CBC + HMAC-SHA256)',
     'Self-host on Render, Docker Compose, Fly.io, Helm, or AWS Terraform',
@@ -142,7 +142,7 @@ const faqJsonLd = {
   mainEntity: [
     {
       '@type': 'Question',
-      name: 'Is AiSOC really open source?',
+      name: 'Is SeCuR really open source?',
       acceptedAnswer: {
         '@type': 'Answer',
         text:
@@ -155,7 +155,7 @@ const faqJsonLd = {
       acceptedAnswer: {
         '@type': 'Answer',
         text:
-          'By default the Triage and Hunt agents call an LLM provider you configure (OpenAI, Anthropic, Azure, Bedrock, or a private LiteLLM gateway). Set AISOC_AIRGAPPED=true and the platform refuses every outbound call; an Ollama sidecar runs a local model in-cluster.',
+          'By default the Triage and Hunt agents call an LLM provider you configure (OpenAI, Anthropic, Azure, Bedrock, or a private LiteLLM gateway). Set SeCuR_AIRGAPPED=true and the platform refuses every outbound call; an Ollama sidecar runs a local model in-cluster.',
       },
     },
     {
@@ -178,7 +178,7 @@ const faqJsonLd = {
     },
     {
       '@type': 'Question',
-      name: 'How is AiSOC kept secure and up to date?',
+      name: 'How is SeCuR kept secure and up to date?',
       acceptedAnswer: {
         '@type': 'Answer',
         text:

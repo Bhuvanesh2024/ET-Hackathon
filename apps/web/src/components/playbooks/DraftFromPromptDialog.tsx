@@ -9,7 +9,7 @@
  * S3 bucket, isolate the IAM role, snapshot the bucket policy and
  * page on-call"), the dialog POSTs to ``/api/v1/playbooks/draft-from-nl``
  * and routes to /playbooks/new with the draft parked in sessionStorage
- * under ``aisoc:nl-draft`` for the editor to pick up.
+ * under ``SeCuR:nl-draft`` for the editor to pick up.
  *
  * Drafts are NEVER auto-saved or auto-run. The editor is the gate —
  * the drafted playbook arrives with ``enabled=false`` and the analyst
@@ -114,7 +114,7 @@ export function DraftFromPromptDialog({ open, onClose }: DraftFromPromptDialogPr
       }
       // Park the draft for the editor to pick up. sessionStorage is the
       // simplest pipe — survives the navigation, doesn't leak across tabs.
-      sessionStorage.setItem('aisoc:nl-draft', JSON.stringify(data.playbook));
+      sessionStorage.setItem('SeCuR:nl-draft', JSON.stringify(data.playbook));
       onClose();
       router.push('/playbooks/new?nl=true');
     } catch (err) {
@@ -155,7 +155,7 @@ export function DraftFromPromptDialog({ open, onClose }: DraftFromPromptDialogPr
               Draft a playbook from a prompt
             </h2>
             <p className="mt-0.5 text-xs text-gray-500">
-              Describe what should happen — AiSOC drafts the DAG, you review and save.
+              Describe what should happen — SeCuR drafts the DAG, you review and save.
             </p>
           </div>
           <button

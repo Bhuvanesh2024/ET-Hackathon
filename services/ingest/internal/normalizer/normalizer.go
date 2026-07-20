@@ -149,6 +149,28 @@ var connectorProfiles = map[string]connectorProfile{
 			"ERROR": 4, "WARN": 3, "INFO": 1, "DEBUG": 1,
 		},
 	},
+	// cisa_kev — the CISA Known Exploited Vulnerabilities catalog, submitted by
+	// scripts/ingest_cisa_kev.py. Class 2002 is the OCSF "Vulnerability Finding"
+	// class, which is what a KEV entry is: a vendor-asserted, actively exploited
+	// vulnerability. Severity arrives upper-cased from the script's
+	// _determine_severity (ransomware -> CRITICAL, overdue/upcoming -> HIGH).
+	"cisa_kev": {
+		product:   OcsfProduct{Name: "Known Exploited Vulnerabilities", VendorName: "CISA"},
+		classUID:  2002,
+		className: "Vulnerability Finding",
+		fieldMap: map[string]string{
+			"published":            "time",
+			"displayMessage":       "message",
+			"actor.alternateId":    "finding.uid",
+			"actor.displayName":    "finding.title",
+			"client.product":       "resource.name",
+			"client.vendorProject": "resource.owner",
+			"outcome.reason":       "raw_data",
+		},
+		severityMap: map[string]int{
+			"CRITICAL": 5, "HIGH": 4, "MEDIUM": 3, "LOW": 2, "INFO": 1,
+		},
+	},
 	"aws_security_hub": {
 		product:   OcsfProduct{Name: "Security Hub", VendorName: "AWS"},
 		classUID:  2001,

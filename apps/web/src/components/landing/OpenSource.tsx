@@ -46,7 +46,7 @@ export function OpenSource() {
                 Built in the open.
               </h2>
               <p className="mt-5 max-w-xl text-lg leading-relaxed text-gray-400">
-                AiSOC is a single-edition open-source project. There are no
+                SeCuR is a single-edition open-source project. There are no
                 separate &ldquo;community&rdquo; and &ldquo;enterprise&rdquo; builds, no
                 runtime fees and no per-seat licensing.
               </p>
@@ -97,7 +97,7 @@ export function OpenSource() {
                   <span className="text-gray-500">$ </span>
                   <span className="text-emerald-300">git clone</span> https://github.com/beenuar/AiSOC{'\n'}
                   <span className="text-gray-500">$ </span>
-                  <span className="text-emerald-300">cd</span> aisoc && <span className="text-emerald-300">make</span> up{'\n'}
+                  <span className="text-emerald-300">cd</span> SeCuR && <span className="text-emerald-300">make</span> up{'\n'}
                   <span className="text-gray-500">$ </span>
                   <span className="text-emerald-300">pnpm</span> seed:demo{'\n'}
                   <span className="text-velvet-emerald-mint">›</span> Console ready at{' '}

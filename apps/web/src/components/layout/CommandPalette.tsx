@@ -34,7 +34,7 @@ interface PaletteGroup {
   items: PaletteAction[];
 }
 
-const RECENT_STORAGE_KEY = 'aisoc.palette.recent';
+const RECENT_STORAGE_KEY = 'SeCuR.palette.recent';
 const MAX_RECENT = 5;
 
 function readRecent(): string[] {
@@ -142,13 +142,13 @@ export function CommandPalette() {
       items: [
         {
           id: 'action:copilot',
-          label: 'Ask AiSOC Copilot',
+          label: 'Ask SeCuR Copilot',
           hint: 'Open the floating Copilot dock',
           shortcut: ['⌘', 'J'],
           keywords: ['ai', 'copilot', 'assistant', 'investigate'],
           perform: () => {
             // Tell the floating dock to open. Lives in CopilotDock.tsx.
-            window.dispatchEvent(new Event('aisoc:open-copilot'));
+            window.dispatchEvent(new Event('SeCuR:open-copilot'));
             close();
           },
         },
@@ -238,7 +238,7 @@ export function CommandPalette() {
             className="relative w-full max-w-xl rounded-xl border border-gray-700/70 bg-[#0d121b] shadow-2xl shadow-black/50 overflow-hidden"
           >
             <Command
-              label="AiSOC command palette"
+              label="SeCuR command palette"
               loop
               className="flex flex-col"
             >
@@ -322,7 +322,7 @@ export function CommandPalette() {
                     select
                   </span>
                 </div>
-                <span className="hidden sm:inline">AiSOC · ⌘K to toggle</span>
+                <span className="hidden sm:inline">SeCuR · ⌘K to toggle</span>
               </div>
             </Command>
           </motion.div>

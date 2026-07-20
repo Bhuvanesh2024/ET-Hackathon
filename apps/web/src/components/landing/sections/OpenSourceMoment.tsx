@@ -8,7 +8,7 @@
  *   - Left: eyebrow + H2 + sub-head + primary/secondary CTAs.
  *   - Right: a "repo card" rendered as a stylised README header with a
  *     `BorderBeam` and a `bash` snippet underneath. Three commands —
- *     the same `git clone … pnpm aisoc:demo` shorthand the
+ *     the same `git clone … pnpm SeCuR:demo` shorthand the
  *     `landing-page-content.md` doc specifies.
  *
  * No live GitHub API call for the star count; it is intentionally
@@ -26,8 +26,8 @@ import { GithubMark } from './icons';
 const REPO_URL = 'https://github.com/beenuar/AiSOC';
 const CONTRIBUTING_URL = docs('contributing/guidelines');
 const SNIPPET = `git clone https://github.com/beenuar/AiSOC.git
-cd AiSOC
-pnpm aisoc:demo`;
+cd SeCuR
+pnpm SeCuR:demo`;
 
 export function OpenSourceMoment() {
   const prefersReducedMotion = useReducedMotion();
@@ -111,7 +111,7 @@ export function OpenSourceMoment() {
                   </span>
                   <div>
                     <p className="text-sm font-semibold text-velvet-content-primary">
-                      beenuar / AiSOC
+                      beenuar / SeCuR
                     </p>
                     <p className="flex items-center gap-2 text-xs text-velvet-content-tertiary">
                       {/*
@@ -152,11 +152,11 @@ export function OpenSourceMoment() {
                     {'\n'}
                     <span className="select-none text-velvet-content-tertiary">$ </span>
                     <span className="text-velvet-emerald-mint">cd</span>{' '}
-                    <span className="text-velvet-content-primary">AiSOC</span>
+                    <span className="text-velvet-content-primary">SeCuR</span>
                     {'\n'}
                     <span className="select-none text-velvet-content-tertiary">$ </span>
                     <span className="text-velvet-emerald-mint">pnpm</span>{' '}
-                    <span className="text-velvet-content-primary">aisoc:demo</span>
+                    <span className="text-velvet-content-primary">SeCuR:demo</span>
                   </code>
                 </pre>
                 <div className="flex items-center gap-2 text-xs text-velvet-content-tertiary">

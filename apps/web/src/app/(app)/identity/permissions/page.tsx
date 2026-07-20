@@ -11,7 +11,7 @@
 import EffectivePermissionsClient from './EffectivePermissionsClient';
 
 export const metadata = {
-  title: 'Effective Permissions | AiSOC',
+  title: 'Effective Permissions | SeCuR',
 };
 
 export default function EffectivePermissionsPage() {

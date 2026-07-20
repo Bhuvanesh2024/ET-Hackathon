@@ -59,7 +59,7 @@ type ProvisionResponse = {
   admin_user: { id: string; email: string; role: string };
   admin_invite: { token: string; expires_at: string; url: string };
   demo_seeded: boolean;
-  aisoc_credential_key_fingerprint: string;
+  SeCuR_credential_key_fingerprint: string;
 };
 
 const STATUS_FILTERS: { label: string; value: WaitlistStatus | 'all' }[] = [
@@ -178,7 +178,7 @@ export default function AdminWaitlistPage() {
           Managed waitlist
         </h1>
         <p className="mt-1 text-sm text-gray-400">
-          Triage incoming requests for <code className="rounded bg-white/[0.05] px-1">tryaisoc.com</code>{' '}
+          Triage incoming requests for <code className="rounded bg-white/[0.05] px-1">trysecur.com</code>{' '}
           managed tenants. Promote an entry to mint the tenant, seed the
           demo dataset, and generate the initial admin invite link.
         </p>
@@ -407,7 +407,7 @@ function InviteCard({ invite, onDismiss }: InviteCardProps) {
             </strong>
             . Credential-key fingerprint:{' '}
             <code className="rounded bg-white/[0.05] px-1 text-[11px]">
-              {invite.aisoc_credential_key_fingerprint || '—'}
+              {invite.SeCuR_credential_key_fingerprint || '—'}
             </code>
             .
           </p>

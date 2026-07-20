@@ -178,10 +178,11 @@ function ApprovalCard({
   const tone = severityTone(req.risk_level);
   const [busy, setBusy] = useState<'approve' | 'deny' | null>(null);
   const [error, setError] = useState<string | null>(null);
+  const [now] = useState(() => Date.now());
 
   const expiresIn = formatUntil(req.expires_at);
   const expired = req.expires_at
-    ? new Date(req.expires_at).getTime() < Date.now()
+    ? new Date(req.expires_at).getTime() < now
     : false;
 
   const approve = useCallback(async () => {

@@ -96,8 +96,8 @@ const DEFAULT_PREFS: Preferences = {
   copilotAutoOpen: false,
 };
 
-const STORAGE_KEY = 'aisoc:settings:preferences';
-const PROFILE_KEY = 'aisoc:settings:profile';
+const STORAGE_KEY = 'SeCuR:settings:preferences';
+const PROFILE_KEY = 'SeCuR:settings:profile';
 
 interface ProfileData {
   displayName: string;
@@ -184,7 +184,7 @@ const DEMO_API_KEYS: ApiKey[] = [
   {
     id: 'key-1',
     name: 'CI / Detection-as-Code Pipeline',
-    prefix: 'aisoc_live_xLm9…',
+    prefix: 'SeCuR_live_xLm9…',
     scopes: ['detection:read', 'detection:write', 'cases:read'],
     createdAt: ago(60 * 24 * 90),
     lastUsedAt: ago(20),
@@ -192,7 +192,7 @@ const DEMO_API_KEYS: ApiKey[] = [
   {
     id: 'key-2',
     name: 'Splunk forwarder',
-    prefix: 'aisoc_live_aQ02…',
+    prefix: 'SeCuR_live_aQ02…',
     scopes: ['ingest:write'],
     createdAt: ago(60 * 24 * 240),
     lastUsedAt: ago(2),
@@ -200,7 +200,7 @@ const DEMO_API_KEYS: ApiKey[] = [
   {
     id: 'key-3',
     name: 'PagerDuty webhook',
-    prefix: 'aisoc_live_TT74…',
+    prefix: 'SeCuR_live_TT74…',
     scopes: ['cases:write', 'cases:read'],
     createdAt: ago(60 * 24 * 30),
   },
@@ -331,7 +331,7 @@ const TABS: { id: TabId; label: string; description: string }[] = [
   {
     id: 'notifications',
     label: 'Notifications',
-    description: 'How and when AiSOC should ping you.',
+    description: 'How and when SeCuR should ping you.',
   },
   {
     id: 'appearance',
@@ -342,7 +342,7 @@ const TABS: { id: TabId; label: string; description: string }[] = [
     id: 'deployment',
     label: 'Deployment & AI',
     description:
-      'Live air-gap policy and LLM provider snapshot for this AiSOC pod.',
+      'Live air-gap policy and LLM provider snapshot for this SeCuR pod.',
   },
   {
     id: 'audit',
@@ -650,7 +650,7 @@ function WorkspacePanel() {
         description="Tenant identity and locale settings. Available to workspace administrators."
       />
       <div className="grid gap-5 px-6 py-5 sm:grid-cols-2">
-        <InfoTile label="Workspace name" value="AiSOC Demo" />
+        <InfoTile label="Workspace name" value="SeCuR Demo" />
         <InfoTile label="Tenant ID" value="tenant_demo_01H0XE4T2WJ9N6" mono />
         <InfoTile label="Plan" value="Open-source (MIT)" />
         <InfoTile label="Region" value="us-east-1 / Multi-AZ" />
@@ -773,7 +773,7 @@ function IntegrationsPanel() {
     <div>
       <PanelHeader
         title="Integrations"
-        description="Manage the connectors that stream telemetry into AiSOC."
+        description="Manage the connectors that stream telemetry into SeCuR."
         action={
           <Link
             href="/connectors/new"
@@ -808,7 +808,7 @@ function IntegrationsPanel() {
         ) : connectors.length === 0 ? (
           <EmptyState
             title="No connectors yet"
-            description="Add your first integration to start streaming events into AiSOC."
+            description="Add your first integration to start streaming events into SeCuR."
             action={
               <Link
                 href="/connectors/new"
@@ -942,7 +942,7 @@ function ApiKeysPanel() {
     const id = `key-${Array.from(idBytes).map(b => b.toString(16).padStart(2, '0')).join('')}`;
     const secretBytes = crypto.getRandomValues(new Uint8Array(16));
     const secretBody = Array.from(secretBytes).map(b => b.toString(16).padStart(2, '0')).join('');
-    const secret = `aisoc_live_${secretBody}`;
+    const secret = `SeCuR_live_${secretBody}`;
     const key: ApiKey = {
       id,
       name: draftName.trim(),
@@ -1119,7 +1119,7 @@ function NotificationsPanel() {
     <div>
       <PanelHeader
         title="Notifications"
-        description="How AiSOC pings you when things happen."
+        description="How SeCuR pings you when things happen."
       />
       <div className="space-y-3 px-6 py-5">
         <Toggle
@@ -1224,7 +1224,7 @@ function AppearancePanel() {
     <div>
       <PanelHeader
         title="Appearance"
-        description="Tune how AiSOC looks and animates on this device."
+        description="Tune how SeCuR looks and animates on this device."
       />
       <div className="space-y-5 px-6 py-5">
         {/* Theme */}
@@ -1369,7 +1369,7 @@ function DeploymentAIPanel() {
     <div>
       <PanelHeader
         title="Deployment & AI"
-        description="Air-gap policy, LLM provider snapshot, and per-tenant BYOK overrides for this AiSOC pod."
+        description="Air-gap policy, LLM provider snapshot, and per-tenant BYOK overrides for this SeCuR pod."
       />
       <div className="space-y-5 px-6 py-5">
         {isLoading && !airgap.data && !llm.data ? (
@@ -1527,7 +1527,7 @@ function LlmCard({
             <code className="font-mono">{llm.host || '—'}</code> is not in the
             operator allowlist. Live AI calls will refuse and Explain will fall
             back to the deterministic OCSF/MITRE summary. Add the host to{' '}
-            <code className="font-mono">AISOC_AIRGAP_ALLOWLIST</code> or switch
+            <code className="font-mono">SeCuR_AIRGAP_ALLOWLIST</code> or switch
             to a private LLM endpoint.
           </p>
         </div>
@@ -1850,7 +1850,7 @@ function BYOKCard({
               )}
             </div>
             <p className="mt-1 text-xs text-gray-500">
-              Per-tenant override for this AiSOC workspace. The platform
+              Per-tenant override for this SeCuR workspace. The platform
               uses these settings instead of the pod-level defaults.
             </p>
           </div>
@@ -2201,7 +2201,7 @@ function AboutPanel() {
   return (
     <div>
       <PanelHeader
-        title="About AiSOC"
+        title="About SeCuR"
         description="Open-source SOC platform — community-built, MIT licensed."
       />
       <div className="grid gap-4 px-6 py-5 sm:grid-cols-2">
@@ -2212,7 +2212,7 @@ function AboutPanel() {
       </div>
       <div className="border-t border-gray-800 px-6 py-5 text-sm text-gray-400">
         <p>
-          AiSOC is community-driven. Issues, ideas, and PRs welcome on GitHub.
+          SeCuR is community-driven. Issues, ideas, and PRs welcome on GitHub.
           See the{' '}
           <a
             className="text-blue-400 hover:text-blue-300"

@@ -22,6 +22,7 @@
 
 import { useCallback, useMemo, useState } from 'react';
 import toast from 'react-hot-toast';
+import { clsx } from 'clsx';
 import {
   lakeApi,
   nlQueryApi,
@@ -83,8 +84,8 @@ export function ExploreView() {
   return (
     <div className="mx-auto flex max-w-6xl flex-col gap-6 p-6">
       <header className="flex flex-col gap-1">
-        <h1 className="text-2xl font-semibold text-slate-100">Data Explorer</h1>
-        <p className="text-sm text-slate-400">
+        <h1 className="text-2xl font-semibold text-fg-primary">Data Explorer</h1>
+        <p className="text-sm text-fg-muted">
           One investigation surface across events, identity, config and intel — no SIEM context-switch.
         </p>
       </header>
@@ -96,11 +97,12 @@ export function ExploreView() {
             type="button"
             aria-pressed={source === s.id}
             onClick={() => setSource(s.id)}
-            className={
+            className={clsx(
+              'rounded-lg px-3 py-2 text-sm font-medium border transition-colors',
               source === s.id
-                ? 'rounded-lg border border-sky-500 bg-sky-500/10 px-3 py-2 text-sm font-medium text-sky-300'
-                : 'rounded-lg border border-slate-700 bg-slate-800/40 px-3 py-2 text-sm text-slate-300 hover:border-slate-500'
-            }
+                ? 'border-blue-500 bg-blue-500/10 text-blue-600 dark:text-blue-300'
+                : 'border-surface-border bg-surface-subtle/60 text-fg-secondary hover:border-brand-500 hover:text-fg-primary'
+            )}
           >
             {s.label}
           </button>
@@ -118,13 +120,13 @@ export function ExploreView() {
 
 function PivotCard({ source }: { source: SourceDef }) {
   return (
-    <div className="rounded-xl border border-slate-700 bg-slate-800/40 p-6">
-      <h2 className="text-lg font-medium text-slate-100">{source.label}</h2>
-      <p className="mt-1 text-sm text-slate-400">{source.description}</p>
+    <div className="rounded-xl border border-surface-border bg-surface-card p-6">
+      <h2 className="text-lg font-medium text-fg-primary">{source.label}</h2>
+      <p className="mt-1 text-sm text-fg-muted">{source.description}</p>
       {source.pivotHref ? (
         <a
           href={source.pivotHref}
-          className="mt-4 inline-block rounded-lg bg-sky-600 px-4 py-2 text-sm font-medium text-white hover:bg-sky-500"
+          className="mt-4 inline-block rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-500 transition-colors"
         >
           Open {source.label}
         </a>
@@ -189,7 +191,7 @@ function EventsExplorer() {
           void translateAndRun(question);
         }}
       >
-        <label htmlFor="explore-nl" className="text-sm font-medium text-slate-300">
+        <label htmlFor="explore-nl" className="text-sm font-medium text-fg-secondary">
           Ask in plain English
         </label>
         <div className="flex gap-2">
@@ -198,12 +200,12 @@ function EventsExplorer() {
             value={question}
             onChange={(e) => setQuestion(e.target.value)}
             placeholder="e.g. show critical events in the last 24 hours"
-            className="flex-1 rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 text-sm text-slate-100 placeholder:text-slate-500"
+            className="flex-1 rounded-lg border border-surface-border bg-surface-card px-3 py-2 text-sm text-fg-primary placeholder:text-fg-subtle/50 focus:outline-none focus:border-brand-500/50"
           />
           <button
             type="submit"
             disabled={translating || running}
-            className="rounded-lg bg-sky-600 px-4 py-2 text-sm font-medium text-white hover:bg-sky-500 disabled:opacity-50"
+            className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white hover:bg-blue-500 disabled:opacity-50 transition-colors"
           >
             {translating ? 'Translating…' : 'Ask'}
           </button>
@@ -217,7 +219,7 @@ function EventsExplorer() {
                 setQuestion(q);
                 void translateAndRun(q);
               }}
-              className="rounded-full border border-slate-700 px-3 py-1 text-xs text-slate-300 hover:border-slate-500"
+              className="rounded-full border border-surface-border px-3 py-1 text-xs text-fg-secondary hover:border-brand-500 hover:text-fg-primary transition-colors"
             >
               {q}
             </button>
@@ -226,7 +228,7 @@ function EventsExplorer() {
       </form>
 
       <div className="flex flex-col gap-2">
-        <label htmlFor="explore-sql" className="text-sm font-medium text-slate-300">
+        <label htmlFor="explore-sql" className="text-sm font-medium text-fg-secondary">
           SQL
         </label>
         <textarea
@@ -235,14 +237,14 @@ function EventsExplorer() {
           onChange={(e) => setSql(e.target.value)}
           rows={5}
           spellCheck={false}
-          className="w-full rounded-lg border border-slate-700 bg-slate-900 p-3 font-mono text-xs text-slate-100"
+          className="w-full rounded-lg border border-surface-border bg-surface-raised p-3 font-mono text-xs text-fg-primary focus:outline-none focus:border-brand-500/50"
         />
         <div>
           <button
             type="button"
             disabled={running}
             onClick={() => void runSql(sql)}
-            className="rounded-lg bg-slate-700 px-4 py-2 text-sm font-medium text-slate-100 hover:bg-slate-600 disabled:opacity-50"
+            className="rounded-lg bg-surface-subtle border border-surface-border px-4 py-2 text-sm font-medium text-fg-secondary hover:bg-surface-hover disabled:opacity-50 transition-colors"
           >
             {running ? 'Running…' : 'Run query'}
           </button>
@@ -287,26 +289,26 @@ function ResultsPanel({
 
   return (
     <div className="flex flex-col gap-2">
-      <p className="text-xs text-slate-500" aria-live="polite">
+      <p className="text-xs text-fg-subtle" aria-live="polite">
         {result.row_count} row{result.row_count === 1 ? '' : 's'} · {result.elapsed_ms}ms · tables:{' '}
         {result.referenced_tables.join(', ') || '—'}
       </p>
-      <div className="overflow-x-auto rounded-lg border border-slate-700">
-        <table className="min-w-full divide-y divide-slate-700 text-left text-xs">
-          <thead className="bg-slate-800/60">
+      <div className="overflow-x-auto rounded-lg border border-surface-border bg-surface-card">
+        <table className="min-w-full divide-y divide-surface-divider text-left text-xs">
+          <thead className="bg-surface-subtle">
             <tr>
               {result.columns.map((col) => (
-                <th key={col} scope="col" className="px-3 py-2 font-medium text-slate-300">
+                <th key={col} scope="col" className="px-3 py-2 font-medium text-fg-secondary">
                   {col}
                 </th>
               ))}
             </tr>
           </thead>
-          <tbody className="divide-y divide-slate-800">
+          <tbody className="divide-y divide-surface-divider">
             {rows.map((row, ri) => (
-              <tr key={ri} className="hover:bg-slate-800/40">
+              <tr key={ri} className="hover:bg-surface-hover/30">
                 {row.map((cell, ci) => (
-                  <td key={ci} className="px-3 py-2 font-mono text-slate-200">
+                  <td key={ci} className="px-3 py-2 font-mono text-fg-primary">
                     {formatCell(cell)}
                   </td>
                 ))}

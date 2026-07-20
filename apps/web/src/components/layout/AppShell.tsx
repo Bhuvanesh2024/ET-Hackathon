@@ -10,6 +10,7 @@ import { CopilotDock } from '@/components/copilot/CopilotDock';
 import { DemoBanner } from '@/components/demo/DemoBanner';
 import { DemoAutoLogin } from '@/components/demo/DemoAutoLogin';
 import { ClientOnly } from '@/components/util/ClientOnly';
+import { NetworkGraphBackground } from '@/components/ui/NetworkGraphBackground';
 import { isDemoMode } from '@/lib/demoMode';
 
 interface AppShellProps {
@@ -43,13 +44,17 @@ export function AppShell({ children }: AppShellProps) {
         v1.5 (W4 + W5): TimeWindow + Tenant contexts mount once at the shell
         boundary so every page (and the TopBar) reads from the same source of
         truth. They sit *inside* SWRConfig so the tenant switcher's
-        `aisoc:tenant-switched` cache-bust reaches the shared cache, and
+        `SeCuR:tenant-switched` cache-bust reaches the shared cache, and
         *outside* the visible chrome so a context error doesn't blank the
         entire app shell.
       */}
       <TimeWindowProvider>
         <TenantProvider>
-          <div className="min-h-screen bg-surface-base">
+          <div className="min-h-screen bg-surface-base relative">
+        {/* Ambient network-graph background */}
+        <ClientOnly>
+          <NetworkGraphBackground />
+        </ClientOnly>
         {/*
           DemoBanner reads `NEXT_PUBLIC_DEMO_MODE`, a build-time env var.
           In development the client bundle can have a stale inlined value that

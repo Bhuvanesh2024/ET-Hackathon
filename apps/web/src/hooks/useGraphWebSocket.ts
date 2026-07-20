@@ -165,7 +165,9 @@ export function useGraphWebSocket(
 
   useEffect(() => {
     if (!enabled || typeof window === 'undefined') {
-      setStatus('idle');
+      requestAnimationFrame(() => {
+        setStatus('idle');
+      });
       return;
     }
 

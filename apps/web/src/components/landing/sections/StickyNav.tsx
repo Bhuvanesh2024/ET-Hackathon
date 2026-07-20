@@ -82,7 +82,7 @@ export function StickyNav() {
       >
         <Link
           href="/"
-          aria-label="AiSOC home"
+          aria-label="SeCuR home"
           className="flex items-center gap-2 rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-velvet-emerald-mint focus-visible:ring-offset-2 focus-visible:ring-offset-velvet-surface-base"
         >
           <span
@@ -92,7 +92,7 @@ export function StickyNav() {
             Ai
           </span>
           <span className="font-velvet-display text-base font-normal tracking-tight text-velvet-content-primary">
-            AiSOC
+            SeCuR
           </span>
         </Link>
 
@@ -114,7 +114,7 @@ export function StickyNav() {
             href="https://github.com/beenuar/AiSOC"
             target="_blank"
             rel="noreferrer"
-            aria-label="Star AiSOC on GitHub"
+            aria-label="Star SeCuR on GitHub"
             className="inline-flex items-center gap-2 rounded-md border border-velvet-border bg-velvet-surface-raised/60 px-3 py-1.5 text-sm font-medium text-velvet-content-secondary transition-colors duration-150 ease-landing-out-quart hover:border-velvet-emerald/40 hover:text-velvet-content-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-velvet-emerald-mint focus-visible:ring-offset-2 focus-visible:ring-offset-velvet-surface-base"
           >
             <GithubMark className="h-3.5 w-3.5" />
@@ -127,7 +127,7 @@ export function StickyNav() {
             Self-host
           </Link>
           <Link
-            href="https://tryaisoc.com/dashboard"
+            href="https://trysecur.com/dashboard"
             className="group inline-flex items-center gap-1 rounded-md bg-velvet-emerald-cta px-4 py-1.5 text-sm font-semibold text-velvet-content-primary shadow-[0_1px_0_rgba(255,255,255,0.18)_inset] transition-[filter,box-shadow] duration-200 ease-landing-out-quart hover:brightness-110 motion-safe:hover:shadow-glow-emerald-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-velvet-emerald-mint focus-visible:ring-offset-2 focus-visible:ring-offset-velvet-surface-base"
           >
             Open dashboard
@@ -142,7 +142,7 @@ export function StickyNav() {
           type="button"
           onClick={() => setOpen((value) => !value)}
           aria-expanded={open}
-          aria-controls="aisoc-mobile-nav"
+          aria-controls="SeCuR-mobile-nav"
           aria-label={open ? 'Close menu' : 'Open menu'}
           className="inline-flex h-9 w-9 items-center justify-center rounded-md border border-velvet-border bg-velvet-surface-raised/60 text-velvet-content-secondary transition-colors duration-150 ease-landing-out-quart hover:border-velvet-emerald/40 hover:text-velvet-content-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-velvet-emerald-mint focus-visible:ring-offset-2 focus-visible:ring-offset-velvet-surface-base lg:hidden"
         >
@@ -155,7 +155,7 @@ export function StickyNav() {
       </nav>
 
       <div
-        id="aisoc-mobile-nav"
+        id="SeCuR-mobile-nav"
         className={cn(
           'lg:hidden',
           'overflow-hidden border-t border-velvet-border bg-velvet-surface-base/95 backdrop-blur-md transition-[max-height,opacity] duration-200 ease-landing-out-quart',
@@ -185,7 +185,7 @@ export function StickyNav() {
             Self-host
           </a>
           <Link
-            href="https://tryaisoc.com/dashboard"
+            href="https://trysecur.com/dashboard"
             onClick={() => setOpen(false)}
             className="flex-1 rounded-md bg-velvet-emerald-cta px-3 py-2 text-center text-sm font-semibold text-velvet-content-primary motion-safe:shadow-glow-emerald-sm"
           >

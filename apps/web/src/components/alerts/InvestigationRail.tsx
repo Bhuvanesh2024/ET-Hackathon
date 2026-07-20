@@ -61,19 +61,19 @@ const ENTITY_KIND_CONFIG: Record<
   RelatedEntity['kind'],
   { label: string; tone: string }
 > = {
-  principal: { label: 'Principals', tone: 'text-blue-300' },
-  network: { label: 'Network', tone: 'text-cyan-300' },
-  workflow: { label: 'Workflow', tone: 'text-purple-300' },
-  tenant: { label: 'Tenant', tone: 'text-gray-300' },
+  principal: { label: 'Principals', tone: 'text-blue-600 dark:text-blue-300' },
+  network: { label: 'Network', tone: 'text-cyan-600 dark:text-cyan-300' },
+  workflow: { label: 'Workflow', tone: 'text-purple-600 dark:text-purple-300' },
+  tenant: { label: 'Tenant', tone: 'text-fg-secondary' },
 };
 
 /** Tone map for the priority chip on a recommended action. */
 const PRIORITY_TONE: Record<RecommendedAction['priority'], string> = {
-  critical: 'border-red-500/40 bg-red-500/10 text-red-300',
-  high: 'border-orange-500/40 bg-orange-500/10 text-orange-300',
-  medium: 'border-yellow-500/40 bg-yellow-500/10 text-yellow-300',
-  low: 'border-blue-500/40 bg-blue-500/10 text-blue-300',
-  info: 'border-gray-500/40 bg-gray-500/10 text-gray-300',
+  critical: 'border-red-500/40 bg-red-500/10 text-red-600 dark:text-red-300',
+  high: 'border-orange-500/40 bg-orange-500/10 text-brand-600 dark:text-brand-300',
+  medium: 'border-yellow-500/40 bg-yellow-500/10 text-yellow-600 dark:text-yellow-300',
+  low: 'border-blue-500/40 bg-blue-500/10 text-blue-600 dark:text-blue-300',
+  info: 'border-surface-border bg-surface-subtle text-fg-secondary',
 };
 
 // ─── Props ───────────────────────────────────────────────────────────────────
@@ -115,9 +115,9 @@ export function InvestigationRail({ alertId, onClose }: InvestigationRailProps) 
   if (error || !alert) {
     return (
       <RailShell title="Investigation rail" onClose={onClose}>
-        <div className="px-4 py-6 text-sm text-red-300">
+        <div className="px-4 py-6 text-sm text-red-600 dark:text-red-300">
           <p className="font-medium">Couldn&apos;t load the alert envelope.</p>
-          <p className="mt-1 text-xs text-gray-500">
+          <p className="mt-1 text-xs text-fg-subtle">
             The alert API didn&apos;t respond. Try selecting the alert again or
             open the full detail view.
           </p>
@@ -165,18 +165,18 @@ function RailShell({
 }) {
   return (
     <aside
-      className="flex flex-col bg-gray-900/60 border border-gray-800/60 rounded-xl overflow-hidden h-full"
+      className="flex flex-col bg-surface-card border border-surface-border rounded-xl overflow-hidden h-full"
       aria-label="Investigation rail"
     >
-      <div className="flex items-center justify-between px-4 py-3 border-b border-gray-800/60 bg-gray-900/80">
-        <h2 className="text-sm font-semibold text-gray-100 truncate" title={title}>
+      <div className="flex items-center justify-between px-4 py-3 border-b border-surface-divider bg-surface-subtle">
+        <h2 className="text-sm font-semibold text-fg-primary truncate" title={title}>
           {title}
         </h2>
         <button
           type="button"
           onClick={onClose}
           aria-label="Close investigation rail"
-          className="text-xs text-gray-500 hover:text-gray-300 px-2 py-0.5 rounded hover:bg-gray-800/60 transition-colors"
+          className="text-xs text-fg-muted hover:text-fg-primary px-2 py-0.5 rounded hover:bg-surface-hover transition-colors"
         >
           Close
         </button>
@@ -186,14 +186,15 @@ function RailShell({
   );
 }
 
+// v1.5 W6 — Selection placeholder
 function RailPlaceholder() {
   return (
     <aside
-      className="flex flex-col items-center justify-center bg-gray-900/30 border border-dashed border-gray-800/60 rounded-xl text-gray-500 text-sm h-full p-6 text-center"
+      className="flex flex-col items-center justify-center bg-surface-card/30 border border-dashed border-surface-border rounded-xl text-fg-muted text-sm h-full p-6 text-center"
       aria-label="Investigation rail (no alert selected)"
     >
-      <p className="font-medium text-gray-400">Select an alert to investigate</p>
-      <p className="mt-1 text-xs text-gray-600">
+      <p className="font-medium text-fg-secondary">Select an alert to investigate</p>
+      <p className="mt-1 text-xs text-fg-subtle">
         Click a row in the queue on the left. The rail will show the fusion
         narrative, related entities, recent events, and recommended actions.
       </p>
@@ -229,9 +230,9 @@ function RailHeader({
   onDeepExplain: () => void;
 }) {
   return (
-    <div className="px-4 py-3 border-b border-gray-800/60 bg-gray-900/40">
-      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-gray-500">
-        <span className="capitalize text-gray-300">{alert.severity}</span>
+    <div className="px-4 py-3 border-b border-surface-divider bg-surface-subtle/40">
+      <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-xs text-fg-subtle">
+        <span className="capitalize text-fg-secondary">{alert.severity}</span>
         <span>·</span>
         <span className="capitalize">{alert.status.replace('_', ' ')}</span>
         <span>·</span>
@@ -243,7 +244,7 @@ function RailHeader({
         {typeof alert.riskScore === 'number' && (
           <>
             <span>·</span>
-            <span className="font-mono text-gray-400">
+            <span className="font-mono text-fg-secondary">
               risk {Math.round(alert.riskScore)}
             </span>
           </>
@@ -255,13 +256,13 @@ function RailHeader({
           onClick={onDeepExplain}
           aria-label="Open AI deep explain drawer"
           title="Run the LLM deep-explain for this alert"
-          className="text-xs font-medium px-2.5 py-1 rounded border border-violet-500/40 bg-violet-500/10 text-violet-300 hover:bg-violet-500/20 hover:border-violet-500/60 transition-colors"
+          className="text-xs font-medium px-2.5 py-1 rounded border border-violet-500/40 bg-violet-500/10 text-violet-600 dark:text-violet-300 hover:bg-violet-500/20 hover:border-violet-500/60 transition-colors"
         >
           ✦ Deep Explain
         </button>
         <Link
           href={`/alerts/${alert.id}`}
-          className="text-xs text-blue-300 hover:text-blue-200 transition-colors"
+          className="text-xs text-blue-600 dark:text-blue-300 hover:text-blue-700 transition-colors"
         >
           Open full detail →
         </Link>
@@ -274,10 +275,10 @@ function RailHeader({
 
 function SectionHeader({ title, count }: { title: string; count?: number }) {
   return (
-    <h3 className="text-[11px] uppercase tracking-wider text-gray-500 mb-2 font-medium">
+    <h3 className="text-[11px] uppercase tracking-wider text-fg-subtle mb-2 font-medium">
       {title}
       {typeof count === 'number' && (
-        <span className="ml-1.5 text-gray-600">({count})</span>
+        <span className="ml-1.5 text-fg-muted">({count})</span>
       )}
     </h3>
   );
@@ -289,9 +290,9 @@ function NarrativeSection({ narrative }: { narrative: string | null }) {
   // paragraph + bullet structure produced by `narrative.build_narrative`
   // renders without us pulling in a full Markdown engine.
   return (
-    <section className="px-4 py-4 border-b border-gray-800/40">
+    <section className="px-4 py-4 border-b border-surface-divider">
       <SectionHeader title="Narrative" />
-      <p className="text-sm text-gray-300 whitespace-pre-wrap leading-relaxed">
+      <p className="text-sm text-fg-secondary whitespace-pre-wrap leading-relaxed">
         {narrative}
       </p>
     </section>
@@ -311,7 +312,7 @@ function RelatedEntitiesSection({ entities }: { entities: RelatedEntity[] }) {
     { principal: [], network: [], workflow: [], tenant: [] },
   );
   return (
-    <section className="px-4 py-4 border-b border-gray-800/40">
+    <section className="px-4 py-4 border-b border-surface-divider">
       <SectionHeader title="Related entities" count={entities.length} />
       <div className="space-y-3">
         {(Object.keys(ENTITY_KIND_CONFIG) as Array<keyof typeof ENTITY_KIND_CONFIG>).map(
@@ -341,13 +342,13 @@ function EntityChip({ entity }: { entity: RelatedEntity }) {
   const inner = (
     <span
       className={clsx(
-        'inline-flex items-center gap-1.5 text-xs px-2 py-0.5 rounded border border-gray-700/60 bg-gray-800/60 text-gray-200',
+        'inline-flex items-center gap-1.5 text-xs px-2 py-0.5 rounded border border-surface-border bg-surface-subtle/60 text-fg-secondary',
         entity.pivotPath &&
-          'hover:bg-gray-700/60 hover:border-gray-600/60 cursor-pointer transition-colors',
+          'hover:bg-surface-hover hover:border-surface-border cursor-pointer transition-colors',
       )}
       title={`${entity.type}: ${entity.value}`}
     >
-      <span className="text-gray-500 font-mono text-[10px]">{entity.type}</span>
+      <span className="text-fg-subtle font-mono text-[10px]">{entity.type}</span>
       <span className="font-mono">{display}</span>
     </span>
   );
@@ -367,7 +368,7 @@ function EntityChip({ entity }: { entity: RelatedEntity }) {
 function MiniTimelineSection({ events }: { events: MiniTimelineEvent[] }) {
   if (events.length === 0) return null;
   return (
-    <section className="px-4 py-4 border-b border-gray-800/40">
+    <section className="px-4 py-4 border-b border-surface-divider">
       <SectionHeader title="Recent events" count={events.length} />
       <ol className="space-y-2.5">
         {events.map((e) => (
@@ -388,24 +389,24 @@ function TimelineRow({ event }: { event: MiniTimelineEvent }) {
     ts = event.timestamp;
   }
   return (
-    <li className="text-xs text-gray-300 border-l-2 border-gray-700/60 pl-3">
+    <li className="text-xs text-fg-secondary border-l-2 border-surface-divider pl-3">
       <div className="flex flex-wrap items-center gap-2">
-        <span className="font-mono text-gray-500 text-[10px]" suppressHydrationWarning>
+        <span className="font-mono text-fg-subtle text-[10px]" suppressHydrationWarning>
           {ts}
         </span>
-        <span className="px-1.5 py-0 text-[10px] font-mono rounded border border-gray-700/60 bg-gray-800/40 text-gray-400 uppercase">
+        <span className="px-1.5 py-0 text-[10px] font-mono rounded border border-surface-border bg-surface-subtle/40 text-fg-muted uppercase">
           {event.source === 'case_timeline' ? 'case' : 'audit'}
         </span>
-        <span className="text-[10px] uppercase text-gray-500 tracking-wide">
+        <span className="text-[10px] uppercase text-fg-subtle tracking-wide">
           {event.type}
         </span>
       </div>
-      <p className="mt-0.5 text-gray-200">{event.title}</p>
+      <p className="mt-0.5 text-fg-primary">{event.title}</p>
       {event.description && (
-        <p className="mt-0.5 text-gray-500 line-clamp-2">{event.description}</p>
+        <p className="mt-0.5 text-fg-muted line-clamp-2">{event.description}</p>
       )}
       {event.actor && (
-        <p className="mt-0.5 text-[10px] text-gray-600">by {event.actor}</p>
+        <p className="mt-0.5 text-[10px] text-fg-subtle">by {event.actor}</p>
       )}
     </li>
   );
@@ -420,7 +421,7 @@ function RecommendedActionsSection({ actions }: { actions: RecommendedAction[] }
         {actions.map((a, idx) => (
           <li
             key={`${a.action}-${idx}`}
-            className="border border-gray-800/60 bg-gray-900/40 rounded-lg p-2.5"
+            className="border border-surface-border bg-surface-subtle/40 rounded-lg p-2.5"
           >
             <div className="flex items-start gap-2">
               <span
@@ -431,15 +432,15 @@ function RecommendedActionsSection({ actions }: { actions: RecommendedAction[] }
               >
                 {a.priority}
               </span>
-              <p className="text-sm text-gray-200 flex-1">{a.action}</p>
+              <p className="text-sm text-fg-primary flex-1">{a.action}</p>
             </div>
             {a.rationale && (
-              <p className="mt-1 text-xs text-gray-500 ml-[3.25rem]">
+              <p className="mt-1 text-xs text-fg-muted ml-[3.25rem]">
                 {a.rationale}
               </p>
             )}
             {a.risk && (
-              <p className="mt-1 text-xs text-amber-400/80 ml-[3.25rem]">
+              <p className="mt-1 text-xs text-amber-600 dark:text-amber-400/80 ml-[3.25rem]">
                 Risk: {a.risk}
               </p>
             )}

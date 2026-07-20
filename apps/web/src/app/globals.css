@@ -27,74 +27,135 @@
 
 :root,
 [data-theme="dark"] {
-  /* Surfaces — page bg up through hovered card */
-  --surface-base: #0a0d14;
-  --surface-raised: #11151f;
-  --surface-card: #141926;
-  --surface-hover: #1a2030;
-  --surface-subtle: #0d1119;
+  /* Surfaces — light, high contrast background base to support black/dark red text visibility */
+  --surface-base: #ebeff5;
+  --surface-raised: #ffffff;
+  --surface-card: #ffffff;
+  --surface-hover: #cbd5e1;
+  --surface-subtle: #f1f5f9;
 
-  /* Landing-only gradient stops (T6.5). Mirrors
-     `docs/design/landing-page-design-tokens.md` §2.4. Hex stops match the
-     existing `brand.*` palette so a buyer-to-product transition keeps the
-     same hue family across the marketing site and the console. */
-  --landing-grad-hero: linear-gradient(to bottom right, #1d4ed8 0%, #0a0d14 80%);
-  --landing-grad-pillars: linear-gradient(to right, #3b82f6 0%, #8b5cf6 100%);
-  --landing-grad-cta: linear-gradient(to bottom right, #3b82f6 0%, #1d4ed8 100%);
+  /* Landing-only gradient stops */
+  --landing-grad-hero: linear-gradient(to bottom right, #fee2e2 0%, #ebeff5 80%);
+  --landing-grad-pillars: linear-gradient(to right, #ef4444 0%, #dc2626 100%);
+  --landing-grad-cta: linear-gradient(to bottom right, #ef4444 0%, #dc2626 100%);
 
-  /* Borders / dividers — slate-400 with low alpha so they tint the surface
-     instead of cutting hard lines. */
-  --surface-border: rgba(148, 163, 184, 0.12);
-  --surface-divider: rgba(148, 163, 184, 0.08);
+  /* Borders / dividers */
+  --surface-border: rgba(15, 23, 42, 0.12);
+  --surface-divider: rgba(15, 23, 42, 0.06);
 
-  /* Foregrounds — high → muted */
-  --fg-primary: #e2e8f0;     /* slate-200,  body text default */
-  --fg-secondary: #cbd5e1;   /* slate-300,  paragraph copy */
-  --fg-muted: #9ca3af;       /* gray-400,   captions, labels */
-  --fg-subtle: #6b7280;      /* gray-500,   timestamps, helper text */
-  --fg-inverse: #0f172a;     /* slate-900,  text on light buttons */
+  /* Foregrounds — black and dark red font color */
+  --fg-primary: #000000;
+  --fg-secondary: #8b0000;
+  --fg-muted: #991b1b;
+  --fg-subtle: #7f1d1d;
+  --fg-inverse: #ffffff;
 
   /* Compatibility: legacy --background / --foreground used by `body`. */
   --background: var(--surface-base);
   --foreground: var(--fg-primary);
 
-  /* Selection — slightly brand-tinted for both themes. */
-  --selection-bg: rgba(59, 130, 246, 0.35);
-  --selection-fg: #ffffff;
+  /* Selection — red-tinted */
+  --selection-bg: rgba(239, 68, 68, 0.18);
+  --selection-fg: #000000;
 
-  /* Scrollbar — semi-transparent so the same rule works in both themes. */
-  --scrollbar-thumb: rgba(255, 255, 255, 0.1);
-  --scrollbar-thumb-hover: rgba(255, 255, 255, 0.2);
+  /* Scrollbar */
+  --scrollbar-thumb: rgba(15, 23, 42, 0.15);
+  --scrollbar-thumb-hover: rgba(15, 23, 42, 0.28);
+
+  /* Brand/blue colors map to red */
+  --brand-50: #fef2f2; --brand-100: #fee2e2; --brand-200: #fecaca; --brand-300: #fca5a5; --brand-400: #f87171; --brand-500: #ef4444; --brand-600: #dc2626; --brand-700: #b91c1c; --brand-800: #991b1b; --brand-900: #7f1d1d;
+  --blue-50: #fef2f2; --blue-100: #fee2e2; --blue-200: #fecaca; --blue-300: #fca5a5; --blue-400: #f87171; --blue-500: #ef4444; --blue-600: #dc2626; --blue-700: #b91c1c; --blue-800: #991b1b; --blue-900: #7f1d1d;
+  --indigo-50: #fef2f2; --indigo-100: #fee2e2; --indigo-200: #fecaca; --indigo-300: #fca5a5; --indigo-400: #f87171; --indigo-500: #ef4444; --indigo-600: #dc2626; --indigo-700: #b91c1c; --indigo-800: #991b1b; --indigo-900: #7f1d1d;
+  --sky-50: #fef2f2; --sky-100: #fee2e2; --sky-200: #fecaca; --sky-300: #fca5a5; --sky-400: #f87171; --sky-500: #ef4444; --sky-600: #dc2626; --sky-700: #b91c1c; --sky-800: #991b1b; --sky-900: #7f1d1d;
 }
 
 [data-theme="light"] {
-  /* Surfaces — paper-white base, slightly tinted raised/card so cards have
-     definition without a hard shadow. */
-  --surface-base: #f8fafc;       /* slate-50,  page bg */
-  --surface-raised: #ffffff;     /* card containers */
-  --surface-card: #ffffff;       /* same as raised, kept distinct so we
-                                    can introduce a subtle tint later
-                                    without touching consumers */
-  --surface-hover: #eef2f7;      /* slate-100/200, hovered rows */
-  --surface-subtle: #f1f5f9;     /* slate-100, deeper tint */
+  /* Surfaces — light, high contrast background base to support black/dark red text visibility */
+  --surface-base: #ebeff5;
+  --surface-raised: #ffffff;
+  --surface-card: #ffffff;
+  --surface-hover: #cbd5e1;
+  --surface-subtle: #f1f5f9;
 
+  /* Borders / dividers */
   --surface-border: rgba(15, 23, 42, 0.12);
   --surface-divider: rgba(15, 23, 42, 0.06);
 
-  --fg-primary: #0f172a;         /* slate-900 */
-  --fg-secondary: #334155;       /* slate-700 */
-  --fg-muted: #64748b;           /* slate-500 */
-  --fg-subtle: #94a3b8;          /* slate-400 */
-  --fg-inverse: #f8fafc;
+  /* Foregrounds — black and dark red font color */
+  --fg-primary: #000000;
+  --fg-secondary: #8b0000;
+  --fg-muted: #991b1b;
+  --fg-subtle: #7f1d1d;
+  --fg-inverse: #ffffff;
 
   --background: var(--surface-base);
   --foreground: var(--fg-primary);
 
-  --selection-bg: rgba(37, 99, 235, 0.18);
-  --selection-fg: #0f172a;
+  --selection-bg: rgba(239, 68, 68, 0.18);
+  --selection-fg: #000000;
 
-  --scrollbar-thumb: rgba(15, 23, 42, 0.18);
-  --scrollbar-thumb-hover: rgba(15, 23, 42, 0.32);
+  --scrollbar-thumb: rgba(15, 23, 42, 0.15);
+  --scrollbar-thumb-hover: rgba(15, 23, 42, 0.28);
+
+  --brand-50: #fef2f2; --brand-100: #fee2e2; --brand-200: #fecaca; --brand-300: #fca5a5; --brand-400: #f87171; --brand-500: #ef4444; --brand-600: #dc2626; --brand-700: #b91c1c; --brand-800: #991b1b; --brand-900: #7f1d1d;
+  --blue-50: #fef2f2; --blue-100: #fee2e2; --blue-200: #fecaca; --blue-300: #fca5a5; --blue-400: #f87171; --blue-500: #ef4444; --blue-600: #dc2626; --blue-700: #b91c1c; --blue-800: #991b1b; --blue-900: #7f1d1d;
+  --indigo-50: #fef2f2; --indigo-100: #fee2e2; --indigo-200: #fecaca; --indigo-300: #fca5a5; --indigo-400: #f87171; --indigo-500: #ef4444; --indigo-600: #dc2626; --indigo-700: #b91c1c; --indigo-800: #991b1b; --indigo-900: #7f1d1d;
+  --sky-50: #fef2f2; --sky-100: #fee2e2; --sky-200: #fecaca; --sky-300: #fca5a5; --sky-400: #f87171; --sky-500: #ef4444; --sky-600: #dc2626; --sky-700: #b91c1c; --sky-800: #991b1b; --sky-900: #7f1d1d;
+}
+
+/* ── Global faint text remapping ─────────────────────────────────────────── */
+:root,
+[data-theme="light"],
+[data-theme="dark"] {
+  --text-faint-300: #8b0000;
+  --text-faint-400: #7f1d1d;
+  --text-faint-500: #000000;
+}
+
+.text-gray-300,
+.text-slate-300,
+.text-zinc-300 {
+  color: var(--text-faint-300) !important;
+}
+
+.text-gray-400,
+.text-slate-400,
+.text-zinc-400 {
+  color: var(--text-faint-400) !important;
+}
+
+.text-gray-500,
+.text-slate-500,
+.text-zinc-500 {
+  color: var(--text-faint-500) !important;
+}
+/* Escape hatch: many surfaces hardcode a dark background (code panes, log
+ * feeds, graph canvases) and stay dark islands in light mode. Faint text is
+ * correct there — darkening it would make it vanish — so restore Tailwind's
+ * defaults inside them. Re-scoping the variables (rather than out-specifying
+ * the rules above) means the element and its descendants resolve
+ * `var(--text-faint-*)` to the nearest value, which covers both
+ * `bg-gray-900 > .text-gray-400` and `class="bg-gray-900 text-gray-400"`.
+ *
+ * Only OPAQUE dark surfaces belong here. The translucent variants
+ * (`bg-gray-900/40`) composite against a light page to a mid-grey around
+ * #686d7a, where Tailwind's default #6b7280 lands at 1.07:1 — those panels are
+ * already unreadable in light mode before this rule exists, and darker text is
+ * the lesser evil. Fixing them means giving the panel a light surface, not
+ * tuning the text; they are tracked as pre-existing light-theme debt.
+ */
+[data-theme="light"]
+  :is(
+    .bg-black,
+    .bg-gray-800, .bg-gray-900, .bg-gray-950,
+    .bg-slate-800, .bg-slate-900, .bg-slate-950,
+    .bg-zinc-800, .bg-zinc-900, .bg-zinc-950,
+    .bg-neutral-800, .bg-neutral-900, .bg-neutral-950,
+    [class*="bg-[#0"], [class*="bg-[#1"]
+  ) {
+  --text-faint-300: #d1d5db;
+  --text-faint-400: #9ca3af;
+  --text-faint-500: #6b7280;
 }
 
 * {
@@ -119,6 +180,53 @@ body {
   font-feature-settings: "rlig" 1, "calt" 1;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  
+  /* Bold the content globally to maximize visual legibility and contrast */
+  font-weight: 500;
+  /* Increase the density of words across all pages (tighter lettering and line spaces) */
+  letter-spacing: -0.012em;
+  line-height: 1.38;
+}
+
+/* 
+ * Global word & data density overrides: 
+ * Reduces container paddings and flex/grid gaps slightly so more words fit on pages.
+ */
+.p-6 {
+  padding: 1.125rem !important;
+}
+.p-5 {
+  padding: 0.875rem !important;
+}
+.p-4 {
+  padding: 0.75rem !important;
+}
+.py-4 {
+  padding-top: 0.75rem !important;
+  padding-bottom: 0.75rem !important;
+}
+.py-3 {
+  padding-top: 0.5rem !important;
+  padding-bottom: 0.5rem !important;
+}
+.px-4 {
+  padding-left: 0.75rem !important;
+  padding-right: 0.75rem !important;
+}
+.gap-6 {
+  gap: 1.125rem !important;
+}
+.gap-4 {
+  gap: 0.75rem !important;
+}
+.gap-3 {
+  gap: 0.5rem !important;
+}
+.space-y-4 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 0.75rem !important;
+}
+.space-y-5 > :not([hidden]) ~ :not([hidden]) {
+  margin-top: 0.875rem !important;
 }
 
 ::selection {
@@ -147,7 +255,7 @@ body {
 
 /* Focus */
 :focus-visible {
-  outline: 2px solid rgb(59, 130, 246);
+  outline: 2px solid rgb(249, 115, 22);
   outline-offset: 2px;
   border-radius: 4px;
 }
@@ -331,6 +439,55 @@ code {
   animation: fade-in-up 480ms cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+/* ─── Network graph "edging" background ────────────────────────────────── */
+
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.3; filter: blur(4px); }
+  50% { opacity: 0.7; filter: blur(6px); }
+}
+
+@keyframes node-float {
+  0%, 100% { transform: translate(0, 0); }
+  25% { transform: translate(2px, -3px); }
+  50% { transform: translate(-1px, 2px); }
+  75% { transform: translate(3px, 1px); }
+}
+
+@keyframes edge-flow {
+  to { stroke-dashoffset: -40; }
+}
+
+@keyframes nav-slide-in {
+  from { opacity: 0; transform: translateX(-8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 4s ease-in-out infinite;
+}
+
+.animate-node-float {
+  animation: node-float 8s ease-in-out infinite;
+}
+
+.animate-edge-flow {
+  stroke-dasharray: 6 12;
+  animation: edge-flow 3s linear infinite;
+}
+
+.animate-nav-slide-in {
+  animation: nav-slide-in 300ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@keyframes pulse-slow {
+  0%, 100% { transform: scale(1) translate(0, 0); opacity: 0.9; }
+  50% { transform: scale(1.08) translate(2%, -1%); opacity: 0.7; }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 16s ease-in-out infinite;
+}
+
 .animate-aurora-shift {
   animation: aurora-shift var(--aurora-duration, 12s) ease-in-out infinite;
 }
@@ -359,24 +516,57 @@ code {
  */
 
 .velvet-root {
-  --velvet-surface-base: #0f0f14;
-  --velvet-surface-raised: #181820;
-  --velvet-surface-sunken: #0a0a0e;
-  --velvet-surface-overlay: #22222e;
-  --velvet-content-primary: #f0edf5;
-  --velvet-content-secondary: #c8c2d6;
-  --velvet-content-tertiary: #8e879e;
-  --velvet-emerald: #064e3b;
-  --velvet-emerald-light: #065f46;
-  --velvet-emerald-mint: #34d399;
-  --velvet-ruby: #9f1239;
-  --velvet-ruby-light: #be123c;
-  --velvet-ruby-soft: #fb7185;
-  --velvet-sapphire: #1e3a8a;
-  --velvet-sapphire-soft: #60a5fa;
-  --velvet-sapphire-softer: #93c5fd;
-  --velvet-border: rgba(176, 171, 186, 0.12);
-  --velvet-border-strong: rgba(176, 171, 186, 0.28);
+  --velvet-surface-base: #080808;
+  --velvet-surface-raised: #0e0e0e;
+  --velvet-surface-sunken: #050505;
+  --velvet-surface-overlay: #161616;
+  --velvet-content-primary: #f0e6e0;
+  --velvet-content-secondary: #d4c4bb;
+  --velvet-content-tertiary: #8a7a70;
+  --velvet-emerald: #7c2d12;
+  --velvet-emerald-light: #9a3412;
+  --velvet-emerald-mint: #fb923c;
+  --velvet-ruby: #991b1b;
+  --velvet-ruby-light: #ef4444;
+  --velvet-ruby-soft: #fca5a5;
+  --velvet-sapphire: #ea580c;
+  --velvet-sapphire-soft: #f97316;
+  --velvet-sapphire-softer: #ffedd5;
+  --velvet-border: rgba(255, 80, 40, 0.12);
+  --velvet-border-strong: rgba(255, 80, 40, 0.3);
+  --velvet-success: #34d399;
+  --velvet-warning: #fbbf24;
+  --velvet-error: #fb7185;
+  --velvet-info: #60a5fa;
+}
+
+[data-theme="light"] .velvet-root,
+[data-theme="light"].velvet-root {
+  --velvet-surface-base: var(--surface-base);
+  --velvet-surface-raised: var(--surface-raised);
+  --velvet-surface-sunken: var(--surface-subtle);
+  --velvet-surface-overlay: var(--surface-hover);
+  --velvet-content-primary: var(--fg-primary);
+  --velvet-content-secondary: var(--fg-secondary);
+  --velvet-content-tertiary: var(--fg-muted);
+  
+  --velvet-emerald: #b45309;
+  --velvet-emerald-light: #d97706;
+  --velvet-emerald-mint: #f59e0b;
+  --velvet-ruby: #b91c1c;
+  --velvet-ruby-light: #dc2626;
+  --velvet-ruby-soft: #ef4444;
+  --velvet-sapphire: #1d4ed8;
+  --velvet-sapphire-soft: #2563eb;
+  --velvet-sapphire-softer: #3b82f6;
+  
+  --velvet-border: var(--surface-border);
+  --velvet-border-strong: rgba(15, 23, 42, 0.25);
+  
+  --velvet-success: #15803d; /* highly readable dark green success text */
+  --velvet-warning: #b45309; /* highly readable dark orange warning text */
+  --velvet-error: #b91c1c;   /* highly readable dark red error text */
+  --velvet-info: #1d4ed8;    /* highly readable dark blue info text */
 }
 
 /* Tinted text-selection on landing surfaces so the cursor caret picks up
@@ -399,4 +589,17 @@ code {
   .velvet-root .velvet-glow {
     box-shadow: none !important;
   }
+}
+
+/* 
+ * Typography visibility enhancements (bold the content)
+ * Forces all text content elements to inherit extra bold weights and maximum rendering contrast.
+ */
+body, h1, h2, h3, h4, h5, h6, p, span, select, input, button, textarea, td, th, a, li, label, div {
+  font-weight: 700 !important;
+}
+
+/* Ensure strong and bold tags stand out even more on high density displays */
+strong, b, .font-bold {
+  font-weight: 700 !important;
 }

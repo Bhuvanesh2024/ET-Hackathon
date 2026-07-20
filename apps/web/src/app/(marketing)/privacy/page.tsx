@@ -5,18 +5,18 @@ import type { Metadata } from 'next';
  *
  * Split into two halves: the open-source self-hosted distribution (where we
  * collect nothing because we never see the bytes) and the managed waitlist
- * + marketing site at tryaisoc.com (where we do collect identity and
+ * + marketing site at trysecur.com (where we do collect identity and
  * traffic data and need to say so). Last-updated date is checked into the
  * page so a reader can match it against a specific commit.
  */
 
 export const metadata: Metadata = {
-  title: 'Privacy — AiSOC',
+  title: 'Privacy — SeCuR',
   description:
     'What we collect, why we collect it, and how to delete it — split between the self-hosted distribution (nothing) and the managed waitlist + marketing site (identity, traffic, and waitlist data).',
   alternates: { canonical: '/privacy' },
   openGraph: {
-    title: 'AiSOC privacy policy',
+    title: 'SeCuR privacy policy',
     description:
       'Self-hosted: we never see your data. Managed waitlist: identity + traffic + waitlist data. No third-party ad networks.',
     type: 'article',
@@ -29,15 +29,15 @@ const SECTIONS: Array<{ heading: string; body: string[] }> = [
   {
     heading: 'Self-hosted distribution',
     body: [
-      'The MIT-licensed AiSOC distribution runs entirely inside your environment. There is no phone-home, no telemetry endpoint, no opt-in analytics SDK, and no anonymous usage report shipped from your cluster back to us. When `AISOC_AIRGAPPED=true` the platform refuses to make outbound calls of any kind — including to LLM providers — so an air-gapped deployment can demonstrate the no-egress property by inspecting its own network.',
+      'The MIT-licensed SeCuR distribution runs entirely inside your environment. There is no phone-home, no telemetry endpoint, no opt-in analytics SDK, and no anonymous usage report shipped from your cluster back to us. When `SeCuR_AIRGAPPED=true` the platform refuses to make outbound calls of any kind — including to LLM providers — so an air-gapped deployment can demonstrate the no-egress property by inspecting its own network.',
       'You configure your own LLM provider (OpenAI, Anthropic, Azure, Bedrock, or a private gateway). Their privacy policy governs the prompts you choose to send them — we are not a party to that traffic.',
     ],
   },
   {
-    heading: 'Marketing site (tryaisoc.com)',
+    heading: 'Marketing site (trysecur.com)',
     body: [
       'Like every static site, our hosting provider records standard HTTP access logs (IP, user-agent, requested path, referrer, timestamp). We retain these for up to 30 days for abuse mitigation and then discard them. We do not run third-party ad networks, do not embed cross-site trackers, and do not sell or share access logs.',
-      'When you sign the managed waitlist we collect the fields you submit (work email, name, company, optional notes) and store them for the explicit purpose of contacting you about onboarding. We do not enrich, resell, or share that data. To delete your waitlist record, email privacy@tryaisoc.com from the address you signed up with and we will remove it within 14 days.',
+      'When you sign the managed waitlist we collect the fields you submit (work email, name, company, optional notes) and store them for the explicit purpose of contacting you about onboarding. We do not enrich, resell, or share that data. To delete your waitlist record, email privacy@trysecur.com from the address you signed up with and we will remove it within 14 days.',
     ],
   },
   {
@@ -49,13 +49,13 @@ const SECTIONS: Array<{ heading: string; body: string[] }> = [
   {
     heading: 'Children',
     body: [
-      'AiSOC is a B2B security product. We do not direct it at children under 16 and do not knowingly collect data from them.',
+      'SeCuR is a B2B security product. We do not direct it at children under 16 and do not knowingly collect data from them.',
     ],
   },
   {
     heading: 'Contact',
     body: [
-      'Privacy questions and deletion requests: privacy@tryaisoc.com. Security disclosures: security@tryaisoc.com (see SECURITY.md for PGP keys and the disclosure window). General contact: hello@tryaisoc.com.',
+      'Privacy questions and deletion requests: privacy@trysecur.com. Security disclosures: security@trysecur.com (see SECURITY.md for PGP keys and the disclosure window). General contact: hello@trysecur.com.',
     ],
   },
 ];

@@ -12,7 +12,7 @@ import { EmptyState, EmptyStateIcons } from '@/components/ui/EmptyState';
 import { ErrorState } from '@/components/ui/ErrorState';
 import { SavedViewsBar } from '@/components/saved-views/SavedViewsBar';
 
-// Wave 1 of the AiSOC v6 capability roadmap. The "entities" tab renders the
+// Wave 1 of the SeCuR v6 capability roadmap. The "entities" tab renders the
 // rolled-up Risk-Based Alerting queue — alerts contribute time-decayed risk
 // points to the entities they touch, and the queue surfaces those entities
 // (not the raw alerts) to the analyst. The "alerts" tab keeps the legacy
@@ -30,19 +30,19 @@ type ViewMode = 'entities' | 'alerts';
 // ─── Config ───────────────────────────────────────────────────────────────────
 
 const SEVERITY_CONFIG = {
-  critical: { label: 'Critical', dot: 'bg-red-500', text: 'text-red-400', bg: 'bg-red-500/10 border-red-500/20' },
-  high: { label: 'High', dot: 'bg-orange-500', text: 'text-orange-400', bg: 'bg-orange-500/10 border-orange-500/20' },
-  medium: { label: 'Medium', dot: 'bg-yellow-500', text: 'text-yellow-400', bg: 'bg-yellow-500/10 border-yellow-500/20' },
-  low: { label: 'Low', dot: 'bg-blue-500', text: 'text-blue-400', bg: 'bg-blue-500/10 border-blue-500/20' },
-  info: { label: 'Info', dot: 'bg-gray-500', text: 'text-gray-400', bg: 'bg-gray-500/10 border-gray-500/20' },
+  critical: { label: 'Critical', dot: 'bg-red-500', text: 'text-red-600 dark:text-red-400', bg: 'bg-red-500/10 border-red-500/30' },
+  high: { label: 'High', dot: 'bg-orange-500', text: 'text-brand-600 dark:text-brand-400', bg: 'bg-brand-500/10 border-brand-500/30' },
+  medium: { label: 'Medium', dot: 'bg-yellow-500', text: 'text-yellow-600 dark:text-yellow-400', bg: 'bg-yellow-500/10 border-yellow-500/30' },
+  low: { label: 'Low', dot: 'bg-blue-500', text: 'text-blue-600 dark:text-blue-400', bg: 'bg-blue-500/10 border-blue-500/30' },
+  info: { label: 'Info', dot: 'bg-gray-500', text: 'text-fg-secondary', bg: 'bg-surface-subtle border-surface-border' },
 };
 
 const STATUS_CONFIG = {
-  new: { label: 'New', color: 'text-purple-400 bg-purple-500/10 border-purple-500/20' },
-  triaged: { label: 'Triaged', color: 'text-cyan-400 bg-cyan-500/10 border-cyan-500/20' },
-  investigating: { label: 'Investigating', color: 'text-blue-400 bg-blue-500/10 border-blue-500/20' },
-  resolved: { label: 'Resolved', color: 'text-green-400 bg-green-500/10 border-green-500/20' },
-  false_positive: { label: 'False Positive', color: 'text-gray-400 bg-gray-500/10 border-gray-500/20' },
+  new: { label: 'New', color: 'text-purple-600 dark:text-purple-400 bg-purple-500/10 border-purple-500/30' },
+  triaged: { label: 'Triaged', color: 'text-cyan-600 dark:text-cyan-400 bg-cyan-500/10 border-cyan-500/30' },
+  investigating: { label: 'Investigating', color: 'text-blue-600 dark:text-blue-400 bg-blue-500/10 border-blue-500/30' },
+  resolved: { label: 'Resolved', color: 'text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 border-emerald-500/30' },
+  false_positive: { label: 'False Positive', color: 'text-fg-muted bg-surface-subtle border-surface-border' },
 };
 
 // ─── Mock Data ────────────────────────────────────────────────────────────────
@@ -91,9 +91,9 @@ const MOCK_ALERTS: Alert[] = Array.from({ length: 25 }, (_, i): Alert => {
 // analyst can spot low-confidence alerts at a glance without clicking through.
 // Click-through still goes to AlertDetailView for the full evidence chain.
 const CONFIDENCE_ROW_CONFIG: Record<ConfidenceLabel, { label: string; cls: string }> = {
-  high: { label: 'HIGH', cls: 'text-emerald-400 bg-emerald-500/10 border-emerald-500/20' },
-  medium: { label: 'MED', cls: 'text-yellow-400 bg-yellow-500/10 border-yellow-500/20' },
-  low: { label: 'LOW', cls: 'text-gray-400 bg-gray-500/10 border-gray-500/20' },
+  high: { label: 'HIGH', cls: 'text-emerald-600 dark:text-emerald-400 bg-emerald-500/10 border-emerald-500/30' },
+  medium: { label: 'MED', cls: 'text-yellow-600 dark:text-yellow-400 bg-yellow-500/10 border-yellow-500/30' },
+  low: { label: 'LOW', cls: 'text-fg-muted bg-surface-subtle border-surface-border' },
 };
 
 function ConfidencePill({ label }: { label: ConfidenceLabel }) {
@@ -146,41 +146,41 @@ function FiltersBar({
   const statuses = ['all', 'new', 'investigating', 'resolved', 'false_positive'] as const;
 
   return (
-    <div className="flex items-center gap-3 flex-wrap py-3 px-4 bg-gray-900/40 border border-gray-800/60 rounded-xl">
+    <div className="flex items-center gap-3 flex-wrap py-3 px-4 bg-surface-card border border-surface-border rounded-xl">
       <div className="flex items-center gap-1">
         {severities.map((s) => (
           <button
             key={s}
             onClick={() => onChange({ ...filters, severity: s === 'all' ? undefined : s, page: 1 })}
             className={clsx(
-              'text-xs px-2.5 py-1 rounded-lg transition-colors capitalize',
+              'text-xs px-2.5 py-1 rounded-lg transition-colors capitalize border border-transparent',
               (s === 'all' && !filters.severity) || filters.severity === s
-                ? 'bg-blue-600 text-white'
-                : 'text-gray-500 hover:text-gray-300 hover:bg-gray-800/60'
+                ? 'bg-blue-600 text-white border-blue-600'
+                : 'text-fg-muted hover:text-fg-primary hover:bg-surface-hover'
             )}
           >
             {s}
           </button>
         ))}
       </div>
-      <div className="w-px h-4 bg-gray-700" />
+      <div className="w-px h-4 bg-surface-divider" />
       <div className="flex items-center gap-1">
         {statuses.map((s) => (
           <button
             key={s}
             onClick={() => onChange({ ...filters, status: s === 'all' ? undefined : s, page: 1 })}
             className={clsx(
-              'text-xs px-2.5 py-1 rounded-lg transition-colors',
+              'text-xs px-2.5 py-1 rounded-lg transition-colors border border-transparent',
               (s === 'all' && !filters.status) || filters.status === s
-                ? 'bg-gray-700 text-gray-200'
-                : 'text-gray-500 hover:text-gray-300 hover:bg-gray-800/60'
+                ? 'bg-surface-subtle border-surface-border text-fg-secondary'
+                : 'text-fg-muted hover:text-fg-primary hover:bg-surface-hover'
             )}
           >
             {s === 'all' ? 'All status' : s.replace('_', ' ')}
           </button>
         ))}
       </div>
-      <span className="ml-auto text-xs text-gray-600">{total} total</span>
+      <span className="ml-auto text-xs text-fg-subtle">{total} total</span>
     </div>
   );
 }
@@ -213,29 +213,29 @@ function AlertRow({
       }}
       aria-current={selected ? 'true' : undefined}
       className={clsx(
-        'flex items-center gap-4 px-4 py-3 transition-colors border-b border-gray-800/40 last:border-0 border-l-2',
+        'flex items-center gap-4 px-4 py-3 transition-colors border-b border-surface-divider last:border-0 border-l-2',
         selected
-          ? 'border-l-blue-500 bg-blue-500/5 hover:bg-blue-500/10'
-          : 'border-l-transparent hover:bg-gray-800/20',
+          ? 'border-l-blue-500 bg-blue-500/5 dark:bg-blue-500/10 hover:bg-blue-500/10'
+          : 'border-l-transparent hover:bg-surface-hover/30',
       )}
     >
       <SeverityDot severity={alert.severity} />
 
       <div className="flex-1 min-w-0">
         <div className="flex items-center gap-2">
-          <p className="text-sm text-gray-200 truncate hover:text-white">{alert.title}</p>
+          <p className="text-sm text-fg-primary truncate hover:text-brand-500">{alert.title}</p>
           {alert.mitreAttack && alert.mitreAttack.length > 0 && (
-            <span className="text-xs bg-orange-500/10 text-orange-400 border border-orange-500/20 px-1.5 py-0.5 rounded shrink-0">
+            <span className="text-xs bg-orange-500/10 text-orange-600 dark:text-orange-400 border border-orange-500/30 px-1.5 py-0.5 rounded shrink-0">
               {alert.mitreAttack[0].techniqueId}
             </span>
           )}
         </div>
         <div className="flex items-center gap-2 mt-0.5">
-          <span className="text-xs text-gray-600">{alert.source}</span>
+          <span className="text-xs text-fg-subtle">{alert.source}</span>
           {alert.assignee && (
             <>
-              <span className="text-gray-700">·</span>
-              <span className="text-xs text-gray-600">{alert.assignee}</span>
+              <span className="text-fg-muted">·</span>
+              <span className="text-xs text-fg-subtle">{alert.assignee}</span>
             </>
           )}
         </div>
@@ -245,7 +245,7 @@ function AlertRow({
         {alert.confidenceLabel && <ConfidencePill label={alert.confidenceLabel} />}
         <SeverityBadge severity={alert.severity} />
         <StatusBadge status={alert.status} />
-        <span className="text-xs text-gray-600 w-24 text-right" suppressHydrationWarning>
+        <span className="text-xs text-fg-subtle w-24 text-right" suppressHydrationWarning>
           {formatDistanceToNow(new Date(alert.createdAt), { addSuffix: true })}
         </span>
       </div>
@@ -292,8 +292,8 @@ export function AlertsView() {
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-xl font-semibold text-gray-100">Alerts</h1>
-          <p className="text-sm text-gray-500 mt-0.5">
+          <h1 className="text-xl font-semibold text-fg-primary">Alerts</h1>
+          <p className="text-sm text-fg-muted mt-0.5">
             {viewMode === 'entities'
               ? 'Risk-Based Alerting · entity-centric triage queue'
               : 'Real-time security event monitoring and triage'}
@@ -303,7 +303,7 @@ export function AlertsView() {
           <div
             role="tablist"
             aria-label="View mode"
-            className="inline-flex items-center bg-gray-900/60 border border-gray-800/60 rounded-lg p-0.5"
+            className="inline-flex items-center bg-surface-subtle/60 border border-surface-border rounded-lg p-0.5"
           >
             <button
               type="button"
@@ -314,7 +314,7 @@ export function AlertsView() {
                 'text-xs px-3 py-1.5 rounded-md transition-colors',
                 viewMode === 'entities'
                   ? 'bg-blue-600 text-white'
-                  : 'text-gray-400 hover:text-gray-200',
+                  : 'text-fg-muted hover:text-fg-primary',
               )}
             >
               Entities
@@ -325,10 +325,10 @@ export function AlertsView() {
               aria-selected={viewMode === 'alerts'}
               onClick={() => setViewMode('alerts')}
               className={clsx(
-                'text-xs px-3 py-1.5 rounded-md transition-colors',
+                'text-xs px-3 py-1.5 rounded-md transition-colors border border-transparent',
                 viewMode === 'alerts'
-                  ? 'bg-gray-700 text-gray-100'
-                  : 'text-gray-400 hover:text-gray-200',
+                  ? 'bg-surface-subtle border-surface-border text-fg-secondary'
+                  : 'text-fg-muted hover:text-fg-primary',
               )}
             >
               Alerts
@@ -338,11 +338,11 @@ export function AlertsView() {
             <button
               disabled
               title="Manual alert creation is planned for v1.1"
-              className="bg-gray-700 text-gray-400 text-sm px-4 py-2 rounded-lg cursor-not-allowed select-none"
+              className="bg-surface-subtle text-fg-muted border border-surface-border text-sm px-4 py-2 rounded-lg cursor-not-allowed select-none"
             >
               + Create Alert
             </button>
-            <span className="text-xs font-medium rounded-full bg-amber-500/15 text-amber-400 border border-amber-500/30 px-2 py-0.5">
+            <span className="text-xs font-medium rounded-full bg-amber-500/15 text-amber-600 dark:text-amber-400 border border-amber-500/30 px-2 py-0.5">
               Planned for v1.1
             </span>
           </div>
@@ -402,13 +402,13 @@ function AlertsTable({
       {/* Stats strip (full width) */}
       <div className="grid grid-cols-4 gap-3">
         {[
-          { label: 'Total', value: total, color: 'text-gray-200' },
-          { label: 'Critical', value: critCount, color: 'text-red-400' },
-          { label: 'High', value: highCount, color: 'text-orange-400' },
-          { label: 'Unresolved', value: newCount, color: 'text-purple-400' },
+          { label: 'Total', value: total, color: 'text-fg-primary' },
+          { label: 'Critical', value: critCount, color: 'text-red-600 dark:text-red-400' },
+          { label: 'High', value: highCount, color: 'text-brand-600 dark:text-brand-400' },
+          { label: 'Unresolved', value: newCount, color: 'text-purple-600 dark:text-purple-400' },
         ].map((stat) => (
-          <div key={stat.label} className="bg-gray-900/60 border border-gray-800/60 rounded-xl px-4 py-3">
-            <p className="text-xs text-gray-500">{stat.label}</p>
+          <div key={stat.label} className="bg-surface-card border border-surface-border rounded-xl px-4 py-3">
+            <p className="text-xs text-fg-muted">{stat.label}</p>
             <p className={clsx('text-2xl font-bold mt-1', stat.color)}>{stat.value}</p>
           </div>
         ))}
@@ -492,12 +492,12 @@ function AlertsTableGrid({
   onFilterChange: (f: AlertFilters) => void;
 }) {
   return (
-    <div className="bg-gray-900/60 border border-gray-800/60 rounded-xl overflow-hidden">
-      <div className="flex items-center px-4 py-2 border-b border-gray-800/60 bg-gray-900/80">
-        <span className="text-xs text-gray-500 flex-1 pl-2">ALERT</span>
-        <span className="text-xs text-gray-500 w-20">SEVERITY</span>
-        <span className="text-xs text-gray-500 w-24">STATUS</span>
-        <span className="text-xs text-gray-500 w-24 text-right">TIME</span>
+    <div className="bg-surface-card border border-surface-border rounded-xl overflow-hidden">
+      <div className="flex items-center px-4 py-2 border-b border-surface-divider bg-surface-subtle">
+        <span className="text-xs text-fg-subtle flex-1 pl-2 font-medium">ALERT</span>
+        <span className="text-xs text-fg-subtle w-20 font-medium">SEVERITY</span>
+        <span className="text-xs text-fg-subtle w-24 font-medium">STATUS</span>
+        <span className="text-xs text-fg-subtle w-24 text-right font-medium">TIME</span>
       </div>
 
       {isLoading ? (
@@ -569,13 +569,13 @@ function AlertsPagination({
   onFilterChange: (f: AlertFilters) => void;
 }) {
   return (
-    <div className="flex items-center justify-between text-xs text-gray-500">
+    <div className="flex items-center justify-between text-xs text-fg-subtle">
       <span>Showing {alerts.length} of {total} alerts</span>
       <div className="flex items-center gap-1">
         <button
           onClick={() => onFilterChange({ ...filters, page: Math.max(1, (filters.page || 1) - 1) })}
           disabled={(filters.page || 1) <= 1}
-          className="px-2 py-1 rounded bg-gray-800 hover:bg-gray-700 disabled:opacity-40 disabled:cursor-not-allowed"
+          className="px-2 py-1 rounded bg-surface-subtle border border-surface-border text-fg-secondary hover:bg-surface-hover disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
         >
           Prev
         </button>
@@ -583,7 +583,7 @@ function AlertsPagination({
         <button
           onClick={() => onFilterChange({ ...filters, page: (filters.page || 1) + 1 })}
           disabled={alerts.length < (filters.pageSize || 25)}
-          className="px-2 py-1 rounded bg-gray-800 hover:bg-gray-700 disabled:opacity-40 disabled:cursor-not-allowed"
+          className="px-2 py-1 rounded bg-surface-subtle border border-surface-border text-fg-secondary hover:bg-surface-hover disabled:opacity-40 disabled:cursor-not-allowed transition-colors"
         >
           Next
         </button>

@@ -1,16 +1,16 @@
 'use client';
 
 /**
- * "Run AiSOC where your data is allowed to live" — `deploy` section
+ * "Run SeCuR where your data is allowed to live" — `deploy` section
  * from §6.10 of the brief.
  *
  * Three deploy-path cards in a 3-up grid (single column below `md`).
  *
- *   1. Managed (waitlist) — host on tryaisoc.com.
+ *   1. Managed (waitlist) — host on trysecur.com.
  *   2. Self-host (recommended) — Render / Docker / Fly.io / Helm /
  *      AWS Terraform. The middle card is highlighted via a thicker
  *      emerald border + the existing emerald shadow-glow.
- *   3. Sovereign / air-gap — `AISOC_AIRGAPPED=true`, Ollama sidecar.
+ *   3. Sovereign / air-gap — `SeCuR_AIRGAPPED=true`, Ollama sidecar.
  *
  * Each card exposes the same four-line stat strip (Time to live / LLM /
  * Residency / Body) so a buyer can scan horizontally without
@@ -67,7 +67,7 @@ const OPTIONS: ReadonlyArray<DeployOption> = [
     llm: 'Local Ollama · BYO LiteLLM',
     residency: 'Operator-defined',
     body:
-      'Set AISOC_AIRGAPPED=true and the platform refuses every outbound call. The Ollama sidecar ships a pinned local model so the demo seed runs end-to-end with zero external calls.',
+      'Set SeCuR_AIRGAPPED=true and the platform refuses every outbound call. The Ollama sidecar ships a pinned local model so the demo seed runs end-to-end with zero external calls.',
     cta: { label: 'Read the air-gap guide', href: '/sovereign' },
   },
 ];
@@ -168,7 +168,7 @@ export function DeployOptions() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-velvet-emerald-mint">
-            Run AiSOC where your data is allowed to live
+            Run SeCuR where your data is allowed to live
           </p>
           <h2
             id="deploy-heading"

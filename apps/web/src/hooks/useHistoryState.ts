@@ -54,13 +54,13 @@ export function useHistoryState<T>(
 
   const [present, setPresent] = useState<T>(initial);
   // Stacks live in refs to keep referential stability for the controls
-  // object across renders. We bump `version` to force re-render when stack
-  // sizes change so `canUndo` / `canRedo` flip correctly.
+  // object across renders.
   const past = useRef<T[]>([]);
   const future = useRef<T[]>([]);
-  const [, bump] = useState(0);
-
-  const forceRerender = useCallback(() => bump((v) => v + 1), []);
+  
+  // Track stack sizes in state to avoid accessing refs during render
+  const [pastSize, setPastSize] = useState(0);
+  const [futureSize, setFutureSize] = useState(0);
 
   const set = useCallback(
     (next: T | ((prev: T) => T)) => {
@@ -75,11 +75,12 @@ export function useHistoryState<T>(
           past.current = past.current.slice(past.current.length - limit);
         }
         future.current = [];
-        forceRerender();
+        setPastSize(past.current.length);
+        setFutureSize(0);
         return resolved;
       });
     },
-    [forceRerender, limit],
+    [limit],
   );
 
   const replace = useCallback(
@@ -98,11 +99,12 @@ export function useHistoryState<T>(
     past.current = past.current.slice(0, past.current.length - 1);
     setPresent((curr) => {
       future.current = [curr, ...future.current];
+      setFutureSize(future.current.length);
       return previous;
     });
-    forceRerender();
+    setPastSize(past.current.length);
     return true;
-  }, [forceRerender]);
+  }, []);
 
   const redo = useCallback((): boolean => {
     if (future.current.length === 0) {
@@ -115,20 +117,22 @@ export function useHistoryState<T>(
       if (past.current.length > limit) {
         past.current = past.current.slice(past.current.length - limit);
       }
+      setPastSize(past.current.length);
       return next;
     });
-    forceRerender();
+    setFutureSize(future.current.length);
     return true;
-  }, [forceRerender, limit]);
+  }, [limit]);
 
   const reset = useCallback(
     (next: T) => {
       past.current = [];
       future.current = [];
       setPresent(next);
-      forceRerender();
+      setPastSize(0);
+      setFutureSize(0);
     },
-    [forceRerender],
+    [],
   );
 
   const controls: HistoryControls<T> = {
@@ -137,10 +141,10 @@ export function useHistoryState<T>(
     undo,
     redo,
     reset,
-    canUndo: past.current.length > 0,
-    canRedo: future.current.length > 0,
-    pastSize: past.current.length,
-    futureSize: future.current.length,
+    canUndo: pastSize > 0,
+    canRedo: futureSize > 0,
+    pastSize,
+    futureSize,
   };
 
   return [present, controls];

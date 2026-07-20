@@ -162,7 +162,7 @@ export function InvestigationLedger({
   // ─── Run detail (includes per-model cost breakdown) ──────────────────────
   // Pulled separately from the run-list summary because `model_costs` is only
   // populated once the agents service has flushed its `CostTracker` to the
-  // `aisoc_run_costs` table, which can lag the run-summary row by a heartbeat.
+  // `SeCuR_run_costs` table, which can lag the run-summary row by a heartbeat.
   // Refresh while live so the breakdown materializes as soon as it's there.
   const { data: runDetail } = useSWR<LedgerRunDetail>(
     resolvedRunId ? ['ledger.run', resolvedRunId] : null,
@@ -271,7 +271,7 @@ export function InvestigationLedger({
       const url = URL.createObjectURL(blob);
       const a = document.createElement('a');
       a.href = url;
-      a.download = `aisoc-ledger-${detail.case_id}-${detail.id}.json`;
+      a.download = `SeCuR-ledger-${detail.case_id}-${detail.id}.json`;
       document.body.appendChild(a);
       a.click();
       document.body.removeChild(a);
@@ -391,7 +391,7 @@ export function InvestigationLedger({
       {activeRun && <RunSummaryCard run={activeRun} eventCount={events?.length ?? 0} />}
 
       {/* Per-model cost breakdown — only renders once at least one row has
-          flushed to `aisoc_run_costs`. Pre-cost-telemetry runs (and runs that
+          flushed to `SeCuR_run_costs`. Pre-cost-telemetry runs (and runs that
           never invoked an LLM) intentionally render nothing. */}
       {runDetail && runDetail.model_costs.length > 0 && (
         <ModelCostsCard costs={runDetail.model_costs} />

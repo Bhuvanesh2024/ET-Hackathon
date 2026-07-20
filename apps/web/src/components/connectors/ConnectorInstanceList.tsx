@@ -8,13 +8,14 @@
  * place. This component only knows how to render a `Connector[]` and emit
  * action callbacks (test, delete) when the operator clicks a row.
  *
- * Layout follows the rest of the AiSOC dashboard: 3-up grid on wide
+ * Layout follows the rest of the SeCuR dashboard: 3-up grid on wide
  * screens, with a trailing "Add Connector" tile that the parent wires to
  * the `AddConnectorModal`. Empty state replaces the grid entirely so a
  * fresh tenant gets a useful onboarding nudge instead of just the
  * dashed placeholder card.
  */
 
+import { useState } from 'react';
 import { clsx } from 'clsx';
 import { EmptyState } from '@/components/ui/EmptyState';
 import { SkeletonCard } from '@/components/ui/Skeleton';
@@ -63,9 +64,9 @@ const STATUS_CONFIG: Record<
   },
 };
 
-function formatLastSync(ts?: string): string {
+function formatLastSync(now: number, ts?: string): string {
   if (!ts) return 'never';
-  const diff = Date.now() - new Date(ts).getTime();
+  const diff = now - new Date(ts).getTime();
   if (Number.isNaN(diff)) return 'never';
   const mins = Math.floor(diff / 60000);
   if (mins < 1) return 'just now';
@@ -141,6 +142,7 @@ function ConnectorCard({
   onConfigure,
   onDelete,
 }: ConnectorCardProps) {
+  const [now] = useState(() => Date.now());
   const statusCfg = STATUS_CONFIG[connector.status] ?? STATUS_CONFIG.configuring;
   const alertCount = connector.alertCount ?? connector.alertsIngested ?? 0;
   const eventsDropped = connector.eventsDropped ?? 0;
@@ -150,7 +152,7 @@ function ConnectorCard({
   const driftRemoved = drift?.removed?.length ?? 0;
   const driftRecent =
     driftAt &&
-    Date.now() - new Date(driftAt).getTime() < 24 * 60 * 60 * 1000;
+    now - new Date(driftAt).getTime() < 24 * 60 * 60 * 1000;
 
   // Compose the drift tooltip lazily — only the schema-drift sentinel emits a
   // diff so we keep the UI quiet when nothing has changed.
@@ -299,7 +301,7 @@ function ConnectorCard({
         <div className="bg-gray-800/60 rounded-lg p-2">
           <p className="text-xs text-gray-500">Last sync</p>
           <p className="text-sm font-medium text-gray-300">
-            {formatLastSync(connector.lastSync)}
+            {formatLastSync(now, connector.lastSync)}
           </p>
         </div>
       </div>
@@ -405,7 +407,7 @@ export function ConnectorInstanceList({
           </svg>
         }
         title="No connectors yet"
-        description="Connect your first security tool to start ingesting alerts. Credentials are encrypted at rest with the AiSOC vault."
+        description="Connect your first security tool to start ingesting alerts. Credentials are encrypted at rest with the SeCuR vault."
         action={
           <button
             type="button"

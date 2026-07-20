@@ -11,6 +11,8 @@ Usage:
     python scripts/ingest_cisa_kev.py --limit 50           # ingest first 50 entries
     python scripts/ingest_cisa_kev.py --recent 30          # only entries added in last 30 days
     python scripts/ingest_cisa_kev.py --api-url http://localhost:8000  # custom API URL
+    python scripts/ingest_cisa_kev.py --offline            # use the bundled sample catalog
+    python scripts/ingest_cisa_kev.py --from-file PATH     # use a local catalog JSON
 
 AiSOC — open-source AI Security Operations Center (MIT License)
 """
@@ -22,6 +24,7 @@ import json
 import sys
 import uuid
 from datetime import UTC, datetime, timedelta
+from pathlib import Path
 from typing import Any
 
 import httpx
@@ -34,6 +37,11 @@ if sys.stdout.encoding and sys.stdout.encoding.lower() != "utf-8":
 # ─── Constants ────────────────────────────────────────────────────────────────
 
 CISA_KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
+# Offline sample of the catalog above — real entries, real schema, curated subset.
+# Keeps demos and tests reproducible without reaching out to cisa.gov.
+SAMPLE_CATALOG_PATH = (
+    Path(__file__).resolve().parent.parent / "examples" / "datasets" / "cisa-kev-catalog-sample.json"
+)
 DEFAULT_API_URL = "http://localhost:8000"
 DEFAULT_INGEST_URL = "http://localhost:8083"
 BATCH_SIZE = 25
@@ -176,6 +184,14 @@ def kev_to_alert_event(entry: dict[str, Any]) -> dict[str, Any]:
     }
 
 
+def _describe_catalog(data: dict[str, Any], origin: str) -> dict[str, Any]:
+    count = data.get("count", len(data.get("vulnerabilities", [])))
+    version = data.get("catalogVersion", "unknown")
+    released = data.get("dateReleased", "unknown")
+    print(f"✅ {origin} catalog v{version} (released {released}) — {count} vulnerabilities")
+    return data
+
+
 def fetch_kev_catalog(url: str = CISA_KEV_URL) -> dict[str, Any]:
     """Fetch the full CISA KEV catalog."""
     print(f"📡 Fetching CISA KEV catalog from {url}...")
@@ -183,11 +199,22 @@ def fetch_kev_catalog(url: str = CISA_KEV_URL) -> dict[str, Any]:
         resp = client.get(url)
         resp.raise_for_status()
         data = resp.json()
-    count = data.get("count", len(data.get("vulnerabilities", [])))
-    version = data.get("catalogVersion", "unknown")
-    released = data.get("dateReleased", "unknown")
-    print(f"✅ Fetched catalog v{version} (released {released}) — {count} vulnerabilities")
-    return data
+    return _describe_catalog(data, "Fetched")
+
+
+def load_kev_catalog(path: Path) -> dict[str, Any]:
+    """Load a KEV catalog from a local JSON file (same schema as the CISA feed)."""
+    print(f"📂 Loading CISA KEV catalog from {path}...")
+    if not path.is_file():
+        print(f"❌ Catalog file not found: {path}")
+        sys.exit(1)
+    try:
+        with open(path, encoding="utf-8") as f:
+            data = json.load(f)
+    except json.JSONDecodeError as exc:
+        print(f"❌ Catalog file is not valid JSON: {exc}")
+        sys.exit(1)
+    return _describe_catalog(data, "Loaded")
 
 
 def filter_entries(
@@ -228,7 +255,10 @@ def submit_to_api(
 
     ingest_body_base = {
         "connector_id": "cisa-kev-feed",
-        "connector_type": "threat_intel",
+        # Matches the cisa_kev profile in services/ingest (OCSF 2002 Vulnerability
+        # Finding). An unknown type falls back to a generic Network Activity
+        # profile with no severity map, and fusion drops the events as unpromotable.
+        "connector_type": "cisa_kev",
     }
 
     for url, service in urls_to_try:
@@ -341,10 +371,28 @@ def main() -> None:
         default=DEFAULT_TENANT_ID,
         help="Tenant ID for multi-tenant deployments",
     )
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument(
+        "--from-file",
+        metavar="PATH",
+        type=Path,
+        default=None,
+        help="Read the catalog from a local JSON file instead of fetching from CISA",
+    )
+    source.add_argument(
+        "--offline",
+        action="store_true",
+        help=f"Use the bundled sample catalog ({SAMPLE_CATALOG_PATH.name}) instead of fetching",
+    )
     args = parser.parse_args()
 
-    # Fetch
-    catalog = fetch_kev_catalog()
+    # Source: local file, bundled sample, or the live CISA feed
+    if args.from_file is not None:
+        catalog = load_kev_catalog(args.from_file)
+    elif args.offline:
+        catalog = load_kev_catalog(SAMPLE_CATALOG_PATH)
+    else:
+        catalog = fetch_kev_catalog()
     entries = catalog.get("vulnerabilities", [])
 
     if not entries:

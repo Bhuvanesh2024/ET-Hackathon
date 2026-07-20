@@ -1,5 +1,5 @@
 /**
- * T3.8 — AiSOC console Card primitive.
+ * T3.8 — SeCuR console Card primitive.
  *
  * Cards live everywhere on the console (KPI tiles, gallery items,
  * incident panes). Codifying the four-corner anatomy here makes it
@@ -16,9 +16,9 @@ import type { HTMLAttributes, ReactNode } from 'react';
 export type CardElevation = 'flat' | 'raised' | 'inset';
 
 const ELEVATION_CLASSES: Record<CardElevation, string> = {
-  flat: 'bg-gray-900/40 border border-gray-800/60',
-  raised: 'bg-gray-900/70 border border-gray-800 shadow-md shadow-black/30',
-  inset: 'bg-gray-950/60 border border-gray-800/40 shadow-inner shadow-black/30',
+  flat: 'bg-surface-card/45 backdrop-blur-md border border-surface-border transition-all duration-300 hover:border-brand-500/30 hover:shadow-glow-brand-sm',
+  raised: 'bg-surface-raised/80 backdrop-blur-lg border border-surface-border shadow-lg shadow-black/40 hover:-translate-y-0.5 transition-all duration-300 hover:border-brand-500/40 hover:shadow-glow-brand-md',
+  inset: 'bg-surface-subtle/50 border border-surface-border shadow-inner shadow-black/40',
 };
 
 export interface CardProps extends HTMLAttributes<HTMLDivElement> {
@@ -71,9 +71,9 @@ export function CardHeader({
     <div className={clsx('flex items-start justify-between gap-3 mb-3', className)} {...rest}>
       {children ?? (
         <div className="min-w-0">
-          {title && <h3 className="text-sm font-semibold text-gray-100">{title}</h3>}
+          {title && <h3 className="text-sm font-semibold text-fg-primary">{title}</h3>}
           {description && (
-            <p className="mt-0.5 text-xs text-gray-500">{description}</p>
+            <p className="mt-0.5 text-xs text-fg-subtle">{description}</p>
           )}
         </div>
       )}
@@ -83,14 +83,14 @@ export function CardHeader({
 }
 
 export function CardBody({ className, ...rest }: HTMLAttributes<HTMLDivElement>) {
-  return <div className={clsx('text-sm text-gray-300', className)} {...rest} />;
+  return <div className={clsx('text-sm text-fg-secondary', className)} {...rest} />;
 }
 
 export function CardFooter({ className, ...rest }: HTMLAttributes<HTMLDivElement>) {
   return (
     <div
       className={clsx(
-        'mt-4 flex items-center justify-end gap-2 border-t border-gray-800/60 pt-3',
+        'mt-4 flex items-center justify-end gap-2 border-t border-surface-divider pt-3',
         className,
       )}
       {...rest}

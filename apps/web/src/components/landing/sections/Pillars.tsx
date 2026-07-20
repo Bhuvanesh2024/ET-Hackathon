@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * "What makes AiSOC different" — `pillars` section from §6.6 of the
+ * "What makes SeCuR different" — `pillars` section from §6.6 of the
  * brief. Four differentiation cards in a 2×2 grid above `md`, single
  * column below.
  *
@@ -164,7 +164,7 @@ export function Pillars() {
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
           <p className="text-xs font-semibold uppercase tracking-[0.18em] text-velvet-emerald-mint">
-            What makes AiSOC different
+            What makes SeCuR different
           </p>
           <h2
             id="pillars-heading"

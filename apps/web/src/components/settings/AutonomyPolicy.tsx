@@ -139,7 +139,7 @@ export function AutonomyPolicyPanel() {
             </code>
             . Tenant overrides written here are stored in{' '}
             <code className="font-mono text-gray-400">
-              aisoc_autonomy_thresholds
+              SeCuR_autonomy_thresholds
             </code>{' '}
             and read on the next investigation.
           </p>

@@ -79,7 +79,7 @@ export function TopBar({ demoOffset = false }: TopBarProps) {
           .split('-')
           .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
           .join(' ')
-      : 'AiSOC';
+      : 'SeCuR';
     return { title, description: '' };
   })();
 
@@ -119,11 +119,12 @@ export function TopBar({ demoOffset = false }: TopBarProps) {
       className={`fixed left-60 right-0 h-16 flex items-center justify-between px-6 bg-surface-raised/90 backdrop-blur-sm border-b border-surface-border z-20 ${
         demoOffset ? 'top-9' : 'top-0'
       }`}
+      style={{ borderImage: 'linear-gradient(to right, rgba(62,98,172,0.3), transparent) 1' }}
     >
       {/* Page title */}
       <div>
-        <h1 className="text-base font-semibold text-fg-primary leading-tight">{routeInfo.title}</h1>
-        <p className="text-xs text-fg-subtle">{routeInfo.description}</p>
+        <h1 className="text-base font-semibold leading-tight" style={{ color: '#3e62ac' }}>{routeInfo.title}</h1>
+        <p className="text-xs" style={{ color: '#3e62ac' }}>{routeInfo.description}</p>
       </div>
 
       {/* Center: command palette launcher */}
@@ -132,13 +133,15 @@ export function TopBar({ demoOffset = false }: TopBarProps) {
           type="button"
           onClick={openPalette}
           aria-label="Open command palette"
-          className="group relative flex w-full items-center gap-3 rounded-lg border border-surface-border bg-surface-card/60 px-3 py-2 text-left text-sm text-fg-muted transition-all hover:border-brand-500/40 hover:bg-surface-card focus:border-brand-500/60 focus:outline-none focus:ring-2 focus:ring-brand-500/30"
+          className="group relative flex w-full items-center gap-3 rounded-lg border border-surface-border bg-surface-card/60 px-3 py-2 text-left text-sm transition-all hover:border-brand-500/40 hover:bg-surface-card focus:border-brand-500/60 focus:outline-none focus:ring-2 focus:ring-brand-500/30"
+          style={{ color: '#3e62ac' }}
         >
           <svg
-            className="h-4 w-4 text-fg-subtle transition-colors group-hover:text-fg-secondary"
+            className="h-4 w-4 transition-colors group-hover:text-fg-secondary"
             fill="none"
             viewBox="0 0 24 24"
             stroke="currentColor"
+            style={{ color: '#3e62ac' }}
           >
             <path
               strokeLinecap="round"
@@ -147,10 +150,10 @@ export function TopBar({ demoOffset = false }: TopBarProps) {
               d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
             />
           </svg>
-          <span className="flex-1 truncate text-fg-muted group-hover:text-fg-secondary">
+          <span className="flex-1 truncate group-hover:text-fg-secondary" style={{ color: '#3e62ac' }}>
             Search alerts, cases, rules, or run a command…
           </span>
-          <kbd className="pointer-events-none rounded bg-surface-hover px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-wide text-fg-secondary">
+          <kbd className="pointer-events-none rounded bg-surface-hover px-1.5 py-0.5 font-mono text-[10px] uppercase tracking-wide" style={{ color: '#3e62ac' }}>
             {shortcut}
           </kbd>
         </button>
@@ -191,9 +194,9 @@ export function TopBar({ demoOffset = false }: TopBarProps) {
         <div className="hidden lg:block h-6 w-px bg-surface-border" aria-hidden />
 
         {/* Clock */}
-        <div className="text-right hidden lg:block">
-          <p className="text-sm font-mono text-fg-secondary" suppressHydrationWarning>{timeStr}</p>
-          <p className="text-xs text-fg-subtle" suppressHydrationWarning>{dateStr}</p>
+        <div className="text-right hidden lg:block" style={{ color: '#3e62ac' }}>
+          <p className="text-sm font-mono" suppressHydrationWarning style={{ color: '#3e62ac' }}>{timeStr}</p>
+          <p className="text-xs" suppressHydrationWarning style={{ color: '#3e62ac' }}>{dateStr}</p>
         </div>
 
         {/* Theme toggle (WS-F1) */}
@@ -203,7 +206,8 @@ export function TopBar({ demoOffset = false }: TopBarProps) {
         <button
           type="button"
           aria-label="Open notifications"
-          className="relative p-1.5 text-fg-muted hover:text-fg-primary transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/50"
+          className="relative p-1.5 transition-colors focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/50"
+          style={{ color: '#3e62ac' }}
         >
           <svg
             className="w-5 h-5"
@@ -211,6 +215,7 @@ export function TopBar({ demoOffset = false }: TopBarProps) {
             viewBox="0 0 24 24"
             stroke="currentColor"
             aria-hidden
+            style={{ color: '#3e62ac' }}
           >
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M14.857 17.082a23.848 23.848 0 005.454-1.31A8.967 8.967 0 0118 9.75v-.7V9A6 6 0 006 9v.75a8.967 8.967 0 01-2.312 6.022c1.733.64 3.56 1.085 5.455 1.31m5.714 0a24.255 24.255 0 01-5.714 0m5.714 0a3 3 0 11-5.714 0" />
           </svg>
@@ -226,8 +231,8 @@ export function TopBar({ demoOffset = false }: TopBarProps) {
             SO
           </div>
           <div className="hidden lg:block">
-            <p className="text-xs font-medium text-fg-secondary">SOC Analyst</p>
-            <p className="text-xs text-fg-subtle">Admin</p>
+            <p className="text-xs font-medium" style={{ color: '#3e62ac' }}>SOC Analyst</p>
+            <p className="text-xs" style={{ color: '#3e62ac' }}>Admin</p>
           </div>
         </div>
       </div>

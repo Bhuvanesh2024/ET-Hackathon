@@ -16,14 +16,11 @@ import { useRouter, useSearchParams } from 'next/navigation';
 export function DashboardWelcome() {
   const router = useRouter();
   const params = useSearchParams();
-  const [open, setOpen] = useState(false);
-
-  useEffect(() => {
-    if (params?.get('welcome') === '1') setOpen(true);
-  }, [params]);
+  const [dismissed, setDismissed] = useState(false);
+  const open = !dismissed && params?.get('welcome') === '1';
 
   const dismiss = () => {
-    setOpen(false);
+    setDismissed(true);
     if (typeof window !== 'undefined') {
       const url = new URL(window.location.href);
       url.searchParams.delete('welcome');

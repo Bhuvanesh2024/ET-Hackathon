@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * DemoBanner — top-of-page strip rendered on the hosted demo at tryaisoc.com.
+ * DemoBanner — top-of-page strip rendered on the hosted demo at trysecur.com.
  *
  * Sits inside `AppShell` above the TopBar so it covers every authenticated
  * page. Renders nothing when `NEXT_PUBLIC_DEMO_MODE !== 'true'`, so self-hosted
@@ -42,7 +42,7 @@ export function DemoBanner() {
         rel="noopener noreferrer"
         className="underline underline-offset-2 hover:text-amber-100 transition-colors"
       >
-        Self-host AiSOC
+        Self-host SeCuR
       </a>
     </div>
   );

@@ -439,8 +439,8 @@ export function PlaybooksView() {
       {/* Header */}
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-xl font-bold text-white">Playbooks</h1>
-          <p className="text-sm text-gray-500 mt-0.5">
+          <h1 className="text-xl font-bold text-fg-primary">Playbooks</h1>
+          <p className="text-sm text-fg-muted mt-0.5">
             Automated response workflows triggered by alerts and cases
           </p>
         </div>
@@ -448,8 +448,8 @@ export function PlaybooksView() {
           <button
             type="button"
             onClick={() => setNlDialogOpen(true)}
-            className="px-4 py-2 rounded-lg border border-blue-600/60 bg-blue-950/40 text-blue-300 hover:bg-blue-900/40 hover:text-blue-200 text-sm font-medium transition-colors"
-            title="T3.7 — describe a playbook in natural language and AiSOC drafts the DAG."
+            className="px-4 py-2 rounded-lg border border-brand-500/30 bg-brand-500/10 text-brand-600 dark:text-brand-300 hover:bg-brand-500/20 hover:text-brand-700 dark:hover:text-brand-200 text-sm font-medium transition-colors"
+            title="T3.7 — describe a playbook in natural language and SeCuR drafts the DAG."
           >
             ✨ Draft from prompt
           </button>
@@ -465,22 +465,22 @@ export function PlaybooksView() {
       <DraftFromPromptDialog open={nlDialogOpen} onClose={() => setNlDialogOpen(false)} />
 
       {/* Tabs */}
-      <div className="flex gap-1 border-b border-gray-800/60">
+      <div className="flex gap-1 border-b border-surface-divider">
         <button
           onClick={() => setTab('playbooks')}
-          className={`px-4 py-2 text-sm font-medium transition-colors border-b-2 -mb-px ${tab === 'playbooks' ? 'border-blue-500 text-blue-300' : 'border-transparent text-gray-500 hover:text-gray-300'}`}
+          className={`px-4 py-2 text-sm font-medium transition-colors border-b-2 -mb-px ${tab === 'playbooks' ? 'border-blue-500 text-blue-600 dark:text-blue-300' : 'border-transparent text-fg-muted hover:text-fg-primary'}`}
         >
           Playbooks ({data?.length ?? '…'})
         </button>
         <button
           onClick={() => setTab('runs')}
-          className={`px-4 py-2 text-sm font-medium transition-colors border-b-2 -mb-px ${tab === 'runs' ? 'border-blue-500 text-blue-300' : 'border-transparent text-gray-500 hover:text-gray-300'}`}
+          className={`px-4 py-2 text-sm font-medium transition-colors border-b-2 -mb-px ${tab === 'runs' ? 'border-blue-500 text-blue-600 dark:text-blue-300' : 'border-transparent text-fg-muted hover:text-fg-primary'}`}
         >
           Run History
         </button>
         <button
           onClick={() => setTab('community')}
-          className={`px-4 py-2 text-sm font-medium transition-colors border-b-2 -mb-px ${tab === 'community' ? 'border-blue-500 text-blue-300' : 'border-transparent text-gray-500 hover:text-gray-300'}`}
+          className={`px-4 py-2 text-sm font-medium transition-colors border-b-2 -mb-px ${tab === 'community' ? 'border-blue-500 text-blue-600 dark:text-blue-300' : 'border-transparent text-fg-muted hover:text-fg-primary'}`}
         >
           Community
         </button>

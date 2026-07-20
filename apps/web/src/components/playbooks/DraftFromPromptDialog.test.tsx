@@ -7,7 +7,7 @@
  *   1. On submit, the dialog POSTs to /api/v1/playbooks/draft-from-nl
  *      with the trimmed prompt and ``allow_llm: true``.
  *   2. On success, the returned ``playbook`` is parked in
- *      ``sessionStorage["aisoc:nl-draft"]`` and the router is pushed
+ *      ``sessionStorage["SeCuR:nl-draft"]`` and the router is pushed
  *      to ``/playbooks/new?nl=true``.
  *   3. On HTTP error, the backend's text body is surfaced inline; the
  *      router is NOT pushed and sessionStorage is NOT touched.
@@ -48,7 +48,7 @@ const fakePlaybook = {
       timeout_seconds: 30,
     },
   ],
-  author: 'AiSOC NL Drafter',
+  author: 'SeCuR NL Drafter',
   enabled: false,
   created_at: '2026-06-27T00:00:00Z',
   updated_at: '2026-06-27T00:00:00Z',
@@ -128,7 +128,7 @@ describe('DraftFromPromptDialog', () => {
     });
     expect(handleClose).toHaveBeenCalled();
 
-    const parked = sessionStorage.getItem('aisoc:nl-draft');
+    const parked = sessionStorage.getItem('SeCuR:nl-draft');
     expect(parked).not.toBeNull();
     const parsed = JSON.parse(parked as string);
     expect(parsed.id).toBe('nl-test-id');
@@ -149,7 +149,7 @@ describe('DraftFromPromptDialog', () => {
       expect(screen.getByRole('alert')).toHaveTextContent(/too long/i);
     });
     expect(pushMock).not.toHaveBeenCalled();
-    expect(sessionStorage.getItem('aisoc:nl-draft')).toBeNull();
+    expect(sessionStorage.getItem('SeCuR:nl-draft')).toBeNull();
   });
 
   it('shows a client-side error and does not call fetch on whitespace prompt', async () => {

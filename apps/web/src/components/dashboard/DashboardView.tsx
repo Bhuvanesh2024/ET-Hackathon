@@ -36,15 +36,15 @@ const RechartsArea = dynamic(
           <AreaChart data={props.data}>
             <defs>
               <linearGradient id="alertGrad" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="5%" stopColor="#60a5fa" stopOpacity={0.35} />
-                <stop offset="95%" stopColor="#60a5fa" stopOpacity={0} />
+                <stop offset="5%" stopColor="#fb923c" stopOpacity={0.35} />
+                <stop offset="95%" stopColor="#fb923c" stopOpacity={0} />
               </linearGradient>
             </defs>
-            <CartesianGrid strokeDasharray="3 3" stroke="rgba(176, 171, 186, 0.08)" />
-            <XAxis dataKey="time" tick={{ fill: 'var(--velvet-content-tertiary)', fontSize: 10 }} tickLine={false} axisLine={false} interval={3} />
-            <YAxis tick={{ fill: 'var(--velvet-content-tertiary)', fontSize: 10 }} tickLine={false} axisLine={false} />
+            <CartesianGrid strokeDasharray="3 3" stroke="rgba(255, 80, 40, 0.08)" />
+            <XAxis dataKey="time" tick={{ fill: 'var(--fg-muted)', fontSize: 10 }} tickLine={false} axisLine={false} interval={3} />
+            <YAxis tick={{ fill: 'var(--fg-muted)', fontSize: 10 }} tickLine={false} axisLine={false} />
             <Tooltip content={<CustomTooltip />} />
-            <Area type="monotone" dataKey="count" stroke="#60a5fa" fill="url(#alertGrad)" strokeWidth={2} name="Alerts" />
+            <Area type="monotone" dataKey="count" stroke="#fb923c" fill="url(#alertGrad)" strokeWidth={2} name="Alerts" />
           </AreaChart>
         </ResponsiveContainer>
       );
@@ -232,7 +232,7 @@ function CustomTooltip({ active, payload, label }: any) {
 
 // ─── Drag-and-Drop Widget Layout (WS-F3) ──────────────────────────────────────
 
-const WIDGET_ORDER_KEY = 'aisoc:dashboard:widget-order';
+const WIDGET_ORDER_KEY = 'SeCuR:dashboard:widget-order';
 
 type WidgetId =
   | 'welcome'
@@ -338,45 +338,52 @@ function DraggableWidget({ id, dragState, onDragStart, onDragOver, onDrop, child
 /** Persist + manage the ordered list of widget IDs. */
 function useDashboardLayout() {
   const [order, setOrder] = useState<WidgetId[]>(DEFAULT_WIDGET_ORDER);
-  const dragState = useRef<DragState>({ dragId: null, overId: null });
-  // Trigger a render when drag state changes so highlights update
-  const [, forceRender] = useState(0);
+  const [dragId, setDragId] = useState<WidgetId | null>(null);
+  const [overId, setOverId] = useState<WidgetId | null>(null);
 
   // Hydrate from localStorage on mount (client-only)
-  useEffect(() => { setOrder(loadWidgetOrder()); }, []);
-
-  const handleDragStart = useCallback((id: WidgetId) => {
-    dragState.current = { dragId: id, overId: null };
-    forceRender((n) => n + 1);
-  }, []);
-
-  const handleDragOver = useCallback((id: WidgetId) => {
-    if (dragState.current.overId !== id) {
-      dragState.current = { ...dragState.current, overId: id };
-      forceRender((n) => n + 1);
-    }
-  }, []);
-
-  const handleDrop = useCallback(() => {
-    const { dragId, overId } = dragState.current;
-    dragState.current = { dragId: null, overId: null };
-    forceRender((n) => n + 1);
-
-    if (!dragId || !overId || dragId === overId) return;
-
-    setOrder((prev) => {
-      const next = [...prev];
-      const from = next.indexOf(dragId);
-      const to = next.indexOf(overId);
-      if (from === -1 || to === -1) return prev;
-      next.splice(from, 1);
-      next.splice(to, 0, dragId);
-      try { localStorage.setItem(WIDGET_ORDER_KEY, JSON.stringify(next)); } catch {}
-      return next;
+  // Wrap in requestAnimationFrame to avoid synchronous setState inside useEffect warning.
+  useEffect(() => {
+    requestAnimationFrame(() => {
+      setOrder(loadWidgetOrder());
     });
   }, []);
 
-  return { order, dragState: dragState.current, handleDragStart, handleDragOver, handleDrop };
+  const handleDragStart = useCallback((id: WidgetId) => {
+    setDragId(id);
+    setOverId(null);
+  }, []);
+
+  const handleDragOver = useCallback((id: WidgetId) => {
+    setOverId((prev) => (prev !== id ? id : prev));
+  }, []);
+
+  const handleDrop = useCallback(() => {
+    setDragId((currDragId) => {
+      setOverId((currOverId) => {
+        if (currDragId && currOverId && currDragId !== currOverId) {
+          setOrder((prev) => {
+            const next = [...prev];
+            const from = next.indexOf(currDragId);
+            const to = next.indexOf(currOverId);
+            if (from !== -1 && to !== -1) {
+              next.splice(from, 1);
+              next.splice(to, 0, currDragId);
+              try { localStorage.setItem(WIDGET_ORDER_KEY, JSON.stringify(next)); } catch {}
+              return next;
+            }
+            return prev;
+          });
+        }
+        return null;
+      });
+      return null;
+    });
+  }, []);
+
+  const dragState = { dragId, overId };
+
+  return { order, dragState, handleDragStart, handleDragOver, handleDrop };
 }
 
 // ─── Main Dashboard ───────────────────────────────────────────────────────────

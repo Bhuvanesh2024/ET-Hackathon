@@ -257,14 +257,14 @@ export function Sidebar() {
     >
       {/* Logo */}
       <div className="flex items-center gap-3 px-5 h-16 border-b border-surface-border">
-        <div className="flex-shrink-0 w-8 h-8 rounded-lg bg-brand-600/20 border border-brand-600/30 flex items-center justify-center">
+        <div className="flex-shrink-0 w-8 h-8 rounded-lg bg-gradient-to-br from-brand-600/30 to-brand-800/20 border border-brand-500/30 flex items-center justify-center shadow-glow-brand-sm">
           <span className="text-brand-400">
             <ShieldIcon />
           </span>
         </div>
         <div>
-          <span className="text-fg-primary font-bold text-base tracking-tight">Ai</span>
-          <span className="text-brand-400 font-bold text-base tracking-tight">SOC</span>
+          <span className="text-fg-primary font-bold text-base tracking-tight">Se</span>
+          <span className="text-brand-400 font-bold text-base tracking-tight">CuR</span>
           <p className="text-xs text-fg-subtle -mt-0.5">open-source</p>
         </div>
         {/* Live indicator — decorative, status conveyed by the green dot label */}
@@ -279,7 +279,10 @@ export function Sidebar() {
         {navSections.map((section, si) => (
           <div key={si}>
             {section.title && (
-              <p className="px-3 mb-1.5 text-xs font-semibold text-fg-subtle uppercase tracking-wider">
+              <p 
+                className="px-3 mb-1.5 text-xs font-semibold uppercase tracking-wider"
+                style={{ color: '#3e62ac' }}
+              >
                 {section.title}
               </p>
             )}
@@ -292,13 +295,19 @@ export function Sidebar() {
                       href={item.href}
                       onClick={() => setMobileOpen(false)}
                       className={clsx(
-                        'flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-150',
+                        'group flex items-center gap-3 px-3 py-2 rounded-lg text-sm font-medium transition-all duration-200 ease-out border-l-2',
                         active
-                          ? 'bg-brand-600/15 text-brand-300 border border-brand-600/20'
-                          : 'text-fg-muted hover:text-fg-secondary hover:bg-surface-hover'
+                          ? 'bg-brand-600/15 border-brand-500 shadow-glow-brand-sm'
+                          : 'hover:bg-surface-hover hover:translate-x-0.5 border-transparent'
                       )}
+                      style={{ color: '#3e62ac' }}
                     >
-                      <span className={active ? 'text-brand-400' : 'text-fg-subtle'}>{item.icon}</span>
+                      <span 
+                        className="transition-transform duration-200"
+                        style={{ color: '#3e62ac' }}
+                      >
+                        {item.icon}
+                      </span>
                       <span>{item.label}</span>
                       {item.liveBadge
                         ? item.liveBadge

@@ -11,13 +11,31 @@
             "id": "7085761d319aab6c",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "bases",
+              "state": {
+                "file": "Untitled.base",
+                "viewName": "Table"
+              },
+              "icon": "lucide-table",
+              "title": "Untitled"
+            }
+          },
+          {
+            "id": "26504fbb54f51be1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Untitled.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Untitled"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -37,7 +55,7 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": true
               },
               "icon": "lucide-folder-closed",
               "title": "Files"
@@ -176,8 +194,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "7085761d319aab6c",
+  "active": "0c5106f21afaeef1",
   "lastOpenFiles": [
+    "Untitled 1",
+    "Untitled.base",
+    "Untitled.md",
+    "2026-07-18.md",
+    "Untitled.canvas",
+    "Untitled",
     "README.md",
     "_tmp_28940_e6a105690f9a40588981a03ddb9eac0a",
     "_tmp_16184_9b7ccddcd53e61e11cae93f5d6585914",
@@ -190,7 +214,6 @@
     "Cyber/Architecture.md",
     "Cyber/Project Plan.md",
     "Cyber/Skills Needed.md",
-    "examples/alerts/cisa-kev-recent.json",
-    "scripts/ingest_cisa_kev.py"
+    "examples/alerts/cisa-kev-recent.json"
   ]
 }

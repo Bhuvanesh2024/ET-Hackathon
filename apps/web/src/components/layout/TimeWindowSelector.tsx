@@ -121,16 +121,18 @@ export function TimeWindowSelector({
         aria-expanded={open}
         aria-label={`Time window: ${TIME_WINDOW_LONG_LABEL[active]}`}
         className={clsx(
-          'inline-flex items-center gap-1.5 rounded-md border border-surface-border bg-surface-card/60 text-fg-secondary transition-colors hover:border-brand-500/40 hover:bg-surface-card hover:text-fg-primary focus:border-brand-500/60 focus:outline-none focus:ring-2 focus:ring-brand-500/30',
+          'inline-flex items-center gap-1.5 rounded-md border border-surface-border bg-surface-card/60 transition-colors hover:border-brand-500/40 hover:bg-surface-card focus:border-brand-500/60 focus:outline-none focus:ring-2 focus:ring-brand-500/30',
           variant === 'compact' ? 'px-2.5 py-1 text-xs' : 'px-3 py-2 text-sm',
         )}
+        style={{ color: '#3e62ac' }}
       >
         <svg
-          className="h-3.5 w-3.5 text-fg-subtle"
+          className="h-3.5 w-3.5"
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
           aria-hidden
+          style={{ color: '#3e62ac' }}
         >
           <path
             strokeLinecap="round"
@@ -140,20 +142,21 @@ export function TimeWindowSelector({
           />
         </svg>
         {variant === 'full' && (
-          <span className="text-fg-muted">Window:</span>
+          <span style={{ color: '#3e62ac' }}>Window:</span>
         )}
-        <span className="font-mono font-medium tabular-nums">
+        <span className="font-mono font-medium tabular-nums" style={{ color: '#3e62ac' }}>
           {TIME_WINDOW_SHORT_LABEL[active]}
         </span>
         <svg
           className={clsx(
-            'h-3 w-3 text-fg-subtle transition-transform',
+            'h-3 w-3 transition-transform',
             open && 'rotate-180',
           )}
           fill="none"
           viewBox="0 0 24 24"
           stroke="currentColor"
           aria-hidden
+          style={{ color: '#3e62ac' }}
         >
           <path
             strokeLinecap="round"

@@ -489,7 +489,7 @@ The PowerShell execution event represents a multi-stage attack with C2 communica
 // When the AI agent gets a verdict wrong, the analyst clicks the corrected
 // verdict here. The override:
 //   1. updates the alert's ``disposition`` server-side
-//   2. is persisted to ``aisoc_institutional_memory`` so future investigations
+//   2. is persisted to ``SeCuR_institutional_memory`` so future investigations
 //      of similar alerts pull this up
 //   3. surfaces *retroactive candidates* — past alerts that share the same
 //      coarse signature (category + connector + primary MITRE technique) and
@@ -985,7 +985,7 @@ export function AlertDetailView({ alertId }: { alertId: string }) {
                 iocs: alert.iocs,
                 created_at: alert.createdAt,
               }}
-              eyebrow="Ask AiSOC about this alert"
+              eyebrow="Ask SeCuR about this alert"
             />
 
             <Section title="Description">

@@ -105,7 +105,7 @@ const EMPTY_PLAYBOOK: Playbook = {
   tags: [],
   trigger: { on: 'manual' },
   steps: [],
-  author: 'AiSOC',
+  author: 'SeCuR',
   enabled: true,
   created_at: '',
   updated_at: '',
@@ -135,7 +135,7 @@ export function PlaybookEditor({ playbookId }: PlaybookEditorProps) {
 
   // T3.7 — NL drafter seed. When the new-playbook route is entered via
   // the "Draft from prompt" flow, the drafted Playbook is parked in
-  // sessionStorage under "aisoc:nl-draft" by /playbooks/new. Pick it up
+  // sessionStorage under "SeCuR:nl-draft" by /playbooks/new. Pick it up
   // ONCE, hydrate the editor, then immediately wipe the key so reload
   // doesn't re-seed the same draft. Use history.reset() so the seed
   // doesn't push an empty playbook onto the undo stack.
@@ -143,9 +143,9 @@ export function PlaybookEditor({ playbookId }: PlaybookEditorProps) {
     if (!isNew || synced) return;
     if (typeof window === 'undefined') return;
     try {
-      const raw = sessionStorage.getItem('aisoc:nl-draft');
+      const raw = sessionStorage.getItem('SeCuR:nl-draft');
       if (!raw) return;
-      sessionStorage.removeItem('aisoc:nl-draft');
+      sessionStorage.removeItem('SeCuR:nl-draft');
       const draft = JSON.parse(raw) as Playbook;
       if (draft && typeof draft === 'object' && Array.isArray(draft.steps)) {
         history.reset(draft);
@@ -433,7 +433,7 @@ export function PlaybookEditor({ playbookId }: PlaybookEditorProps) {
                 name: s.name,
               })),
             }}
-            eyebrow="Ask AiSOC about this playbook"
+            eyebrow="Ask SeCuR about this playbook"
           />
         </div>
       ) : null}

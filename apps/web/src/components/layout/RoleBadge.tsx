@@ -72,10 +72,12 @@ export function RoleBadge({ role, label, className, tooltip }: RoleBadgeProps) {
         style.classes,
         className,
       )}
+      style={{ color: '#3e62ac' }}
     >
       <span
         aria-hidden
         className="h-1.5 w-1.5 rounded-full bg-current opacity-80"
+        style={{ backgroundColor: '#3e62ac' }}
       />
       {displayLabel}
     </span>

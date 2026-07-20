@@ -108,7 +108,7 @@ export function DemoEmbed() {
             id="demo-heading"
             className="font-velvet-display font-normal mt-3 text-3xl tracking-tight text-velvet-content-primary sm:text-4xl lg:text-[40px] lg:leading-[1.15] lg:tracking-[-0.015em]"
           >
-            Watch AiSOC investigate a live ransomware incident.
+            Watch SeCuR investigate a live ransomware incident.
           </h2>
           <p className="mt-4 text-base leading-relaxed text-velvet-content-secondary sm:text-lg">
             INC-RT-001 is a LockBit 3.0 case that ships with every install.
@@ -142,7 +142,7 @@ export function DemoEmbed() {
                 />
               </div>
               <p className="hidden text-xs font-mono text-velvet-content-tertiary sm:block">
-                tryaisoc.com/cases/INC-RT-001?tab=ledger
+                trysecur.com/cases/INC-RT-001?tab=ledger
               </p>
               <p className="text-[10px] font-semibold uppercase tracking-[0.18em] text-velvet-content-tertiary">
                 Live
@@ -273,7 +273,7 @@ export function DemoEmbed() {
           )}
           <figcaption className="sr-only">
             INC-RT-001 LockBit 3.0 investigation, paused on step 14 of 32 inside
-            the AiSOC ledger view.
+            the SeCuR ledger view.
           </figcaption>
         </motion.figure>
 

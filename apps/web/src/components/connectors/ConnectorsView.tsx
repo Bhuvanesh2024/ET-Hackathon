@@ -71,6 +71,8 @@ export function ConnectorsView() {
   const [testingId, setTestingId] = useState<string | null>(null);
   const [testResults, setTestResults] = useState<Record<string, boolean | undefined>>({});
 
+  const [now] = useState(() => Date.now());
+
   const { data, error, isLoading, mutate } = useSWR(
     'connectors',
     () => connectorsApi.list(),
@@ -103,14 +105,14 @@ export function ConnectorsView() {
     );
     const driftedRecently = connectors.filter((c) => {
       if (!c.lastSchemaDriftAt) return false;
-      return Date.now() - new Date(c.lastSchemaDriftAt).getTime() < 24 * 60 * 60 * 1000;
+      return now - new Date(c.lastSchemaDriftAt).getTime() < 24 * 60 * 60 * 1000;
     }).length;
     const totalDropped = connectors.reduce(
       (sum, c) => sum + (c.eventsDropped ?? 0),
       0,
     );
     return { active, errored, totalEvents, driftedRecently, totalDropped };
-  }, [connectors]);
+  }, [connectors, now]);
 
   // Prefer backend-aggregated stats when the API is reachable so the tile
   // matches the source of truth (the schema-drift sentinel runs server-side).

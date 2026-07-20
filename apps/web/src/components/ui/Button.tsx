@@ -1,5 +1,5 @@
 /**
- * T3.8 — AiSOC console Button primitive.
+ * T3.8 — SeCuR console Button primitive.
  *
  * The console already had ~40 inline ``<button className="...">``s with
  * subtly different padding, radius, and hover colours. This component
@@ -31,15 +31,15 @@ export type ButtonSize = 'xs' | 'sm' | 'md' | 'lg';
 
 const VARIANT_CLASSES: Record<ButtonVariant, string> = {
   primary:
-    'bg-blue-600 text-white hover:bg-blue-500 active:bg-blue-700 disabled:bg-blue-600/40',
+    'bg-brand-600 text-white hover:bg-brand-500 active:bg-brand-700 disabled:bg-brand-600/40 shadow-glow-brand-sm hover:shadow-glow-brand-md transition-all duration-200 hover:-translate-y-0.5',
   secondary:
-    'bg-gray-800 text-gray-200 hover:bg-gray-700 active:bg-gray-700 disabled:bg-gray-800/40 disabled:text-gray-500',
+    'bg-gray-800 text-gray-200 hover:bg-gray-700 active:bg-gray-700 disabled:bg-gray-800/40 disabled:text-gray-500 transition-all duration-200 hover:-translate-y-0.5',
   destructive:
-    'bg-red-600 text-white hover:bg-red-500 active:bg-red-700 disabled:bg-red-600/40',
+    'bg-red-600 text-white hover:bg-red-500 active:bg-red-700 disabled:bg-red-600/40 transition-all duration-200 hover:-translate-y-0.5',
   ghost:
-    'bg-transparent text-gray-300 hover:bg-gray-800/60 hover:text-gray-100 disabled:text-gray-600',
+    'bg-transparent text-gray-300 hover:bg-gray-800/60 hover:text-gray-100 disabled:text-gray-600 transition-colors duration-200',
   outline:
-    'bg-transparent text-gray-300 border border-gray-700 hover:border-gray-600 hover:bg-gray-800/40 disabled:opacity-50',
+    'bg-transparent text-gray-300 border border-gray-700 hover:border-gray-600 hover:bg-gray-800/40 disabled:opacity-50 transition-all duration-200 hover:-translate-y-0.5',
 };
 
 const SIZE_CLASSES: Record<ButtonSize, string> = {
@@ -89,10 +89,10 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
       aria-pressed={pressed}
       aria-busy={loading || undefined}
       className={clsx(
-        'inline-flex items-center justify-center rounded-lg font-medium transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500/60 disabled:cursor-not-allowed',
+        'inline-flex items-center justify-center rounded-lg font-medium transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-brand-500/60 disabled:cursor-not-allowed',
         VARIANT_CLASSES[variant],
         SIZE_CLASSES[size],
-        pressed && 'ring-1 ring-blue-500/40',
+        pressed && 'ring-1 ring-brand-500/40',
         className,
       )}
       {...rest}

@@ -101,9 +101,9 @@ export default function AdminTenantsPage() {
           Tenants
         </h1>
         <p className="mt-1 text-sm text-gray-400">
-          Read-only directory of every tenant in this AiSOC deployment.
+          Read-only directory of every tenant in this SeCuR deployment.
           Managed tenants — provisioned through the waitlist flow on{' '}
-          <code className="rounded bg-white/[0.05] px-1">tryaisoc.com</code>{' '}
+          <code className="rounded bg-white/[0.05] px-1">trysecur.com</code>{' '}
           — are tagged in the list so the support team can scope
           their attention.
         </p>

@@ -27,25 +27,25 @@ const siteUrl = getPublicSiteUrl();
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  applicationName: 'AiSOC',
+  applicationName: 'SeCuR',
   title: {
-    default: 'AiSOC — Open-Source AI Security Operations Center',
-    template: '%s | AiSOC',
+    default: 'SeCuR — Open-Source AI Security Operations Center',
+    template: '%s | SeCuR',
   },
   description:
-    'AiSOC is a free, self-hostable AI-powered Security Operations Center (SOC). Real-time threat detection, alert fusion, purple-team exercises, MITRE ATT&CK-aware autonomous investigation, and detection-as-code — MIT-licensed and community-driven.',
+    'SeCuR is a free, self-hostable AI-powered Security Operations Center (SOC). Real-time threat detection, alert fusion, purple-team exercises, MITRE ATT&CK-aware autonomous investigation, and detection-as-code — MIT-licensed and community-driven.',
   keywords: [...DISCOVERY_KEYWORDS],
-  authors: [{ name: 'AiSOC Community', url: 'https://github.com/beenuar/AiSOC' }],
-  creator: 'AiSOC Community',
-  publisher: 'AiSOC',
+  authors: [{ name: 'SeCuR Community', url: 'https://github.com/beenuar/AiSOC' }],
+  creator: 'SeCuR Community',
+  publisher: 'SeCuR',
   category: 'cybersecurity',
   classification: 'Security Software',
   openGraph: {
-    title: 'AiSOC — Free, Open-Source AI Security Operations Center',
+    title: 'SeCuR — Free, Open-Source AI Security Operations Center',
     description:
-      'Self-hostable AI SOC with real-time threat detection, alert fusion, purple-team drills, MITRE ATT&CK investigation, and detection-as-code. MIT-licensed. Try the live demo at tryaisoc.com.',
+      'Self-hostable AI SOC with real-time threat detection, alert fusion, purple-team drills, MITRE ATT&CK investigation, and detection-as-code. MIT-licensed.',
     type: 'website',
-    siteName: 'AiSOC',
+    siteName: 'SeCuR',
     url: siteUrl,
     locale: 'en_US',
     images: [
@@ -53,31 +53,27 @@ export const metadata: Metadata = {
         url: '/og-image.svg',
         width: 1200,
         height: 630,
-        alt: 'AiSOC — open-source AI SOC platform for security operations teams',
+        alt: 'SeCuR — open-source AI SOC platform for security operations teams',
         type: 'image/svg+xml',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'AiSOC — Free Open-Source AI SOC Platform',
+    title: 'SeCuR — Free Open-Source AI SOC Platform',
     description:
-      'AI-powered SOC: threat detection, alert fusion, purple team, MITRE ATT&CK mapping, detection-as-code, and eval harness in CI. Self-host for free — tryaisoc.com.',
-    site: '@aisoc_dev',
-    creator: '@aisoc_dev',
+      'AI-powered SOC: threat detection, alert fusion, purple team, MITRE ATT&CK mapping, detection-as-code, and eval harness in CI. Self-host for free.',
+    site: '@secur_dev',
+    creator: '@secur_dev',
   },
   icons: {
-    // Single SVG favicon — modern browsers (Chrome 80+, Safari 16+, Firefox 41+,
-    // Edge) all support this. We intentionally do not advertise /favicon.ico
-    // because we don't ship a binary .ico file; declaring one only produces
-    // 404s in the browser network tab.
     icon: [{ url: '/favicon.svg', type: 'image/svg+xml' }],
     apple: [{ url: '/icons/icon-192.svg', type: 'image/svg+xml' }],
   },
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
-    title: 'AiSOC',
+    title: 'SeCuR',
     statusBarStyle: 'black-translucent',
   },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
@@ -85,7 +81,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: '#0a0d14',
+  themeColor: '#080808',
   width: 'device-width',
   initialScale: 1,
 };
@@ -95,14 +91,13 @@ const jsonLd = {
   '@graph': [
     {
       '@type': 'Organization',
-      name: 'AiSOC',
+      name: 'SeCuR',
       url: siteUrl,
       logo: `${siteUrl}/favicon.svg`,
       description:
         'Community-driven, MIT-licensed AI security operations platform with a public demo and self-host path.',
       sameAs: [
         'https://github.com/beenuar/AiSOC',
-        'https://tryaisoc.com',
       ],
       contactPoint: {
         '@type': 'ContactPoint',
@@ -112,8 +107,8 @@ const jsonLd = {
     },
     {
       '@type': 'SoftwareApplication',
-      name: 'AiSOC',
-      alternateName: ['AI SOC', 'AiSOC Platform', 'Open Source SOC'],
+      name: 'SeCuR',
+      alternateName: ['AI SOC', 'SeCuR Platform', 'Open Source SOC'],
       applicationCategory: 'SecurityApplication',
       applicationSubCategory: 'Security Operations Center',
       operatingSystem: 'Linux, macOS, Docker',
@@ -151,9 +146,9 @@ const jsonLd = {
     },
     {
       '@type': 'WebSite',
-      name: 'AiSOC',
+      name: 'SeCuR',
       url: siteUrl,
-      description: 'Open-source AI-powered Security Operations Center — tryaisoc.com',
+      description: 'Open-source AI-powered Security Operations Center',
       potentialAction: {
         '@type': 'SearchAction',
         target: `${siteUrl}/search?q={search_term_string}`,
@@ -207,10 +202,10 @@ export default function RootLayout({
                 fontSize: '0.875rem',
               },
               success: {
-                iconTheme: { primary: '#22c55e', secondary: '#0a0d14' },
+                iconTheme: { primary: '#22c55e', secondary: '#080808' },
               },
               error: {
-                iconTheme: { primary: '#ef4444', secondary: '#0a0d14' },
+                iconTheme: { primary: '#ef4444', secondary: '#080808' },
               },
             }}
           />

@@ -31,14 +31,14 @@ interface QA {
 
 const FAQS: ReadonlyArray<QA> = [
   {
-    q: 'Is AiSOC really open source?',
+    q: 'Is SeCuR really open source?',
     a:
       'Yes — the agent, the connectors, the detection rules, the benchmark dataset, and every piece of infrastructure code are MIT-licensed. There is no private fork.',
   },
   {
     q: 'What does the agent need to call out to?',
     a:
-      'By default the Triage and Hunt agents call an LLM provider you configure (OpenAI, Anthropic, Azure, Bedrock, or a private LiteLLM gateway). Set AISOC_AIRGAPPED=true and the platform refuses every outbound call; an Ollama sidecar runs a local model in-cluster.',
+      'By default the Triage and Hunt agents call an LLM provider you configure (OpenAI, Anthropic, Azure, Bedrock, or a private LiteLLM gateway). Set SeCuR_AIRGAPPED=true and the platform refuses every outbound call; an Ollama sidecar runs a local model in-cluster.',
   },
   {
     q: 'Where does my data live?',
@@ -51,7 +51,7 @@ const FAQS: ReadonlyArray<QA> = [
       'Only inside the maturity tier you configure. L0 keeps the agent advisory only; L2 (the production default) lets it run reversible containment actions; L4 allows whitelisted closed-loop actions. Every action class is gated against blast radius.',
   },
   {
-    q: 'How is AiSOC kept secure and up to date?',
+    q: 'How is SeCuR kept secure and up to date?',
     a:
       'Every pull request runs a CI-gated security audit (pip-audit + pnpm audit) that blocks the merge on any unresolved CVE, alongside CodeQL static analysis. Dependencies are kept current — the cryptography floor was recently raised to 44.0.1 to clear CVE-2024-12797, and detection-loop lookups are tenant-scoped so cross-tenant reads are impossible. The audit policy lives in scripts/security_audit.py.',
   },
@@ -68,12 +68,12 @@ const FAQS: ReadonlyArray<QA> = [
   {
     q: 'What runs in production today?',
     a:
-      'Beta deployments through reference partners and an internal demo on tryaisoc.com. The managed waitlist at tryaisoc.com is the route for hosted customers.',
+      'Beta deployments through reference partners and an internal demo on trysecur.com. The managed waitlist at trysecur.com is the route for hosted customers.',
   },
   {
     q: 'Why not just use an existing AI SOC vendor?',
     a:
-      "Use whichever tools fit your risk and procurement model. AiSOC's contribution is making the agent itself open, the decisions step-by-step auditable, and the benchmark reproducible — three guarantees closed-source platforms typically do not offer.",
+      "Use whichever tools fit your risk and procurement model. SeCuR's contribution is making the agent itself open, the decisions step-by-step auditable, and the benchmark reproducible — three guarantees closed-source platforms typically do not offer.",
   },
 ];
 

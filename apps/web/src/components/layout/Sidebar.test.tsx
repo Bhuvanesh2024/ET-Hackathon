@@ -27,12 +27,12 @@ vi.mock('next/link', () => ({
 import { Sidebar } from './Sidebar';
 
 describe('Sidebar', () => {
-  it('renders the AiSOC mark and the major nav sections', () => {
+  it('renders the SeCuR mark and the major nav sections', () => {
     render(<Sidebar />);
 
     // Brand
-    expect(screen.getByText('Ai')).toBeInTheDocument();
-    expect(screen.getByText('SOC')).toBeInTheDocument();
+    expect(screen.getByText('Se')).toBeInTheDocument();
+    expect(screen.getByText('CuR')).toBeInTheDocument();
 
     // Section headings
     expect(screen.getByText('Resilience Pillars')).toBeInTheDocument();

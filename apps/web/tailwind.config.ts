@@ -23,20 +23,55 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Primary brand — used for CTAs, links, and active state. Aligned with the
-        // logo gradient (sky-400 → blue-700) so the marketing site and console feel
-        // like one product.
+        // Primary brand — red/orange accent for SeCuR’s cybersecurity identity.
+        // Deep ember → vivid orange ramp for CTAs, links, and active state.
         brand: {
-          50: '#eff6ff',
-          100: '#dbeafe',
-          200: '#bfdbfe',
-          300: '#93c5fd',
-          400: '#60a5fa',
-          500: '#3b82f6',
-          600: '#2563eb',
-          700: '#1d4ed8',
-          800: '#1e40af',
-          900: '#1e3a8a',
+          50: 'var(--brand-50)',
+          100: 'var(--brand-100)',
+          200: 'var(--brand-200)',
+          300: 'var(--brand-300)',
+          400: 'var(--brand-400)',
+          500: 'var(--brand-500)',
+          600: 'var(--brand-600)',
+          700: 'var(--brand-700)',
+          800: 'var(--brand-800)',
+          900: 'var(--brand-900)',
+        },
+        blue: {
+          50: 'var(--blue-50)',
+          100: 'var(--blue-100)',
+          200: 'var(--blue-200)',
+          300: 'var(--blue-300)',
+          400: 'var(--blue-400)',
+          500: 'var(--blue-500)',
+          600: 'var(--blue-600)',
+          700: 'var(--blue-700)',
+          800: 'var(--blue-800)',
+          900: 'var(--blue-900)',
+        },
+        indigo: {
+          50: 'var(--indigo-50)',
+          100: 'var(--indigo-100)',
+          200: 'var(--indigo-200)',
+          300: 'var(--indigo-300)',
+          400: 'var(--indigo-400)',
+          500: 'var(--indigo-500)',
+          600: 'var(--indigo-600)',
+          700: 'var(--indigo-700)',
+          800: 'var(--indigo-800)',
+          900: 'var(--indigo-900)',
+        },
+        sky: {
+          50: 'var(--sky-50)',
+          100: 'var(--sky-100)',
+          200: 'var(--sky-200)',
+          300: 'var(--sky-300)',
+          400: 'var(--sky-400)',
+          500: 'var(--sky-500)',
+          600: 'var(--sky-600)',
+          700: 'var(--sky-700)',
+          800: 'var(--sky-800)',
+          900: 'var(--sky-900)',
         },
         // Surface ramp — themeable. Resolves to dark hex values on
         // `[data-theme="dark"]` and slate-tinted whites on
@@ -84,8 +119,8 @@ const config: Config = {
         // surfaces. Mirrors `docs/design/landing-page-design-tokens.md` §2.3.
         landing: {
           accent: {
-            ember: '#f97316',
-            violet: '#8b5cf6',
+            ember: '#ff6b35',
+            crimson: '#ef4444',
           },
         },
         // VelvetEdge jewel-tone palette (T7.1). Strictly additive — these
@@ -102,28 +137,28 @@ const config: Config = {
         // (7.65:1 vs 2.18:1). The dark base shades stay available for
         // gradient stops, fills, and borders where they look gem-like.
         velvet: {
-          emerald: '#064E3B',
-          'emerald-light': '#065F46',
-          'emerald-mint': '#34D399',
-          ruby: '#9F1239',
-          'ruby-light': '#BE123C',
-          'ruby-soft': '#FB7185',
-          sapphire: '#1E3A8A',
-          'sapphire-soft': '#60A5FA',
-          'sapphire-softer': '#93C5FD',
-          'surface-base': '#0F0F14',
-          'surface-raised': '#181820',
-          'surface-sunken': '#0A0A0E',
-          'surface-overlay': '#22222E',
-          'content-primary': '#F0EDF5',
-          'content-secondary': '#C8C2D6',
-          'content-tertiary': '#8E879E',
-          border: 'rgba(176, 171, 186, 0.12)',
-          'border-strong': 'rgba(176, 171, 186, 0.28)',
-          success: '#34D399',
-          warning: '#FBBF24',
-          error: '#FB7185',
-          info: '#60A5FA',
+          emerald: 'var(--velvet-emerald)',
+          'emerald-light': 'var(--velvet-emerald-light)',
+          'emerald-mint': 'var(--velvet-emerald-mint)',
+          ruby: 'var(--velvet-ruby)',
+          'ruby-light': 'var(--velvet-ruby-light)',
+          'ruby-soft': 'var(--velvet-ruby-soft)',
+          sapphire: 'var(--velvet-sapphire)',
+          'sapphire-soft': 'var(--velvet-sapphire-soft)',
+          'sapphire-softer': 'var(--velvet-sapphire-softer)',
+          'surface-base': 'var(--velvet-surface-base)',
+          'surface-raised': 'var(--velvet-surface-raised)',
+          'surface-sunken': 'var(--velvet-surface-sunken)',
+          'surface-overlay': 'var(--velvet-surface-overlay)',
+          'content-primary': 'var(--velvet-content-primary)',
+          'content-secondary': 'var(--velvet-content-secondary)',
+          'content-tertiary': 'var(--velvet-content-tertiary)',
+          border: 'var(--velvet-border)',
+          'border-strong': 'var(--velvet-border-strong)',
+          success: 'var(--velvet-success)',
+          warning: 'var(--velvet-warning)',
+          error: 'var(--velvet-error)',
+          info: 'var(--velvet-info)',
         },
       },
       backgroundImage: {
@@ -156,6 +191,14 @@ const config: Config = {
         'glow-ruby-md': '0 0 20px rgba(159, 18, 57, 0.40)',
         'glow-sapphire-sm': '0 0 8px rgba(30, 58, 138, 0.30)',
         'glow-sapphire-md': '0 0 20px rgba(30, 58, 138, 0.40)',
+        // SeCuR brand glows (red/orange)
+        'glow-brand-sm': '0 0 8px rgba(249, 115, 22, 0.25)',
+        'glow-brand-md': '0 0 20px rgba(249, 115, 22, 0.35)',
+        'glow-brand-lg': '0 0 36px rgba(249, 115, 22, 0.20)',
+        'glow-red-sm': '0 0 8px rgba(239, 68, 68, 0.30)',
+        'glow-red-md': '0 0 16px rgba(239, 68, 68, 0.40)',
+        'glow-cyan-sm': '0 0 8px rgba(34, 211, 238, 0.30)',
+        'glow-cyan-md': '0 0 16px rgba(34, 211, 238, 0.35)',
       },
       transitionTimingFunction: {
         // Easing tokens from `docs/design/landing-page-design-tokens.md` §7.1.
